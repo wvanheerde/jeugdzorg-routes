@@ -20,6 +20,7 @@ Verzameld voor een landelijk beeld van de jeugdhulp voor ouders. Alleen feiten d
 | 12 | IGJ, "Jongeren voelen zich onvoldoende gehoord en te weinig betrokken" | 4-6-2026 | https://www.igj.nl/documenten/2026/06/04/jongeren-voelen-zich-onvoldoende-gehoord-en-te-weinig-betrokken |
 | 13 | Kinderombudsman, themapagina "Jeugdhulp en zorg" | geen datum getoond | https://www.kinderombudsman.nl/professionals/over-ons/thema/jeugdhulp-en-zorg |
 | 14 | Kinderombudsman, "Coalitie van vijf partijen wil doorbraak bij complexe jeugdproblematiek" | 20 april 2021 (ouder dan gewenst) | https://www.kinderombudsman.nl/professionals/nieuws/coalitie-van-vijf-partijen-wil-doorbraak-bij-complexe-jeugdproblematiek |
+| 15 | CBS, nieuwsbericht "Opnieuw minder jongeren met jeugdzorg" (eerste halfjaar 2026: 392 duizend jongeren, 5 procent minder dan eerste halfjaar 2025); toegevoegd 2026-11-07 | week 44, 2026 | https://www.cbs.nl/nl-nl/nieuws/2026/44/opnieuw-minder-jongeren-met-jeugdzorg |
 
 ## 1. Hoeveel kinderen en jongeren krijgen jeugdhulp
 

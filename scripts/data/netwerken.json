@@ -1,0 +1,6096 @@
+{
+  "toelichting": "Gemaakt door scripts/onderzoek/netwerken.py ophalen. Locaties zijn kandidaten: controleer op de eigen site voordat een initiatief op een gemeentepagina komt. \"handmatig\" vult de hoofdagent aan en blijft bij ophalen bewaard.",
+  "opgehaald": "2026-11-07",
+  "netwerken": {
+    "home-start": {
+      "naam": "Home-Start",
+      "omschrijving": "Een getrainde vrijwilliger komt wekelijks thuis bij gezinnen met kinderen tot 18 jaar (vaak via Humanitas).",
+      "domeinen": [
+        "home-start.nl"
+      ],
+      "label": {
+        "voorIedereen": true
+      },
+      "locaties": [
+        {
+          "naam": "Home-Start 's-Hertogenbosch",
+          "url": "https://www.home-start.nl/s-hertogenbosch/home",
+          "werkgebied": "'s-Hertogenbosch, Vught, Boxtel, Haaren, Sint-Michielsgestel, Uden, Meijerijstad, Bernheze",
+          "gemeenten": [
+            "bernheze",
+            "boxtel",
+            "maashorst",
+            "meierijstad",
+            "oisterwijk",
+            "s-hertogenbosch",
+            "sint-michielsgestel",
+            "vught"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start 043",
+          "url": "https://www.home-start.nl/maastricht/home-2",
+          "werkgebied": "Maastricht  en Meerssen",
+          "gemeenten": [
+            "maastricht",
+            "meerssen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Achterhoek",
+          "url": "https://www.home-start.nl/achterhoek/home",
+          "werkgebied": "Doetinchem, Winterswijk, Aalten, Berkelland, Bronckhorst, Lochem, Montferland, Oost Gelre, Oude IJsselstreek.",
+          "gemeenten": [
+            "aalten",
+            "berkelland",
+            "bronckhorst",
+            "doetinchem",
+            "lochem",
+            "montferland",
+            "oost-gelre",
+            "oude-ijsselstreek",
+            "winterswijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Albrandswaard",
+          "url": "https://www.home-start.nl/albrandswaard/albrandswaard",
+          "werkgebied": "Albrandswaard",
+          "gemeenten": [
+            "albrandswaard"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Alkmaar, Dijk en Waard, Bergen, Heiloo, Castricum en Uitgeest",
+          "url": "https://www.home-start.nl/noord-kennemerland/home",
+          "werkgebied": "Alkmaar, Bergen, Castricum, Dijk en Waard, Heiloo en Uitgeest",
+          "gemeenten": [
+            "alkmaar",
+            "bergen-nh",
+            "castricum",
+            "dijk-en-waard",
+            "heiloo",
+            "uitgeest"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Almere",
+          "url": "https://www.home-start.nl/almere/home",
+          "werkgebied": "Almere",
+          "gemeenten": [
+            "almere"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Alphen a/d Rijn",
+          "url": "https://www.home-start.nl/alphen-a-d-rijn-en-nieuwkoop/home",
+          "werkgebied": "Alphen a/d Rijn",
+          "gemeenten": [
+            "alphen-aan-den-rijn"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Amersfoort",
+          "url": "https://www.home-start.nl/amersfoort/home",
+          "werkgebied": "Amersfoort, Leusden, Woudenberg",
+          "gemeenten": [
+            "amersfoort",
+            "leusden",
+            "woudenberg"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Amstelland (Amstelveen en Aalsmeer)",
+          "url": "https://www.home-start.nl/amstelveen-en-aalsmeer/home",
+          "werkgebied": "Amstelveen, Aalsmeer",
+          "gemeenten": [
+            "aalsmeer",
+            "amstelveen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Amsterdam Nieuw-West",
+          "url": "https://www.home-start.nl/amsterdam-nieuw-west/home",
+          "werkgebied": "Amsterdam Nieuw-West",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "nieuw west"
+          ]
+        },
+        {
+          "naam": "Home-Start Amsterdam Noord",
+          "url": "https://www.home-start.nl/amsterdam-noord/home",
+          "werkgebied": "Amsterdam Noord",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "noord"
+          ]
+        },
+        {
+          "naam": "Home-Start Amsterdam Oost en Centrum-Oost",
+          "url": "https://www.home-start.nl/amsterdam-oost/home",
+          "werkgebied": "Amsterdam Oost en Centrum-Oost",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "oost",
+            "centrum oost"
+          ]
+        },
+        {
+          "naam": "Home-Start Amsterdam West en Centrum-West",
+          "url": "https://www.home-start.nl/amsterdam-west/home",
+          "werkgebied": "Amsterdam West en Centrum-West",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "west",
+            "centrum west"
+          ]
+        },
+        {
+          "naam": "Home-Start Amsterdam Zuid",
+          "url": "https://www.home-start.nl/amsterdam-oz/home",
+          "werkgebied": "Amsterdam Oud Zuid, Buitenveldert, Rivierenbuurt",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "oud zuid",
+            "buitenveldert",
+            "rivierenbuurt"
+          ]
+        },
+        {
+          "naam": "Home-Start Amsterdam Zuidoost",
+          "url": "https://www.home-start.nl/amsterdam-zuidoost/home",
+          "werkgebied": "Amsterdam Zuidoost",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "zuidoost"
+          ]
+        },
+        {
+          "naam": "Home-Start Arnhem",
+          "url": "https://www.home-start.nl/arnhem/home",
+          "werkgebied": "Arnhem",
+          "gemeenten": [
+            "arnhem"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Assen",
+          "url": "https://www.home-start.nl/assen/home",
+          "werkgebied": "Assen",
+          "gemeenten": [
+            "assen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Beverwijk en Heemskerk",
+          "url": "https://www.home-start.nl/beverwijk/home",
+          "werkgebied": "Beverwijk",
+          "gemeenten": [
+            "beverwijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Borger-Odoorn",
+          "url": "https://www.home-start.nl/borger-odoorn/home",
+          "werkgebied": "Borger-Odoorn",
+          "gemeenten": [
+            "borger-odoorn"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Capelle aan den IJssel",
+          "url": "https://www.home-start.nl/capelle/home",
+          "werkgebied": "Capelle aan den IJssel",
+          "gemeenten": [
+            "capelle-aan-den-ijssel"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Coevorden",
+          "url": "https://www.home-start.nl/coevorden/home",
+          "werkgebied": "Coevorden",
+          "gemeenten": [
+            "coevorden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Dalfsen",
+          "url": "https://www.home-start.nl/dalfsen/home",
+          "werkgebied": "Dalfsen",
+          "gemeenten": [
+            "dalfsen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start De Liemers",
+          "url": "https://www.home-start.nl/de-liemers/de-liemers",
+          "werkgebied": "Duiven, Zevenaar en Westervoort",
+          "gemeenten": [
+            "duiven",
+            "westervoort",
+            "zevenaar"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Delft en Midden-Delfland",
+          "url": "https://www.home-start.nl/delft/home",
+          "werkgebied": "2611 - 2629",
+          "gemeenten": [
+            "delft",
+            "midden-delfland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Den Haag",
+          "url": "https://www.home-start.nl/den-haag/home",
+          "werkgebied": "Den Haag, 's-Gravenhage",
+          "gemeenten": [
+            "den-haag"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Den Helder",
+          "url": "https://www.home-start.nl/den-helder/home",
+          "werkgebied": "Den Helder",
+          "gemeenten": [
+            "den-helder"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Deventer",
+          "url": "https://www.home-start.nl/deventer/home",
+          "werkgebied": "Deventer, Voorst",
+          "gemeenten": [
+            "deventer",
+            "voorst"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Diemen",
+          "url": "https://www.home-start.nl/diemen/home",
+          "werkgebied": "Diemen",
+          "gemeenten": [
+            "diemen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Dordrecht",
+          "url": "https://www.home-start.nl/dordrecht/home",
+          "werkgebied": "Dordrecht",
+          "gemeenten": [
+            "dordrecht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Dronten",
+          "url": "https://www.home-start.nl/dronten/home",
+          "werkgebied": "Dronten",
+          "gemeenten": [
+            "dronten"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Duin- en Bollenstreek",
+          "url": "https://www.home-start.nl/duin-en-bollenstreek/home",
+          "werkgebied": "Katwijk, Teylingen, Hillegom en Lisse",
+          "gemeenten": [
+            "hillegom",
+            "katwijk",
+            "lisse",
+            "teylingen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Ede",
+          "url": "https://www.home-start.nl/ede/home",
+          "werkgebied": "Ede",
+          "gemeenten": [
+            "ede"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Eindhoven",
+          "url": "https://www.home-start.nl/eindhoven/home",
+          "werkgebied": "Eindhoven, Veldhoven, Valkenswaard, Best, Nuenen, Geldrop-Mierlo, Heeze-Leende. Bel vrijblijvend om te vragen naar onze mogelijkheden indien uw gemeente er niet bij staat.",
+          "gemeenten": [
+            "best",
+            "eindhoven",
+            "geldrop-mierlo",
+            "heeze-leende",
+            "nuenen-gerwen-en-nederwetten",
+            "valkenswaard",
+            "veldhoven"
+          ],
+          "nietGekoppeld": [
+            "bel vrijblijvend om te vragen naar onze mogelijkheden indien uw gemeente er niet bij staat"
+          ]
+        },
+        {
+          "naam": "Home-Start Emmen",
+          "url": "https://www.home-start.nl/emmen/home",
+          "werkgebied": "Emmen",
+          "gemeenten": [
+            "emmen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Gorinchem Vijfheerenlanden",
+          "url": "https://www.home-start.nl/gorinchem-alblasserwaard-vijfheerenlanden/home",
+          "werkgebied": "Gorinchem en Vijfheerenlanden",
+          "gemeenten": [
+            "gorinchem",
+            "vijfheerenlanden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Groningen",
+          "url": "https://www.home-start.nl/groningen/home",
+          "werkgebied": "Groningen",
+          "gemeenten": [
+            "groningen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Haarlem en Heemstede",
+          "url": "https://www.home-start.nl/haarlem/home",
+          "werkgebied": "Haarlem en Heemstede",
+          "gemeenten": [
+            "haarlem",
+            "heemstede"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Haarlemmermeer",
+          "url": "https://www.home-start.nl/haarlemmermeer/home",
+          "werkgebied": "Haarlemmermeer",
+          "gemeenten": [
+            "haarlemmermeer"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Helmond",
+          "url": "https://www.home-start.nl/helmond/home",
+          "werkgebied": "Helmond",
+          "gemeenten": [
+            "helmond"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Het Hogeland",
+          "url": "https://www.home-start.nl/het-hogeland/home",
+          "werkgebied": "Het Hogeland",
+          "gemeenten": [
+            "het-hogeland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Hollands Kroon & Schagen",
+          "url": "https://www.home-start.nl/hollands-kroon-schagen/home",
+          "werkgebied": "Schagen, Hollands Kroon",
+          "gemeenten": [
+            "hollands-kroon",
+            "schagen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Kampen",
+          "url": "https://www.home-start.nl/kampen/home",
+          "werkgebied": "Kampen",
+          "gemeenten": [
+            "kampen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Lansingerland",
+          "url": "https://www.home-start.nl/lansingerland/home",
+          "werkgebied": "Lansingerland",
+          "gemeenten": [
+            "lansingerland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Leeuwarden",
+          "url": "https://www.home-start.nl/leeuwarden/home",
+          "werkgebied": "Leeuwarden",
+          "gemeenten": [
+            "leeuwarden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Leiden",
+          "url": "https://www.home-start.nl/leiden/home",
+          "werkgebied": "Leiden",
+          "gemeenten": [
+            "leiden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Leidschendam- Voorburg - Wassenaar",
+          "url": "https://www.home-start.nl/leidschendam-voorburg-wassenaar/home",
+          "werkgebied": "Leidschendam, Voorburg en Wassenaar",
+          "gemeenten": [
+            "leidschendam-voorburg",
+            "wassenaar"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Leidse regio",
+          "url": "https://www.home-start.nl/leidse-regio/home",
+          "werkgebied": "Leiderdorp, Oegstgeest, Voorschoten",
+          "gemeenten": [
+            "leiderdorp",
+            "oegstgeest",
+            "voorschoten"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Lelystad",
+          "url": "https://www.home-start.nl/lelystad/home",
+          "werkgebied": "Lelystad",
+          "gemeenten": [
+            "lelystad"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Leusden - Achterveld",
+          "url": "https://www.home-start.nl/leusden/home-start-leusden",
+          "werkgebied": "Leusden",
+          "gemeenten": [
+            "leusden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Nijmegen",
+          "url": "https://www.home-start.nl/nijmegen/home",
+          "werkgebied": "Nijmegen",
+          "gemeenten": [
+            "nijmegen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Nissewaard",
+          "url": "https://www.home-start.nl/nissewaard/home",
+          "werkgebied": "Nissewaard",
+          "gemeenten": [
+            "nissewaard"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Noordoost Friesland",
+          "url": "https://www.home-start.nl/no-friesland/home",
+          "werkgebied": "Noardeast Fryslân, Dantumadiel, Tytsjerksteradiel, Achtkarspelen",
+          "gemeenten": [
+            "achtkarspelen",
+            "dantumadiel",
+            "noardeast-fryslan",
+            "tytsjerksteradiel"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Pijnacker-Nootdorp",
+          "url": "https://www.home-start.nl/pijnacker-en-nootdorp/home",
+          "werkgebied": "Pijnacker, Nootdorp, Delfgauw",
+          "gemeenten": [
+            "pijnacker-nootdorp"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Purmerend",
+          "url": "https://www.home-start.nl/purmerend/home",
+          "werkgebied": "Purmerend",
+          "gemeenten": [
+            "purmerend"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Rheden en Doesburg",
+          "url": "https://www.home-start.nl/rheden/home-start-rheden-3",
+          "werkgebied": "Rheden en Doesburg",
+          "gemeenten": [
+            "doesburg",
+            "rheden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Ridderkerk",
+          "url": "https://www.home-start.nl/b-a-r/home",
+          "werkgebied": "Ridderkerk",
+          "gemeenten": [
+            "ridderkerk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Rivierenland",
+          "url": "https://www.home-start.nl/rivierenland/home",
+          "werkgebied": "Buren,  Neder-Betuwe, Tiel, Maasdriel, West Betuwe en Zaltbommel",
+          "gemeenten": [
+            "buren",
+            "maasdriel",
+            "neder-betuwe",
+            "tiel",
+            "west-betuwe",
+            "zaltbommel"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Rotterdam",
+          "url": "https://www.home-start.nl/rotterdam/home",
+          "werkgebied": "Delfshaven, Hillegersberg-Schiebroek, Kralingen-Crooswijk, Noord, Overschie, Prins Alexander, Stadscentrum, Feijenoord, Charlois, IJsselmonde, Pernis, Hoogvliet en Rozenburg (geheel Rotterdam) en Albrandswaard",
+          "gemeenten": [
+            "albrandswaard",
+            "rotterdam"
+          ],
+          "nietGekoppeld": [
+            "delfshaven",
+            "hillegersberg schiebroek",
+            "kralingen crooswijk",
+            "noord",
+            "overschie",
+            "prins alexander",
+            "stadscentrum",
+            "feijenoord",
+            "charlois",
+            "ijsselmonde",
+            "pernis",
+            "hoogvliet",
+            "rozenburg",
+            "geheel"
+          ]
+        },
+        {
+          "naam": "Home-Start Schiedam en Vlaardingen",
+          "url": "https://www.home-start.nl/schiedam/home",
+          "werkgebied": "Schiedam en Vlaardingen",
+          "gemeenten": [
+            "schiedam",
+            "vlaardingen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Sliedrecht en Hardinxveld-Giessendam",
+          "url": "https://www.home-start.nl/sliedrecht/home",
+          "werkgebied": "Sliedrecht, Hardinxveld-Giesendam",
+          "gemeenten": [
+            "hardinxveld-giessendam",
+            "sliedrecht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Tilburg",
+          "url": "https://www.home-start.nl/tilburg-gilzerijen-goirle-oisterwijk/home",
+          "werkgebied": "Tilburg",
+          "gemeenten": [
+            "tilburg"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Twente",
+          "url": "https://www.home-start.nl/twente/home",
+          "werkgebied": "Enschede, Losser, Oldenzaal, Hengelo, Almelo, Borne",
+          "gemeenten": [
+            "almelo",
+            "borne",
+            "enschede",
+            "hengelo",
+            "losser",
+            "oldenzaal"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Tynaarlo            &              Aa en Hunze",
+          "url": "https://www.home-start.nl/noord-drenthe/home",
+          "werkgebied": "Tynaarlo en Aa en Hunze",
+          "gemeenten": [
+            "aa-en-hunze",
+            "tynaarlo"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Utrecht",
+          "url": "https://www.home-start.nl/utrecht/home",
+          "werkgebied": "Utrecht",
+          "gemeenten": [
+            "utrecht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Veenendaal",
+          "url": "https://www.home-start.nl/veenendaal/home",
+          "werkgebied": "Veenendaal",
+          "gemeenten": [
+            "veenendaal"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Waadhoeke en Harlingen",
+          "url": "https://www.home-start.nl/waadhoeke-en-harlingen/waadhoeke-en-harlingen",
+          "werkgebied": "Waadhoeke en Harlingen",
+          "gemeenten": [
+            "harlingen",
+            "waadhoeke"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Walcheren",
+          "url": "https://www.home-start.nl/walcheren/home",
+          "werkgebied": "Middelburg, Vlissingen, Veere",
+          "gemeenten": [
+            "middelburg",
+            "veere",
+            "vlissingen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start West-Friesland",
+          "url": "https://www.home-start.nl/medemblik/home",
+          "werkgebied": "Hoorn, Medemblik, Enkhuizen, Stedebroec, Drechterland, Opmeer en Koggenland",
+          "gemeenten": [
+            "drechterland",
+            "enkhuizen",
+            "hoorn",
+            "koggenland",
+            "medemblik",
+            "opmeer",
+            "stede-broec"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Woudenberg",
+          "url": "https://www.home-start.nl/woudenberg/woudenberg",
+          "werkgebied": "Woudenberg",
+          "gemeenten": [
+            "woudenberg"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start ZW Friesland",
+          "url": "https://www.home-start.nl/zw-friesland/home",
+          "werkgebied": "de Fryske Marren, Súdwest-Fryslân",
+          "gemeenten": [
+            "de-fryske-marren",
+            "sudwest-fryslan"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Zoetermeer",
+          "url": "https://www.home-start.nl/zoetermeer/home",
+          "werkgebied": "Zoetermeer",
+          "gemeenten": [
+            "zoetermeer"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Zuidoost Friesland",
+          "url": "https://www.home-start.nl/zo-friesland/home",
+          "werkgebied": "Ooststellingwerf, Weststellingwerf, Opsterland, Smallingerland",
+          "gemeenten": [
+            "ooststellingwerf",
+            "opsterland",
+            "smallingerland",
+            "weststellingwerf"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Zuidplas",
+          "url": "https://www.home-start.nl/zuidplas/home",
+          "werkgebied": "Zuidplas",
+          "gemeenten": [
+            "zuidplas"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Zutphen",
+          "url": "https://www.home-start.nl/zutphen/home",
+          "werkgebied": "Zutphen",
+          "gemeenten": [
+            "zutphen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Zwijndrecht en Hendrik-Ido-Ambacht",
+          "url": "https://www.home-start.nl/zwijndrecht-en-hia/home",
+          "werkgebied": "Zwijndrecht, Hendrik-Ido-Ambacht",
+          "gemeenten": [
+            "hendrik-ido-ambacht",
+            "zwijndrecht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Home-Start Zwolle",
+          "url": "https://www.home-start.nl/zwolle/home",
+          "werkgebied": "Zwolle",
+          "gemeenten": [
+            "zwolle"
+          ],
+          "nietGekoppeld": []
+        }
+      ]
+    },
+    "buurtgezinnen": {
+      "naam": "Buurtgezinnen",
+      "omschrijving": "Koppelt een gezin dat steun kan gebruiken aan een steungezin in de buurt.",
+      "domeinen": [
+        "buurtgezinnen.nl"
+      ],
+      "label": {
+        "voorIedereen": true
+      },
+      "locaties": [
+        {
+          "naam": "Buurtgezinnen Aalsmeer",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/aalsmeer/",
+          "werkgebied": "Aalsmeer",
+          "gemeenten": [
+            "aalsmeer"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Achtkarspelen",
+          "url": "https://www.buurtgezinnen.nl/waar/friesland/achtkarspelen/",
+          "werkgebied": "Achtkarspelen",
+          "gemeenten": [
+            "achtkarspelen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Alkmaar",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/alkmaar-2/",
+          "werkgebied": "Alkmaar",
+          "gemeenten": [
+            "alkmaar"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Alphen-Chaam, Baarle-Nassau, Gilze en Rijen",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/abg-gemeenten/",
+          "werkgebied": "Alphen-Chaam, Baarle-Nassau, Gilze en Rijen",
+          "gemeenten": [
+            "alphen-chaam",
+            "baarle-nassau",
+            "gilze-en-rijen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Altena",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/altena/",
+          "werkgebied": "Altena",
+          "gemeenten": [
+            "altena"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Amstelveen",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/amstelveen/",
+          "werkgebied": "Amstelveen",
+          "gemeenten": [
+            "amstelveen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Amsterdam",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/amsterdam/",
+          "werkgebied": "Amsterdam",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Amsterdam Nieuw-West",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/amsterdam-nieuw-west/",
+          "werkgebied": "Amsterdam Nieuw-West",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "nieuw west"
+          ]
+        },
+        {
+          "naam": "Buurtgezinnen Amsterdam Zuidoost",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/amsterdam-zuid-oost/",
+          "werkgebied": "Amsterdam Zuidoost",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "zuidoost"
+          ]
+        },
+        {
+          "naam": "Buurtgezinnen Amsterdam-Centrum",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/amsterdam-centrum/",
+          "werkgebied": "Amsterdam-Centrum",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "centrum"
+          ]
+        },
+        {
+          "naam": "Buurtgezinnen Amsterdam-Noord",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/amsterdam-noord/",
+          "werkgebied": "Amsterdam-Noord",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "noord"
+          ]
+        },
+        {
+          "naam": "Buurtgezinnen Amsterdam-Oost",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/amsterdam-oost/",
+          "werkgebied": "Amsterdam-Oost",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "oost"
+          ]
+        },
+        {
+          "naam": "Buurtgezinnen Amsterdam-West",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/amsterdam-west/",
+          "werkgebied": "Amsterdam-West",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "west"
+          ]
+        },
+        {
+          "naam": "Buurtgezinnen Amsterdam-Zuid",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/amsterdam-zuid/",
+          "werkgebied": "Amsterdam-Zuid",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": [
+            "zuid"
+          ]
+        },
+        {
+          "naam": "Buurtgezinnen Baarn",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/baarn/",
+          "werkgebied": "Baarn",
+          "gemeenten": [
+            "baarn"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Beek",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/beek/",
+          "werkgebied": "Beek",
+          "gemeenten": [
+            "beek"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Beekdaelen",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/beekdaelen/",
+          "werkgebied": "Beekdaelen",
+          "gemeenten": [
+            "beekdaelen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Beesel",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/beesel/",
+          "werkgebied": "Beesel",
+          "gemeenten": [
+            "beesel"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Berg en Dal",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/berg-en-dal/",
+          "werkgebied": "Berg en Dal",
+          "gemeenten": [
+            "berg-en-dal"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Bergeijk, Eersel",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/bergeijk-en-eersel/",
+          "werkgebied": "Bergeijk, Eersel",
+          "gemeenten": [
+            "bergeijk",
+            "eersel"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Bergen",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/bergen/",
+          "werkgebied": "Bergen",
+          "gemeenten": [
+            "bergen-nh"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Bergen",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/bergen/",
+          "werkgebied": "Bergen",
+          "gemeenten": [
+            "bergen-l"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Bergen op Zoom",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/bergen-op-zoom/",
+          "werkgebied": "Bergen op Zoom",
+          "gemeenten": [
+            "bergen-op-zoom"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Best",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/best/",
+          "werkgebied": "Best",
+          "gemeenten": [
+            "best"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Beverwijk",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/beverwijk/",
+          "werkgebied": "Beverwijk",
+          "gemeenten": [
+            "beverwijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Bladel, Reusel-De Mierden",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/bladel-en-reusel-de-mierden/",
+          "werkgebied": "Bladel, Reusel-De Mierden",
+          "gemeenten": [
+            "bladel",
+            "reusel-de-mierden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Bloemendaal",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/bloemendaal/",
+          "werkgebied": "Bloemendaal",
+          "gemeenten": [
+            "bloemendaal"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Brunssum",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/brunssum/",
+          "werkgebied": "Brunssum",
+          "gemeenten": [
+            "brunssum"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Bunnik",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/bunnik/",
+          "werkgebied": "Bunnik",
+          "gemeenten": [
+            "bunnik"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Buren",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/buren/",
+          "werkgebied": "Buren",
+          "gemeenten": [
+            "buren"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Castricum",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/castricum/",
+          "werkgebied": "Castricum",
+          "gemeenten": [
+            "castricum"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Culemborg",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/culemborg/",
+          "werkgebied": "Culemborg",
+          "gemeenten": [
+            "culemborg"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen De Ronde Venen",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/de-ronde-venen/",
+          "werkgebied": "De Ronde Venen",
+          "gemeenten": [
+            "de-ronde-venen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen De Wolden",
+          "url": "https://www.buurtgezinnen.nl/waar/drenthe/de-wolden/",
+          "werkgebied": "De Wolden",
+          "gemeenten": [
+            "de-wolden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Delft",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/delft/",
+          "werkgebied": "Delft",
+          "gemeenten": [
+            "delft"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Den Haag",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/den-haag/",
+          "werkgebied": "Den Haag",
+          "gemeenten": [
+            "den-haag"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Den Helder",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/den-helder/",
+          "werkgebied": "Den Helder",
+          "gemeenten": [
+            "den-helder"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Diemen",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/diemen/",
+          "werkgebied": "Diemen",
+          "gemeenten": [
+            "diemen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Dijk en Waard, Heerhugowaard, Langedijk",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/dijk-en-waard/",
+          "werkgebied": "Dijk en Waard, Heerhugowaard, Langedijk",
+          "gemeenten": [
+            "dijk-en-waard"
+          ],
+          "nietGekoppeld": [
+            "langedijk"
+          ]
+        },
+        {
+          "naam": "Buurtgezinnen Dongen",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/dongen/",
+          "werkgebied": "Dongen",
+          "gemeenten": [
+            "dongen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Dordrecht",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/dordrecht/",
+          "werkgebied": "Dordrecht",
+          "gemeenten": [
+            "dordrecht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Drechterland",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/drechterland/",
+          "werkgebied": "Drechterland",
+          "gemeenten": [
+            "drechterland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Drimmelen",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/drimmelen/",
+          "werkgebied": "Drimmelen",
+          "gemeenten": [
+            "drimmelen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Druten",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/druten/",
+          "werkgebied": "Druten",
+          "gemeenten": [
+            "druten"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Duiven",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/duiven/",
+          "werkgebied": "Duiven",
+          "gemeenten": [
+            "duiven"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Ede",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/ede/",
+          "werkgebied": "Ede",
+          "gemeenten": [
+            "ede"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Eindhoven",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/eindhoven/",
+          "werkgebied": "Eindhoven",
+          "gemeenten": [
+            "eindhoven"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Enkhuizen",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/enkhuizen/",
+          "werkgebied": "Enkhuizen",
+          "gemeenten": [
+            "enkhuizen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Ermelo",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/ermelo/",
+          "werkgebied": "Ermelo",
+          "gemeenten": [
+            "ermelo"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Geertruidenberg",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/geertruidenberg/",
+          "werkgebied": "Geertruidenberg",
+          "gemeenten": [
+            "geertruidenberg"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Geldrop-Mierlo",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/geldrop-mierlo/",
+          "werkgebied": "Geldrop-Mierlo",
+          "gemeenten": [
+            "geldrop-mierlo"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Gennep",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/gennep/",
+          "werkgebied": "Gennep",
+          "gemeenten": [
+            "gennep"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Gooise Meren",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/gooise-meren/",
+          "werkgebied": "Gooise Meren",
+          "gemeenten": [
+            "gooise-meren"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Haarlem",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/haarlem/",
+          "werkgebied": "Haarlem",
+          "gemeenten": [
+            "haarlem"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Harlingen",
+          "url": "https://www.buurtgezinnen.nl/waar/friesland/harlingen/",
+          "werkgebied": "Harlingen",
+          "gemeenten": [
+            "harlingen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Heemskerk",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/heemskerk/",
+          "werkgebied": "Heemskerk",
+          "gemeenten": [
+            "heemskerk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Heemstede",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/heemstede/",
+          "werkgebied": "Heemstede",
+          "gemeenten": [
+            "heemstede"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Heerenveen",
+          "url": "https://www.buurtgezinnen.nl/waar/friesland/heerenveen/",
+          "werkgebied": "Heerenveen",
+          "gemeenten": [
+            "heerenveen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Heeze-Leende",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/heeze-leende/",
+          "werkgebied": "Heeze-Leende",
+          "gemeenten": [
+            "heeze-leende"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Heiloo",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/heiloo/",
+          "werkgebied": "Heiloo",
+          "gemeenten": [
+            "heiloo"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Helmond",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/helmond/",
+          "werkgebied": "Helmond",
+          "gemeenten": [
+            "helmond"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Hendrik-Ido-Ambacht",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/hendrik-ido-ambacht/",
+          "werkgebied": "Hendrik-Ido-Ambacht",
+          "gemeenten": [
+            "hendrik-ido-ambacht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Heumen",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/heumen/",
+          "werkgebied": "Heumen",
+          "gemeenten": [
+            "heumen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Hilversum",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/hilversum/",
+          "werkgebied": "Hilversum",
+          "gemeenten": [
+            "hilversum"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Hoeksche Waard",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/hoeksche-waard/",
+          "werkgebied": "Hoeksche Waard",
+          "gemeenten": [
+            "hoeksche-waard"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Hollands Kroon",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/hollands-kroon/",
+          "werkgebied": "Hollands Kroon",
+          "gemeenten": [
+            "hollands-kroon"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Hoogeveen",
+          "url": "https://www.buurtgezinnen.nl/waar/drenthe/hoogeveen/",
+          "werkgebied": "Hoogeveen",
+          "gemeenten": [
+            "hoogeveen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Hoorn",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/hoorn/",
+          "werkgebied": "Hoorn",
+          "gemeenten": [
+            "hoorn"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Horst aan de Maas",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/horst-aan-de-maas/",
+          "werkgebied": "Horst aan de Maas",
+          "gemeenten": [
+            "horst-aan-de-maas"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Houten",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/houten/",
+          "werkgebied": "Houten",
+          "gemeenten": [
+            "houten"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Huizen",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/huizen/",
+          "werkgebied": "Huizen",
+          "gemeenten": [
+            "huizen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen IJsselstein",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/ijsselstein-2/",
+          "werkgebied": "IJsselstein",
+          "gemeenten": [
+            "ijsselstein"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Koggenland",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/koggenland/",
+          "werkgebied": "Koggenland",
+          "gemeenten": [
+            "koggenland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Landsmeer",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/landsmeer/",
+          "werkgebied": "Landsmeer",
+          "gemeenten": [
+            "landsmeer"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Leeuwarden",
+          "url": "https://www.buurtgezinnen.nl/waar/friesland/leeuwarden/",
+          "werkgebied": "Leeuwarden",
+          "gemeenten": [
+            "leeuwarden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Leiden",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/leiden/",
+          "werkgebied": "Leiden",
+          "gemeenten": [
+            "leiden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Leidschendam-Voorburg",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/leidschendam-voorburg/",
+          "werkgebied": "Leidschendam-Voorburg",
+          "gemeenten": [
+            "leidschendam-voorburg"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Leudal",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/leudal/",
+          "werkgebied": "Leudal",
+          "gemeenten": [
+            "leudal"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Leusden",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/leusden/",
+          "werkgebied": "Leusden",
+          "gemeenten": [
+            "leusden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Loon op Zand",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/loon-op-zand/",
+          "werkgebied": "Loon op Zand",
+          "gemeenten": [
+            "loon-op-zand"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Lopik",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/lopik/",
+          "werkgebied": "Lopik",
+          "gemeenten": [
+            "lopik"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Maasgouw",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/maasgouw/",
+          "werkgebied": "Maasgouw",
+          "gemeenten": [
+            "maasgouw"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Maashorst",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/maashorst/",
+          "werkgebied": "Maashorst",
+          "gemeenten": [
+            "maashorst"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Maastricht",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/maastricht/",
+          "werkgebied": "Maastricht",
+          "gemeenten": [
+            "maastricht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Medemblik",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/medemblik/",
+          "werkgebied": "Medemblik",
+          "gemeenten": [
+            "medemblik"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Meerssen",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/meerssen/",
+          "werkgebied": "Meerssen",
+          "gemeenten": [
+            "meerssen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Meppel",
+          "url": "https://www.buurtgezinnen.nl/waar/drenthe/meppel/",
+          "werkgebied": "Meppel",
+          "gemeenten": [
+            "meppel"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Midden-Groningen",
+          "url": "https://www.buurtgezinnen.nl/waar/groningen/midden-groningen/",
+          "werkgebied": "Midden-Groningen",
+          "gemeenten": [
+            "midden-groningen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Molenlanden",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/molenlanden/",
+          "werkgebied": "Molenlanden",
+          "gemeenten": [
+            "molenlanden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Mook en Middelaar",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/mook-en-middelaar/",
+          "werkgebied": "Mook en Middelaar",
+          "gemeenten": [
+            "mook-en-middelaar"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Neder-Betuwe",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/neder-betuwe/",
+          "werkgebied": "Neder-Betuwe",
+          "gemeenten": [
+            "neder-betuwe"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Nederweert",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/nederweert/",
+          "werkgebied": "Nederweert",
+          "gemeenten": [
+            "nederweert"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Nieuwegein",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/nieuwegein/",
+          "werkgebied": "Nieuwegein",
+          "gemeenten": [
+            "nieuwegein"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Nijmegen",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/nijmegen/",
+          "werkgebied": "Nijmegen",
+          "gemeenten": [
+            "nijmegen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Noordwijk",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/noordwijk/",
+          "werkgebied": "Noordwijk",
+          "gemeenten": [
+            "noordwijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Oisterwijk",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/oisterwijk/",
+          "werkgebied": "Oisterwijk",
+          "gemeenten": [
+            "oisterwijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Oldebroek",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/oldebroek/",
+          "werkgebied": "Oldebroek",
+          "gemeenten": [
+            "oldebroek"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Ooststellingwerf",
+          "url": "https://www.buurtgezinnen.nl/waar/friesland/ooststellingwerf/",
+          "werkgebied": "Ooststellingwerf",
+          "gemeenten": [
+            "ooststellingwerf"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Oostzaan",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/oostzaan/",
+          "werkgebied": "Oostzaan",
+          "gemeenten": [
+            "oostzaan"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Opmeer",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/opmeer/",
+          "werkgebied": "Opmeer",
+          "gemeenten": [
+            "opmeer"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Opsterland",
+          "url": "https://www.buurtgezinnen.nl/waar/friesland/opsterland/",
+          "werkgebied": "Opsterland",
+          "gemeenten": [
+            "opsterland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Oss",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/oss/",
+          "werkgebied": "Oss",
+          "gemeenten": [
+            "oss"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Ouder-Amstel",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/ouder-amstel/",
+          "werkgebied": "Ouder-Amstel",
+          "gemeenten": [
+            "ouder-amstel"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Papendrecht",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/papendrecht/",
+          "werkgebied": "Papendrecht",
+          "gemeenten": [
+            "papendrecht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Pekela",
+          "url": "https://www.buurtgezinnen.nl/waar/groningen/pekela/",
+          "werkgebied": "Pekela",
+          "gemeenten": [
+            "pekela"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Purmerend",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/purmerend/",
+          "werkgebied": "Purmerend",
+          "gemeenten": [
+            "purmerend"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Rhenen",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/rhenen/",
+          "werkgebied": "Rhenen",
+          "gemeenten": [
+            "rhenen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Ridderkerk",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/ridderkerk/",
+          "werkgebied": "Ridderkerk",
+          "gemeenten": [
+            "ridderkerk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Rijswijk",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/rijswijk/",
+          "werkgebied": "Rijswijk",
+          "gemeenten": [
+            "rijswijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Roerdalen",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/roerdalen-2/",
+          "werkgebied": "Roerdalen",
+          "gemeenten": [
+            "roerdalen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Roermond",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/roermond/",
+          "werkgebied": "Roermond",
+          "gemeenten": [
+            "roermond"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Roosendaal",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/roosendaal/",
+          "werkgebied": "Roosendaal",
+          "gemeenten": [
+            "roosendaal"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Rotterdam",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/rotterdam/",
+          "werkgebied": "Rotterdam",
+          "gemeenten": [
+            "rotterdam"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Schagen",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/schagen/",
+          "werkgebied": "Schagen",
+          "gemeenten": [
+            "schagen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Sittard-Geleen",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/sittard-geleen/",
+          "werkgebied": "Sittard-Geleen",
+          "gemeenten": [
+            "sittard-geleen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Sliedrecht",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/sliedrecht/",
+          "werkgebied": "Sliedrecht",
+          "gemeenten": [
+            "sliedrecht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Smallingerland",
+          "url": "https://www.buurtgezinnen.nl/waar/friesland/smallingerland/",
+          "werkgebied": "Smallingerland",
+          "gemeenten": [
+            "smallingerland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Someren",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/someren/",
+          "werkgebied": "Someren",
+          "gemeenten": [
+            "someren"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Stede Broec",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/stede-broec/",
+          "werkgebied": "Stede Broec",
+          "gemeenten": [
+            "stede-broec"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Stein",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/stein/",
+          "werkgebied": "Stein",
+          "gemeenten": [
+            "stein"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Stichtse Vecht",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/stichtse-vecht/",
+          "werkgebied": "Stichtse Vecht",
+          "gemeenten": [
+            "stichtse-vecht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Tilburg",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/tilburg/",
+          "werkgebied": "Tilburg",
+          "gemeenten": [
+            "tilburg"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Uitgeest",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/uitgeest/",
+          "werkgebied": "Uitgeest",
+          "gemeenten": [
+            "uitgeest"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Uithoorn",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/uithoorn/",
+          "werkgebied": "Uithoorn",
+          "gemeenten": [
+            "uithoorn"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Utrechtse Heuvelrug",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/utrechtse-heuvelrug/",
+          "werkgebied": "Utrechtse Heuvelrug",
+          "gemeenten": [
+            "utrechtse-heuvelrug"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Valkenburg aan de Geul",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/valkenburg-aan-de-geul/",
+          "werkgebied": "Valkenburg aan de Geul",
+          "gemeenten": [
+            "valkenburg-aan-de-geul"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Valkenswaard",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/valkenswaard/",
+          "werkgebied": "Valkenswaard",
+          "gemeenten": [
+            "valkenswaard"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Veendam",
+          "url": "https://www.buurtgezinnen.nl/waar/groningen/veendam/",
+          "werkgebied": "Veendam",
+          "gemeenten": [
+            "veendam"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Veldhoven",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/veldhoven/",
+          "werkgebied": "Veldhoven",
+          "gemeenten": [
+            "veldhoven"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Velsen",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/velsen/",
+          "werkgebied": "Velsen",
+          "gemeenten": [
+            "velsen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Venlo",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/venlo/",
+          "werkgebied": "Venlo",
+          "gemeenten": [
+            "venlo"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Venray",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/venray/",
+          "werkgebied": "Venray",
+          "gemeenten": [
+            "venray"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Vijfheerenlanden",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/vijfheerenlanden/",
+          "werkgebied": "Vijfheerenlanden",
+          "gemeenten": [
+            "vijfheerenlanden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Vlaardingen",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/vlaardingen/",
+          "werkgebied": "Vlaardingen",
+          "gemeenten": [
+            "vlaardingen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Vught",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/vught/",
+          "werkgebied": "Vught",
+          "gemeenten": [
+            "vught"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Waalre",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/waalre/",
+          "werkgebied": "Waalre",
+          "gemeenten": [
+            "waalre"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Waalwijk",
+          "url": "https://www.buurtgezinnen.nl/waar/brabant/waalwijk/",
+          "werkgebied": "Waalwijk",
+          "gemeenten": [
+            "waalwijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Wageningen",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/wageningen/",
+          "werkgebied": "Wageningen",
+          "gemeenten": [
+            "wageningen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Waterland",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/waterland/",
+          "werkgebied": "Waterland",
+          "gemeenten": [
+            "waterland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Weert",
+          "url": "https://www.buurtgezinnen.nl/waar/limburg/weert-2/",
+          "werkgebied": "Weert",
+          "gemeenten": [
+            "weert"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Weesp",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/weesp/",
+          "werkgebied": "Weesp",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen West Maas en Waal",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/west-maas-en-waal/",
+          "werkgebied": "West Maas en Waal",
+          "gemeenten": [
+            "west-maas-en-waal"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Westerveld",
+          "url": "https://www.buurtgezinnen.nl/waar/drenthe/westerveld/",
+          "werkgebied": "Westerveld",
+          "gemeenten": [
+            "westerveld"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Westervoort",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/westervoort/",
+          "werkgebied": "Westervoort",
+          "gemeenten": [
+            "westervoort"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Wijchen",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/wijchen/",
+          "werkgebied": "Wijchen",
+          "gemeenten": [
+            "wijchen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Wijdemeren",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/wijdemeren/",
+          "werkgebied": "Wijdemeren",
+          "gemeenten": [
+            "wijdemeren"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Woerden",
+          "url": "https://www.buurtgezinnen.nl/waar/utrecht/woerden/",
+          "werkgebied": "Woerden",
+          "gemeenten": [
+            "woerden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Wormerland",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/wormerland/",
+          "werkgebied": "Wormerland",
+          "gemeenten": [
+            "wormerland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Woudenberg, Scherpenzeel",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/scherpenzeel/",
+          "werkgebied": "Woudenberg, Scherpenzeel",
+          "gemeenten": [
+            "scherpenzeel",
+            "woudenberg"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Zaanstad",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/zaanstad/",
+          "werkgebied": "Zaanstad",
+          "gemeenten": [
+            "zaanstad"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Zandvoort",
+          "url": "https://www.buurtgezinnen.nl/waar/noord-holland/zandvoort/",
+          "werkgebied": "Zandvoort",
+          "gemeenten": [
+            "zandvoort"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Zeewolde",
+          "url": "https://www.buurtgezinnen.nl/waar/flevoland/zeewolde/",
+          "werkgebied": "Zeewolde",
+          "gemeenten": [
+            "zeewolde"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Zevenaar",
+          "url": "https://www.buurtgezinnen.nl/waar/gelderland/zevenaar/",
+          "werkgebied": "Zevenaar",
+          "gemeenten": [
+            "zevenaar"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Buurtgezinnen Zwijndrecht",
+          "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/zwijndrecht/",
+          "werkgebied": "Zwijndrecht",
+          "gemeenten": [
+            "zwijndrecht"
+          ],
+          "nietGekoppeld": []
+        }
+      ]
+    },
+    "steunouder": {
+      "naam": "Steunouder",
+      "omschrijving": "Een steunouder vangt een kind regelmatig op, zodat ouders even op adem komen.",
+      "domeinen": [
+        "steunouder.nl"
+      ],
+      "label": {
+        "voorIedereen": true
+      },
+      "locaties": [
+        {
+          "naam": "Steunouder 's-Hertogenbosch",
+          "url": "https://steunouder.nl/denbosch/",
+          "werkgebied": "'s-Hertogenbosch",
+          "gemeenten": [
+            "s-hertogenbosch"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Aa en Hunze",
+          "url": "https://steunouder.nl/aaenhunze/",
+          "werkgebied": "Aa en Hunze",
+          "gemeenten": [
+            "aa-en-hunze"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Almelo",
+          "url": "https://steunouder.nl/almelo/",
+          "werkgebied": "Almelo",
+          "gemeenten": [
+            "almelo"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Almere",
+          "url": "https://steunouder.nl/almere/",
+          "werkgebied": "Almere",
+          "gemeenten": [
+            "almere"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Alphen aan den Rijn",
+          "url": "https://steunouder.nl/alphenaandenrijn/",
+          "werkgebied": "Alphen aan den Rijn",
+          "gemeenten": [
+            "alphen-aan-den-rijn"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Arnhem",
+          "url": "https://steunouder.nl/arnhem/",
+          "werkgebied": "Arnhem",
+          "gemeenten": [
+            "arnhem"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Assen",
+          "url": "https://steunouder.nl/assen/",
+          "werkgebied": "Assen",
+          "gemeenten": [
+            "assen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Bodegraven-Reeuwijk",
+          "url": "https://steunouder.nl/bodegraven-reeuwijk/",
+          "werkgebied": "Bodegraven-Reeuwijk",
+          "gemeenten": [
+            "bodegraven-reeuwijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Borger-Odoorn",
+          "url": "https://steunouder.nl/borger-odoorn/",
+          "werkgebied": "Borger-Odoorn",
+          "gemeenten": [
+            "borger-odoorn"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Breda",
+          "url": "https://steunouder.nl/breda/",
+          "werkgebied": "Breda",
+          "gemeenten": [
+            "breda"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Dalfsen",
+          "url": "https://steunouder.nl/dalfsen/",
+          "werkgebied": "Dalfsen",
+          "gemeenten": [
+            "dalfsen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder De Bilt",
+          "url": "https://steunouder.nl/debilt/",
+          "werkgebied": "De Bilt",
+          "gemeenten": [
+            "de-bilt"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Echt-Susteren",
+          "url": "https://steunouder.nl/echt-susteren/",
+          "werkgebied": "Echt-Susteren",
+          "gemeenten": [
+            "echt-susteren"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Emmen",
+          "url": "https://steunouder.nl/emmen/",
+          "werkgebied": "Emmen",
+          "gemeenten": [
+            "emmen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Epe",
+          "url": "https://steunouder.nl/epe/",
+          "werkgebied": "Epe",
+          "gemeenten": [
+            "epe"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Etten-Leur",
+          "url": "https://steunouder.nl/etten-leur/",
+          "werkgebied": "Etten-Leur",
+          "gemeenten": [
+            "etten-leur"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Gouda",
+          "url": "https://steunouder.nl/gouda/",
+          "werkgebied": "Gouda",
+          "gemeenten": [
+            "gouda"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Harderwijk",
+          "url": "https://steunouder.nl/harderwijk/",
+          "werkgebied": "Harderwijk",
+          "gemeenten": [
+            "harderwijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Hattem",
+          "url": "https://steunouder.nl/hattem/",
+          "werkgebied": "Hattem",
+          "gemeenten": [
+            "hattem"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Het Hogeland",
+          "url": "https://steunouder.nl/hethogeland/",
+          "werkgebied": "Het Hogeland",
+          "gemeenten": [
+            "het-hogeland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Hillegom",
+          "url": "https://steunouder.nl/hillegom/",
+          "werkgebied": "Hillegom",
+          "gemeenten": [
+            "hillegom"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Hilversum",
+          "url": "https://steunouder.nl/hilversum/",
+          "werkgebied": "Hilversum",
+          "gemeenten": [
+            "hilversum"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Kaag en Braassem",
+          "url": "https://steunouder.nl/kaagenbraassem/",
+          "werkgebied": "Kaag en Braassem",
+          "gemeenten": [
+            "kaag-en-braassem"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Kampen",
+          "url": "https://steunouder.nl/kampen/",
+          "werkgebied": "Kampen",
+          "gemeenten": [
+            "kampen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Katwijk",
+          "url": "https://steunouder.nl/katwijk/",
+          "werkgebied": "Katwijk",
+          "gemeenten": [
+            "katwijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Kerkrade",
+          "url": "https://steunouder.nl/kerkrade/",
+          "werkgebied": "Kerkrade",
+          "gemeenten": [
+            "kerkrade"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Krimpenerwaard",
+          "url": "https://steunouder.nl/krimpenerwaard/",
+          "werkgebied": "Krimpenerwaard",
+          "gemeenten": [
+            "krimpenerwaard"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Land van Cuijk",
+          "url": "https://steunouder.nl/landvancuijk/",
+          "werkgebied": "Land van Cuijk",
+          "gemeenten": [
+            "land-van-cuijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Lelystad",
+          "url": "https://steunouder.nl/lelystad/",
+          "werkgebied": "Lelystad",
+          "gemeenten": [
+            "lelystad"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Lingewaard",
+          "url": "https://steunouder.nl/lingewaard/",
+          "werkgebied": "Lingewaard",
+          "gemeenten": [
+            "lingewaard"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Lisse",
+          "url": "https://steunouder.nl/hlt/",
+          "werkgebied": "Lisse",
+          "gemeenten": [
+            "lisse"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Lisse",
+          "url": "https://steunouder.nl/lisse/",
+          "werkgebied": "Lisse",
+          "gemeenten": [
+            "lisse"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Meierijstad",
+          "url": "https://steunouder.nl/meierijstad/",
+          "werkgebied": "Meierijstad",
+          "gemeenten": [
+            "meierijstad"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Midden-Drenthe",
+          "url": "https://steunouder.nl/midden-drenthe/",
+          "werkgebied": "Midden-Drenthe",
+          "gemeenten": [
+            "midden-drenthe"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Nijkerk",
+          "url": "https://steunouder.nl/nijkerk/",
+          "werkgebied": "Nijkerk",
+          "gemeenten": [
+            "nijkerk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Noordenveld",
+          "url": "https://steunouder.nl/noordenveld/",
+          "werkgebied": "Noordenveld",
+          "gemeenten": [
+            "noordenveld"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Noordoostpolder",
+          "url": "https://steunouder.nl/noordoostpolder/",
+          "werkgebied": "Noordoostpolder",
+          "gemeenten": [
+            "noordoostpolder"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Noordoostpolder",
+          "url": "https://steunouder.nl/nop/",
+          "werkgebied": "Noordoostpolder",
+          "gemeenten": [
+            "noordoostpolder"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Oldambt",
+          "url": "https://steunouder.nl/oldambt/",
+          "werkgebied": "Oldambt",
+          "gemeenten": [
+            "oldambt"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Oosterhout",
+          "url": "https://steunouder.nl/oosterhout/",
+          "werkgebied": "Oosterhout",
+          "gemeenten": [
+            "oosterhout"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Renkum",
+          "url": "https://steunouder.nl/renkum/",
+          "werkgebied": "Renkum",
+          "gemeenten": [
+            "renkum"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Rheden",
+          "url": "https://steunouder.nl/rheden/",
+          "werkgebied": "Rheden",
+          "gemeenten": [
+            "rheden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Rotterdam",
+          "url": "https://steunouder.nl/rotterdam-feijenoord/",
+          "werkgebied": "Rotterdam",
+          "gemeenten": [
+            "rotterdam"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Rozendaal",
+          "url": "https://steunouder.nl/rozendaal/",
+          "werkgebied": "Rozendaal",
+          "gemeenten": [
+            "rozendaal"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Steenwijkerland",
+          "url": "https://steunouder.nl/steenwijkerland/",
+          "werkgebied": "Steenwijkerland",
+          "gemeenten": [
+            "steenwijkerland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Teylingen",
+          "url": "https://steunouder.nl/teylingen/",
+          "werkgebied": "Teylingen",
+          "gemeenten": [
+            "teylingen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Tilburg",
+          "url": "https://steunouder.nl/tilburg/",
+          "werkgebied": "Tilburg",
+          "gemeenten": [
+            "tilburg"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Voorne aan Zee",
+          "url": "https://steunouder.nl/voorneaanzee/",
+          "werkgebied": "Voorne aan Zee",
+          "gemeenten": [
+            "voorne-aan-zee"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Waddinxveen",
+          "url": "https://steunouder.nl/waddinxveen/",
+          "werkgebied": "Waddinxveen",
+          "gemeenten": [
+            "waddinxveen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Wassenaar",
+          "url": "https://steunouder.nl/wassenaar/",
+          "werkgebied": "Wassenaar",
+          "gemeenten": [
+            "wassenaar"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder West Betuwe",
+          "url": "https://steunouder.nl/westbetuwe/",
+          "werkgebied": "West Betuwe",
+          "gemeenten": [
+            "west-betuwe"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Westerwolde",
+          "url": "https://steunouder.nl/westerwolde/",
+          "werkgebied": "Westerwolde",
+          "gemeenten": [
+            "westerwolde"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Zundert",
+          "url": "https://steunouder.nl/zundert/",
+          "werkgebied": "Zundert",
+          "gemeenten": [
+            "zundert"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Zwartewaterland",
+          "url": "https://steunouder.nl/zwartewaterland/",
+          "werkgebied": "Zwartewaterland",
+          "gemeenten": [
+            "zwartewaterland"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Steunouder Zwolle",
+          "url": "https://steunouder.nl/zwolle/",
+          "werkgebied": "Zwolle",
+          "gemeenten": [
+            "zwolle"
+          ],
+          "nietGekoppeld": []
+        }
+      ]
+    },
+    "mama-vita": {
+      "naam": "Mama Vita",
+      "omschrijving": "Ontmoetingsgroepen voor moeders van een kind met autisme, geleid door een regiomoeder (ervaringsdeskundige vrijwilliger); ook online (Mama Vita Connect).",
+      "domeinen": [
+        "mamavita.nl"
+      ],
+      "label": {
+        "situaties": [
+          "autisme"
+        ]
+      },
+      "locaties": [
+        {
+          "naam": "Mama Vita Achterhoek",
+          "url": "https://www.mamavita.nl/agenda/2026/11/17/mama-vita-achterhoek",
+          "werkgebied": "Achterhoek (bijeenkomsten in 2 Ursulastraat, Harreveld, GE, 7135 JD, Netherlands)",
+          "contact": "achterhoek@mamavita.nl",
+          "laatste": "2026-10-27",
+          "volgende": "2026-11-17",
+          "gemeenten": [
+            "aalten",
+            "berkelland",
+            "bronckhorst",
+            "doetinchem",
+            "montferland",
+            "oost-gelre",
+            "oude-ijsselstreek",
+            "winterswijk"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Almere",
+          "url": "https://www.mamavita.nl/agenda/2027/6/24/mama-vita-almere",
+          "werkgebied": "Almere (bijeenkomsten in Haagbeukweg 42 Almere)",
+          "contact": "almere@mamavita.nl",
+          "laatste": "2026-10-29",
+          "volgende": "2026-11-26",
+          "gemeenten": [
+            "almere"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Amsterdam",
+          "url": "https://www.mamavita.nl/agenda/2026/11/28/mama-vita-amsterdam",
+          "werkgebied": "Amsterdam (bijeenkomsten in Westeinde, Verlengde Stellingweg 1, 1511 MA Oostzaan)",
+          "contact": "amsterdam@mamavita.nl",
+          "laatste": "2026-10-05",
+          "volgende": "2026-11-28",
+          "gemeenten": [
+            "amsterdam"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Apeldoorn",
+          "url": "https://www.mamavita.nl/agenda/2026/11/20/mama-vita-apeldoorn",
+          "werkgebied": "Apeldoorn (bijeenkomsten in 52 Mariastraat, Apeldoorn, GE, 7311 HM, Netherlands)",
+          "contact": "apeldoorn@mamavita.nl",
+          "laatste": "2026-10-16",
+          "volgende": "2026-11-20",
+          "gemeenten": [
+            "apeldoorn"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Arnhem",
+          "url": "https://www.mamavita.nl/agenda/2026/12/9/mama-vita-arnhem",
+          "werkgebied": "Arnhem (bijeenkomsten in 2 Coehoornstraat, Arnhem, GE, 6811 LA, Netherlands)",
+          "contact": "arnhem@mamavita.nl",
+          "laatste": "2026-10-07",
+          "volgende": "2026-11-08",
+          "gemeenten": [
+            "arnhem"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Bergen op Zoom Zeeland WestBrabant",
+          "url": "https://www.mamavita.nl/agenda/2026/12/13/mama-vita-bergen-op-zoom-zeeland-westbrabant",
+          "werkgebied": "Bergen op Zoom Zeeland WestBrabant (bijeenkomsten in 52 Rembrandtstraat, Bergen op Zoom, NB, 4625 CC, Netherlands)",
+          "contact": "zeelandenwestbrabant@mamavita.nl",
+          "laatste": "2026-10-18",
+          "volgende": "2026-11-15",
+          "gemeenten": [
+            "bergen-op-zoom"
+          ],
+          "nietGekoppeld": [
+            "zeeland",
+            "west brabant",
+            "westbrabant"
+          ]
+        },
+        {
+          "naam": "Mama Vita Boxtel",
+          "url": "https://www.mamavita.nl/agenda/2026/12/16/mama-vita-boxtel",
+          "werkgebied": "Boxtel (bijeenkomsten in 1 Schijndelseweg, Boxtel, NB, 5283 AB, Netherlands)",
+          "contact": "boxtel@mamavita.nl",
+          "laatste": "2026-10-09",
+          "volgende": "2026-11-25",
+          "gemeenten": [
+            "boxtel"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Drechtsteden",
+          "url": "https://www.mamavita.nl/agenda/2026/12/7/mama-vita-drechtsteden",
+          "werkgebied": "Drechtsteden (bijeenkomsten in 1 Zwaluwstraat, Zwijndrecht, ZH, 3334 XN, Netherlands)",
+          "contact": "drechtsteden@mamavita.nl",
+          "laatste": "2026-11-02",
+          "volgende": "2026-12-07",
+          "gemeenten": [
+            "alblasserdam",
+            "dordrecht",
+            "hardinxveld-giessendam",
+            "hendrik-ido-ambacht",
+            "papendrecht",
+            "sliedrecht",
+            "zwijndrecht"
+          ],
+          "nietGekoppeld": [
+            "platform zhz"
+          ]
+        },
+        {
+          "naam": "Mama Vita Groningen",
+          "url": "https://www.mamavita.nl/agenda/2026/12/10/mama-vita-groningen",
+          "werkgebied": "Groningen (bijeenkomsten in Semmelweisstraat 182, 9728 NN Groningen)",
+          "contact": "",
+          "laatste": "2026-10-08",
+          "volgende": "2026-11-12",
+          "gemeenten": [
+            "groningen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Heusden",
+          "url": "https://www.mamavita.nl/agenda/2026/12/11/mama-vita-heusden",
+          "werkgebied": "Heusden",
+          "contact": "heusden@mamavita.nl",
+          "laatste": "2026-11-06",
+          "volgende": "2026-12-11",
+          "gemeenten": [
+            "heusden"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Hilversum",
+          "url": "https://www.mamavita.nl/agenda/2026/12/8/mama-vita-hilversum",
+          "werkgebied": "Hilversum (bijeenkomsten in Leliestraat 10 Hilversum)",
+          "contact": "hilversum@mamavita.nl",
+          "laatste": "2026-10-27",
+          "volgende": "2026-11-15",
+          "gemeenten": [
+            "hilversum"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Hoorn",
+          "url": "https://www.mamavita.nl/agenda/2026/12/11/mama-vita-hoorn",
+          "werkgebied": "Hoorn (bijeenkomsten in 3 Rembrandtlaan, Hoorn, NH, 1624 GL, Netherlands)",
+          "contact": "hoorn@mamavita.nl",
+          "laatste": "2026-11-04",
+          "volgende": "2026-12-11",
+          "gemeenten": [
+            "hoorn"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Rotterdam",
+          "url": "https://www.mamavita.nl/agenda/2026/12/8/mama-vita-rotterdam",
+          "werkgebied": "Rotterdam (bijeenkomsten in Hoge Schiehof 39 Rotterdam)",
+          "contact": "rotterdam@mamavita.nl",
+          "laatste": "2026-10-10",
+          "volgende": "2026-11-07",
+          "gemeenten": [
+            "rotterdam"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Schagen",
+          "url": "https://www.mamavita.nl/agenda/2026/12/9/mama-vita-schagen",
+          "werkgebied": "Schagen",
+          "contact": "schagen@mamavita.nl",
+          "laatste": "2026-10-21",
+          "volgende": "2026-11-18",
+          "gemeenten": [
+            "schagen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Utrecht Nieuwegein",
+          "url": "https://www.mamavita.nl/agenda/2027/5/12/mama-vita-utrecht-nieuwegein",
+          "werkgebied": "Utrecht Nieuwegein (bijeenkomsten in 10 Buizerdlaan, Nieuwegein, UT, 3435 SB, Netherlands)",
+          "contact": "utrecht@mamavita.nl",
+          "laatste": "2026-11-06",
+          "volgende": "2026-11-18",
+          "gemeenten": [
+            "nieuwegein",
+            "utrecht"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Veghel",
+          "url": "https://www.mamavita.nl/agenda/2026/12/9/mama-vita-veghel",
+          "werkgebied": "Veghel (bijeenkomsten in 20 Middegaal, Veghel, NB, 5461 XD, Netherlands)",
+          "contact": "veghel@mamavita.nl",
+          "laatste": "2026-10-14",
+          "volgende": "2026-11-11",
+          "gemeenten": [
+            "meierijstad"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Velsen",
+          "url": "https://www.mamavita.nl/agenda/2027/5/30/mama-vita-velsen",
+          "werkgebied": "Velsen (bijeenkomsten in Galle Promenade 70 Velserbroek)",
+          "contact": "velsen@mamavita.nl",
+          "laatste": "2026-10-25",
+          "volgende": "2026-11-15",
+          "gemeenten": [
+            "velsen"
+          ],
+          "nietGekoppeld": []
+        },
+        {
+          "naam": "Mama Vita Waterland",
+          "url": "https://www.mamavita.nl/agenda/2026/12/9/mama-vita-waterland",
+          "werkgebied": "Waterland (bijeenkomsten in Limbostraat 4 Purmerend)",
+          "contact": "waterland@mamavita.nl",
+          "laatste": "2026-10-21",
+          "volgende": "2026-11-19",
+          "gemeenten": [
+            "purmerend",
+            "waterland"
+          ],
+          "nietGekoppeld": []
+        }
+      ]
+    }
+  },
+  "handmatig": [
+    {
+      "naam": "Kenniscentrum Kind en Scheiding",
+      "omschrijving": "Spreekuur, advies en trainingen voor, tijdens of na een scheiding; gefinancierd door negen gemeenten in Haaglanden.",
+      "url": "https://www.kenniscentrumkindenscheiding.nl/",
+      "bron": {
+        "url": "https://www.kenniscentrumkindenscheiding.nl/contact/",
+        "geraadpleegd": "2026-11-06"
+      },
+      "gemeenten": [
+        "den-haag",
+        "delft",
+        "leidschendam-voorburg",
+        "midden-delfland",
+        "pijnacker-nootdorp",
+        "rijswijk",
+        "voorschoten",
+        "wassenaar",
+        "westland"
+      ],
+      "herken": "kind en scheiding|kind & scheiding",
+      "domeinen": [
+        "kenniscentrumkindenscheiding.nl"
+      ],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "KOPP/KOV-groepen van GGZ Rivierduinen",
+      "omschrijving": "Gratis groepen voor kinderen (8-16) en jongeren (16-23) met een ouder met psychische problemen of een verslaving; staan in de cursuslijst van het CJG.",
+      "url": "https://www.cjgnieuwkoop.nl/showcourses.asp?cur_id=396",
+      "bron": {
+        "url": "https://www.cjgnieuwkoop.nl/showcourses.asp?cur_id=396",
+        "geraadpleegd": "2026-11-06"
+      },
+      "gemeenten": [
+        "alphen-aan-den-rijn",
+        "bodegraven-reeuwijk",
+        "gouda",
+        "hillegom",
+        "katwijk",
+        "krimpenerwaard",
+        "leiden",
+        "leiderdorp",
+        "lisse",
+        "nieuwkoop",
+        "noordwijk",
+        "teylingen",
+        "voorschoten",
+        "waddinxveen",
+        "zoeterwoude",
+        "zuidplas"
+      ],
+      "herken": "kopp|kov",
+      "domeinen": [],
+      "label": {}
+    },
+    {
+      "naam": "Brusjesgroep van GGZ Rivierduinen",
+      "omschrijving": "Gratis groep voor kinderen van 8 tot 12 jaar met een broer of zus met psychische problemen; staat in de cursuslijst van het CJG.",
+      "url": "https://www.cjgnieuwkoop.nl/showcourses.asp?cur_id=3482",
+      "bron": {
+        "url": "https://www.cjgnieuwkoop.nl/showcourses.asp?cur_id=3482",
+        "geraadpleegd": "2026-11-06"
+      },
+      "gemeenten": [
+        "leiden",
+        "zoeterwoude",
+        "oegstgeest",
+        "leiderdorp",
+        "voorschoten",
+        "katwijk",
+        "hillegom",
+        "lisse",
+        "teylingen",
+        "noordwijk",
+        "nieuwkoop",
+        "alphen-aan-den-rijn"
+      ],
+      "herken": "brus",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "mantelzorg"
+        ]
+      }
+    },
+    {
+      "naam": "Ouderschapsbemiddeling Sterker",
+      "omschrijving": "Gratis bemiddeling door Sterker sociaal werk voor ouders die samen afspraken over de kinderen willen maken na een scheiding.",
+      "url": "https://www.sterker.nl/dienst/ouderschapsbemiddeling/",
+      "bron": {
+        "url": "https://www.sterker.nl/dienst/ouderschapsbemiddeling/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "nijmegen",
+        "berg-en-dal",
+        "druten",
+        "heumen",
+        "lingewaard",
+        "mook-en-middelaar",
+        "neder-betuwe",
+        "overbetuwe",
+        "west-maas-en-waal",
+        "wijchen"
+      ],
+      "herken": "ouderschapsbemiddeling sterker",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Begeleide omgang Sterker",
+      "omschrijving": "Vrijwilligers van Sterker begeleiden het contact tussen kind en ouder als dat na een scheiding niet vanzelf lukt.",
+      "url": "https://www.sterker.nl/dienst/begeleide-omgang/",
+      "bron": {
+        "url": "https://www.sterker.nl/dienst/begeleide-omgang/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "nijmegen",
+        "berg-en-dal",
+        "beuningen",
+        "druten",
+        "heumen",
+        "lingewaard",
+        "neder-betuwe",
+        "overbetuwe",
+        "west-maas-en-waal",
+        "wijchen"
+      ],
+      "herken": "begeleide omgang",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Opvoeden in 2 huizen (GGD Hart voor Brabant)",
+      "omschrijving": "Gratis cursus van twee avonden voor gescheiden ouders over opvoeden in twee huizen, in Midden-Brabant.",
+      "url": "https://www.ggdhvb.nl/cursus/opvoeden-in-2-huizen/",
+      "bron": {
+        "url": "https://www.ggdhvb.nl/cursus/opvoeden-in-2-huizen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "tilburg",
+        "oisterwijk",
+        "hilvarenbeek",
+        "goirle",
+        "gilze-en-rijen",
+        "dongen",
+        "loon-op-zand",
+        "waalwijk",
+        "heusden"
+      ],
+      "herken": "opvoeden in 2 huizen|opvoeden in twee huizen",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Voor alle gescheiden ouders (Villa Pinedo), gratis via gemeente",
+      "omschrijving": "Online training van Villa Pinedo voor gescheiden ouders; gratis voor inwoners van de gemeenten die hem betalen.",
+      "url": "https://www.cjgleiden.nl/showcourses.asp?ac=view&cur_id=2458&web_id=222",
+      "bron": {
+        "url": "https://www.cjgleiden.nl/showcourses.asp?ac=view&cur_id=2458&web_id=222",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bodegraven-reeuwijk",
+        "gouda",
+        "hillegom",
+        "krimpenerwaard",
+        "leiden",
+        "lisse",
+        "teylingen",
+        "voorschoten",
+        "waddinxveen",
+        "zuidplas"
+      ],
+      "herken": "voor alle gescheiden ouders",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "KIES van Levvel",
+      "omschrijving": "Spel- en praatgroep KIES voor kinderen van gescheiden ouders (groep 5 tot en met 8), van Levvel.",
+      "url": "https://www.levvel.nl/folder/kies-training-voor-kinderen-groep-5-tm-8-met-gescheiden-ouders-2",
+      "bron": {
+        "url": "https://www.levvel.nl/folder/kies-training-voor-kinderen-groep-5-tm-8-met-gescheiden-ouders-2",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "aalsmeer",
+        "amstelveen",
+        "haarlemmermeer"
+      ],
+      "herken": "kies",
+      "domeinen": [
+        "levvel.nl"
+      ],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Jonge mantelzorgers Welzijnskwartier",
+      "omschrijving": "Steun en activiteiten voor jonge mantelzorgers van Welzijnskwartier in de Duin- en Bollenstreek.",
+      "url": "https://welzijnskwartier.nl/themas/mantelzorg/jonge-mantelzorger/",
+      "bron": {
+        "url": "https://welzijnskwartier.nl/themas/mantelzorg/jonge-mantelzorger/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "katwijk",
+        "noordwijk",
+        "hillegom",
+        "lisse",
+        "teylingen"
+      ],
+      "herken": "jonge mantelzorg",
+      "domeinen": [
+        "welzijnskwartier.nl"
+      ],
+      "label": {
+        "situaties": [
+          "mantelzorg"
+        ]
+      }
+    },
+    {
+      "naam": "Ouder- en Kindcafé Klets & Baby (Humanitas Twente)",
+      "omschrijving": "Gratis ouder- en kindcafé van Humanitas Twente in de bibliotheek.",
+      "url": "https://humanitastwente.nl/wat-we-doen/ouder-en-kindcafe-klets-baby/",
+      "bron": {
+        "url": "https://humanitastwente.nl/wat-we-doen/ouder-en-kindcafe-klets-baby/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "enschede",
+        "hengelo"
+      ],
+      "herken": "klets & baby",
+      "domeinen": [],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Ouder- en Kindcafé Klets & Dreumes (Humanitas Twente)",
+      "omschrijving": "Gratis ouder- en kindcafé van Humanitas Twente in de bibliotheek.",
+      "url": "https://humanitastwente.nl/wat-we-doen/ouder-en-kindcafe-klets-dreumes/",
+      "bron": {
+        "url": "https://humanitastwente.nl/wat-we-doen/ouder-en-kindcafe-klets-dreumes/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "enschede",
+        "hengelo"
+      ],
+      "herken": "klets & dreumes",
+      "domeinen": [],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Ouderkamer (Sylta)",
+      "omschrijving": "Ontmoetingsplek voor ouders op basisscholen en peuterspeelzalen, van Sylta.",
+      "url": "https://www.sylta.nl/thema/ouderkamer/",
+      "bron": {
+        "url": "https://www.sylta.nl/thema/ouderkamer/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "alkmaar",
+        "beverwijk",
+        "heemskerk",
+        "velsen"
+      ],
+      "herken": "ouderkamer",
+      "domeinen": [],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Stoere Schildpadden van Levvel",
+      "omschrijving": "Groepsprogramma van Levvel voor kinderen van gescheiden ouders.",
+      "url": "https://www.levvel.nl/folder/stoere-schildpadden-groepsprogramma-voor-kinderen-4-6-jaar-met-gescheiden-ouders",
+      "bron": {
+        "url": "https://www.levvel.nl/folder/stoere-schildpadden-groepsprogramma-voor-kinderen-4-6-jaar-met-gescheiden-ouders",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "aalsmeer",
+        "amstelveen",
+        "haarlemmermeer"
+      ],
+      "herken": "stoere schildpadden",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Dappere Dino's van Levvel",
+      "omschrijving": "Groepsprogramma van Levvel voor kinderen van gescheiden ouders.",
+      "url": "https://www.levvel.nl/folder/dappere-dinos-training-voor-kinderen-6-8-jaar-met-gescheiden-ouders",
+      "bron": {
+        "url": "https://www.levvel.nl/folder/dappere-dinos-training-voor-kinderen-6-8-jaar-met-gescheiden-ouders",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "aalsmeer",
+        "amstelveen",
+        "haarlemmermeer"
+      ],
+      "herken": "dappere dino",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Moeders Informeren Moeders (CJG Rijnmond)",
+      "omschrijving": "Vrijwillige ervaren moeders die moeders met een jong kind thuis bezoeken.",
+      "url": "https://cjgrijnmond.nl/ons-aanbod/mim",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/ons-aanbod/mim",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "schiedam",
+        "vlaardingen"
+      ],
+      "herken": "moeders informeren moeders|\\bmim\\b",
+      "domeinen": [],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Mantelzorgondersteuning Minters",
+      "omschrijving": "Gratis activiteiten en advies voor mantelzorgers, ook jonge mantelzorgers.",
+      "url": "https://www.minters.nl/onze-diensten/mantelzorg",
+      "bron": {
+        "url": "https://www.minters.nl/onze-diensten/mantelzorg",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "maassluis",
+        "vlaardingen",
+        "schiedam"
+      ],
+      "herken": "minters",
+      "domeinen": [
+        "minters.nl"
+      ],
+      "label": {
+        "situaties": [
+          "mantelzorg"
+        ]
+      }
+    },
+    {
+      "naam": "ScheidingsATLAS (GGD Gooi en Vechtstreek)",
+      "omschrijving": "Gratis groepstraining voor gescheiden ouders van de GGD Gooi en Vechtstreek.",
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/scheidingsatlas/",
+      "bron": {
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/scheidingsatlas/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "blaricum",
+        "gooise-meren",
+        "hilversum",
+        "huizen",
+        "laren",
+        "wijdemeren"
+      ],
+      "herken": "scheidingsatlas",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Opvoedadvies middelen en gamen (Jellinek Preventie, regio ZOU)",
+      "omschrijving": "Gratis advies voor ouders over alcohol, drugs, roken/vapen en gamen.",
+      "url": "https://zorg4zeist.nl/nieuws/gratis-advies-over-opvoeding-middelengebruik-rokenvapen-alcohol-drugs-gamen",
+      "bron": {
+        "url": "https://zorg4zeist.nl/nieuws/gratis-advies-over-opvoeding-middelengebruik-rokenvapen-alcohol-drugs-gamen",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bunnik",
+        "de-bilt",
+        "utrechtse-heuvelrug",
+        "wijk-bij-duurstede",
+        "zeist"
+      ],
+      "herken": "jellinek",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "verslaving-en-gamen"
+        ]
+      }
+    },
+    {
+      "naam": "InHuis Steungezinnen (Yunio)",
+      "omschrijving": "Vrijwillige steungezinnen die een kind regelmatig opvangen, via Yunio.",
+      "url": "https://www.yunio.nl/coaching/inhuis-steungezinnen/",
+      "bron": {
+        "url": "https://www.yunio.nl/coaching/inhuis-steungezinnen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "winterswijk",
+        "berkelland",
+        "oost-gelre",
+        "oude-ijsselstreek",
+        "bronckhorst",
+        "aalten",
+        "doetinchem"
+      ],
+      "herken": "inhuis|steungezin",
+      "domeinen": [],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Handjehelpen",
+      "omschrijving": "Vrijwilligers die gezinnen helpen met een kind met een beperking, ziekte of zorgvraag.",
+      "url": "https://www.handjehelpen.nl/hulp-nodig",
+      "bron": {
+        "url": "https://www.handjehelpen.nl/hulp-nodig",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "utrecht",
+        "zeist",
+        "de-bilt",
+        "utrechtse-heuvelrug",
+        "bunnik",
+        "houten",
+        "nieuwegein",
+        "vijfheerenlanden",
+        "ijsselstein",
+        "montfoort",
+        "oudewater",
+        "lopik",
+        "de-ronde-venen",
+        "stichtse-vecht",
+        "woerden",
+        "amsterdam",
+        "ouder-amstel",
+        "uithoorn"
+      ],
+      "herken": "handjehelpen",
+      "domeinen": [
+        "handjehelpen.nl"
+      ],
+      "label": {
+        "situaties": [
+          "mantelzorg",
+          "langdurig-ziek",
+          "verstandelijke-beperking"
+        ]
+      }
+    },
+    {
+      "naam": "Ouders voor Elkaar (maatjes bij scheiding)",
+      "omschrijving": "Gratis maatje voor gescheiden ouders: een ervaren ouder loopt een tijdje met u op.",
+      "url": "https://www.oudersvoorelkaar.nl/",
+      "bron": {
+        "url": "https://www.oudersvoorelkaar.nl/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "vijfheerenlanden",
+        "houten",
+        "nieuwegein",
+        "ijsselstein",
+        "lopik"
+      ],
+      "herken": "ouders voor elkaar",
+      "domeinen": [
+        "oudersvoorelkaar.nl"
+      ],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Ouderschap & opvoeden (Sylta)",
+      "omschrijving": "Hulp en advies bij opvoedvragen van Sylta.",
+      "url": "https://www.sylta.nl/thema/ouderschap-opvoeden/",
+      "bron": {
+        "url": "https://www.sylta.nl/thema/ouderschap-opvoeden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "alkmaar",
+        "bergen-nh",
+        "beverwijk",
+        "castricum",
+        "den-helder",
+        "enkhuizen",
+        "heemskerk",
+        "heiloo",
+        "hoorn",
+        "schagen",
+        "uitgeest",
+        "velsen"
+      ],
+      "herken": "sylta",
+      "domeinen": [],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Brussengroep 8-12 (Ypse)",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met een broer of zus met een beperking of psychische problemen.",
+      "url": "https://www.ypse.nl/trainingen/brussengroep-8-12/",
+      "bron": {
+        "url": "https://www.ypse.nl/trainingen/brussengroep-8-12/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bernheze",
+        "boekel",
+        "boxtel",
+        "s-hertogenbosch",
+        "land-van-cuijk",
+        "maasdriel",
+        "maashorst",
+        "meierijstad",
+        "oss",
+        "sint-michielsgestel",
+        "vught",
+        "zaltbommel"
+      ],
+      "herken": "brus",
+      "domeinen": [
+        "ypse.nl"
+      ],
+      "label": {
+        "situaties": [
+          "mantelzorg"
+        ]
+      }
+    },
+    {
+      "naam": "Peuter in zicht (GGD Hart voor Brabant, Midden-Brabant)",
+      "omschrijving": "Oudercursus van de GGD Hart voor Brabant in Midden-Brabant.",
+      "url": "https://www.ggdhvb.nl/cursus/oudercursus-peuter-in-zicht-middenbrabant/",
+      "bron": {
+        "url": "https://www.ggdhvb.nl/cursus/oudercursus-peuter-in-zicht-middenbrabant/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "tilburg",
+        "oisterwijk",
+        "hilvarenbeek",
+        "goirle",
+        "gilze-en-rijen",
+        "dongen",
+        "loon-op-zand",
+        "waalwijk",
+        "heusden"
+      ],
+      "herken": "peuter in zicht",
+      "domeinen": [],
+      "label": {}
+    },
+    {
+      "naam": "Opvoeden & zo (GGD Hart voor Brabant)",
+      "omschrijving": "Oudercursus van de GGD Hart voor Brabant in Midden-Brabant.",
+      "url": "https://www.ggdhvb.nl/cursus/oudercursus-opvoeden-en-zo/",
+      "bron": {
+        "url": "https://www.ggdhvb.nl/cursus/oudercursus-opvoeden-en-zo/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "tilburg",
+        "oisterwijk",
+        "hilvarenbeek",
+        "goirle",
+        "gilze-en-rijen",
+        "dongen",
+        "loon-op-zand",
+        "waalwijk",
+        "heusden"
+      ],
+      "herken": "opvoeden & zo|opvoeden en zo",
+      "domeinen": [],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Omgaan met pubers (GGD Hart voor Brabant, Midden-Brabant)",
+      "omschrijving": "Oudercursus van de GGD Hart voor Brabant in Midden-Brabant.",
+      "url": "https://www.ggdhvb.nl/cursus/omgaan-met-pubers-midden-brabant/",
+      "bron": {
+        "url": "https://www.ggdhvb.nl/cursus/omgaan-met-pubers-midden-brabant/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "tilburg",
+        "oisterwijk",
+        "hilvarenbeek",
+        "goirle",
+        "gilze-en-rijen",
+        "dongen",
+        "loon-op-zand",
+        "waalwijk",
+        "heusden"
+      ],
+      "herken": "omgaan met pubers",
+      "domeinen": [],
+      "label": {}
+    },
+    {
+      "naam": "#Opladers: ouders verbinden",
+      "omschrijving": "Beweging waarin ouders vragen over opvoeden met elkaar delen en elkaar helpen.",
+      "url": "https://mijnopladers.nl",
+      "bron": {
+        "url": "https://mijnopladers.nl",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "aalten",
+        "berkelland",
+        "brummen",
+        "epe",
+        "heerde",
+        "lochem",
+        "oude-ijsselstreek",
+        "zutphen"
+      ],
+      "herken": "opladers",
+      "domeinen": [
+        "mijnopladers.nl"
+      ],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Omgaan met pubers (GGD Gelderland-Midden)",
+      "omschrijving": "Cursus van de GGD voor ouders van 12- tot en met 16-jarigen.",
+      "url": "https://ggdgm.nl/kind-opvoeding/jongeren-12-18-jaar/cursussen-en-bijeenkomsten-12-tot-18-jaar/omgaan-met-pubers",
+      "bron": {
+        "url": "https://ggdgm.nl/kind-opvoeding/jongeren-12-18-jaar/cursussen-en-bijeenkomsten-12-tot-18-jaar/omgaan-met-pubers",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "arnhem",
+        "doesburg",
+        "duiven",
+        "lingewaard",
+        "overbetuwe",
+        "renkum",
+        "rheden",
+        "rozendaal",
+        "westervoort",
+        "zevenaar"
+      ],
+      "herken": "omgaan met pubers",
+      "domeinen": [],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Kind in Scheiding Zeeland",
+      "omschrijving": "Zeeuws platform bij scheiding: advies en trainingen voor ouders (ScheidingsATLAS, online Villa Pinedo) en groepen voor kinderen (Stoere Schildpadden, Dappere Dino's) op locaties in de regio.",
+      "url": "https://kindinscheidingzeeland.nl/trainingen/",
+      "bron": {
+        "url": "https://kindinscheidingzeeland.nl/trainingen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "borsele",
+        "goes",
+        "hulst",
+        "kapelle",
+        "middelburg",
+        "noord-beveland",
+        "reimerswaal",
+        "schouwen-duiveland",
+        "sluis",
+        "terneuzen",
+        "tholen",
+        "veere",
+        "vlissingen"
+      ],
+      "herken": "kind in scheiding zeeland|scheidingsatlas",
+      "domeinen": [
+        "kindinscheidingzeeland.nl"
+      ],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Ouderplatform Zuid-Holland Zuid",
+      "omschrijving": "Platform voor en door ouders van kinderen met een extra uitdaging in de ontwikkeling: kennis over jeugdhulp, pgb en passend onderwijs, lotgenotencontact en belangenbehartiging.",
+      "url": "https://sites.google.com/site/ouderszhz/",
+      "bron": {
+        "url": "https://sites.google.com/site/ouderszhz/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "alblasserdam",
+        "dordrecht",
+        "gorinchem",
+        "hardinxveld-giessendam",
+        "hendrik-ido-ambacht",
+        "hoeksche-waard",
+        "molenlanden",
+        "papendrecht",
+        "sliedrecht",
+        "zwijndrecht"
+      ],
+      "herken": "ouderplatform zuid-holland zuid|ouderszhz",
+      "domeinen": [
+        "sites.google.com/site/ouderszhz"
+      ],
+      "label": {
+        "situaties": [
+          "verstandelijke-beperking",
+          "autisme"
+        ]
+      }
+    },
+    {
+      "naam": "Opvoeden van een meerling (GGD Gelderland-Midden)",
+      "omschrijving": "Gratis cursus van drie avonden voor ouders van meerlingen van 1,5 tot 3,5 jaar.",
+      "url": "https://ggdgm.nl/kind-opvoeding/kinderen-0-4-jaar/cursussen-en-bijeenkomsten-0-tot-4-jaar/opvoeden-van-een-meerling",
+      "bron": {
+        "url": "https://ggdgm.nl/kind-opvoeding/kinderen-0-4-jaar/cursussen-en-bijeenkomsten-0-tot-4-jaar/opvoeden-van-een-meerling",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "arnhem",
+        "doesburg",
+        "duiven",
+        "lingewaard",
+        "overbetuwe",
+        "renkum",
+        "rheden",
+        "rozendaal",
+        "westervoort",
+        "zevenaar"
+      ],
+      "herken": "meerling",
+      "domeinen": [
+        "ggdgm.nl/kind-opvoeding/kinderen-0-4-jaar/cursussen-en-bijeenkomsten-0-tot-4-jaar/opvoeden-van-een-meerling"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "Stevig Ouderschap (GGD Gelderland-Zuid)",
+      "omschrijving": "Zes huisbezoeken van een jeugdverpleegkundige voor ouders die net een kind hebben gekregen en steun kunnen gebruiken.",
+      "url": "https://ggdgelderlandzuid.nl/jeugdgezondheidszorg/ons-aanbod/stevig-ouderschap/",
+      "bron": {
+        "url": "https://ggdgelderlandzuid.nl/jeugdgezondheidszorg/ons-aanbod/stevig-ouderschap/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "buren",
+        "culemborg",
+        "neder-betuwe",
+        "tiel",
+        "west-betuwe",
+        "west-maas-en-waal"
+      ],
+      "herken": "stevig ouderschap",
+      "domeinen": [
+        "ggdgelderlandzuid.nl/jeugdgezondheidszorg/ons-aanbod/stevig-ouderschap"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "Jonge mantelzorgers (Socius)",
+      "omschrijving": "Steun en activiteiten voor kinderen en jongeren die thuis zorgen voor een ziek gezinslid of een gezinslid met een beperking.",
+      "url": "https://www.socius-md.nl/ondersteuning/jonge-mantelzorger",
+      "bron": {
+        "url": "https://www.socius-md.nl/ondersteuning/jonge-mantelzorger",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "beverwijk",
+        "heemskerk",
+        "velsen"
+      ],
+      "herken": "jonge mantelzorger",
+      "domeinen": [
+        "socius-md.nl/ondersteuning/jonge-mantelzorger"
+      ],
+      "label": {
+        "situaties": [
+          "mantelzorg",
+          "langdurig-ziek"
+        ]
+      }
+    },
+    {
+      "naam": "Kind naar Gezonder Gewicht (Sylta)",
+      "omschrijving": "Gratis begeleiding van gezinnen met een kind van 4 tot 12 jaar met overgewicht of obesitas.",
+      "url": "https://www.sylta.nl/thema/kind-naar-gezonder-gewicht/",
+      "bron": {
+        "url": "https://www.sylta.nl/thema/kind-naar-gezonder-gewicht/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "alkmaar",
+        "bergen-nh",
+        "castricum",
+        "den-helder",
+        "dijk-en-waard",
+        "drechterland",
+        "enkhuizen",
+        "heiloo",
+        "hollands-kroon",
+        "hoorn",
+        "koggenland",
+        "medemblik",
+        "opmeer",
+        "schagen",
+        "stede-broec",
+        "texel"
+      ],
+      "herken": "gezonder gewicht",
+      "domeinen": [
+        "sylta.nl/thema/kind-naar-gezonder-gewicht"
+      ],
+      "label": {
+        "situaties": [
+          "overgewicht"
+        ]
+      }
+    },
+    {
+      "naam": "Scheidingsplein BUCH",
+      "omschrijving": "Informatie en hulp bij scheiden voor inwoners van Bergen, Uitgeest, Castricum en Heiloo.",
+      "url": "https://scheidingsplein.nl/buch/",
+      "bron": {
+        "url": "https://scheidingsplein.nl/buch/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bergen-nh",
+        "uitgeest",
+        "castricum",
+        "heiloo"
+      ],
+      "herken": "scheidingsplein",
+      "domeinen": [
+        "scheidingsplein.nl/buch"
+      ],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "KOPP/KOV doe- en praatgroep 8-12 jaar (Pro Persona)",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar van ouders met psychische of verslavingsproblemen; twee keer per jaar start een groep.",
+      "url": "https://www.propersona.nl/preventie/kopp-kov-doe-praatgroep-8-12-jaar/",
+      "bron": {
+        "url": "https://www.propersona.nl/preventie/kopp-kov-doe-praatgroep-8-12-jaar/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "nijmegen",
+        "berg-en-dal",
+        "beuningen",
+        "druten",
+        "heumen",
+        "lingewaard",
+        "wijchen"
+      ],
+      "herken": "kopp|kov",
+      "domeinen": [
+        "propersona.nl/preventie/kopp-kov"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "KIES Nijverdal (Avedan)",
+      "omschrijving": "Gratis spel- en praatgroep van Avedan voor kinderen van 7 tot en met 12 jaar met gescheiden ouders, in Nijverdal.",
+      "url": "https://www.avedan.nl/activiteit/kieshellendoorn/",
+      "bron": {
+        "url": "https://www.avedan.nl/activiteit/kieshellendoorn/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "hellendoorn",
+        "wierden",
+        "twenterand"
+      ],
+      "herken": "kies",
+      "domeinen": [
+        "avedan.nl/activiteit/kieshellendoorn"
+      ],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Kikkergroep en Vingers in je oren (Sociaal Werk Oldambt)",
+      "omschrijving": "Trainingen voor kinderen van 4 tot 7 en 8 tot 12 jaar die ruzie of spanningen tussen hun ouders meemaken; twee keer per jaar.",
+      "url": "https://www.sociaalwerkoldambt.nl/kinderen/kindhulpverlening/",
+      "bron": {
+        "url": "https://www.sociaalwerkoldambt.nl/kinderen/kindhulpverlening/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "veendam",
+        "stadskanaal",
+        "pekela",
+        "oldambt"
+      ],
+      "herken": "kikkergroep|vingers in je oren",
+      "domeinen": [
+        "sociaalwerkoldambt.nl/kinderen/kindhulpverlening"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "KOPP/KOV praatgroep 8-12 (Ypse)",
+      "omschrijving": "Gratis doe- en praatgroep van Ypse voor kinderen van 8 tot 12 jaar van ouders met psychische of verslavingsproblemen.",
+      "url": "https://www.ypse.nl/trainingen/kopp-doe-praatgroep-8-12/",
+      "bron": {
+        "url": "https://www.ypse.nl/trainingen/kopp-doe-praatgroep-8-12/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bernheze",
+        "boekel",
+        "boxtel",
+        "s-hertogenbosch",
+        "land-van-cuijk",
+        "maasdriel",
+        "maashorst",
+        "meierijstad",
+        "oss",
+        "sint-michielsgestel",
+        "vught",
+        "zaltbommel"
+      ],
+      "herken": "kopp|kov",
+      "domeinen": [
+        "ypse.nl/trainingen/kopp"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "Brussengroep (CJG Nunspeet, Elburg, Oldebroek)",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met een broer of zus met een beperking, ziekte of stoornis; in Elburg.",
+      "url": "https://www.cjgnunspeet.nl/cursussen/brussengroep/",
+      "bron": {
+        "url": "https://www.cjgnunspeet.nl/cursussen/brussengroep/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "elburg",
+        "oldebroek",
+        "nunspeet"
+      ],
+      "herken": "brussen|brusjes",
+      "domeinen": [
+        "cjgnunspeet.nl/cursussen/brussengroep",
+        "cjgelburg.nl"
+      ],
+      "label": {
+        "situaties": [
+          "mantelzorg"
+        ]
+      }
+    },
+    {
+      "naam": "KOPP/KOV doe- en praatgroep 8-12 jaar (Pro Persona, Rivierenland)",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar van ouders met psychische of verslavingsproblemen; één keer per jaar start een groep.",
+      "url": "https://www.propersona.nl/preventie/kopp-kov-doe-praatgroep-8-12-jaar/",
+      "bron": {
+        "url": "https://www.propersona.nl/preventie/kopp-kov-doe-praatgroep-8-12-jaar/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "buren",
+        "culemborg",
+        "neder-betuwe",
+        "tiel",
+        "west-maas-en-waal",
+        "west-betuwe"
+      ],
+      "herken": "kopp|kov",
+      "domeinen": [
+        "propersona.nl/preventie/kopp-kov"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "KOPP/KOV doe- en praatgroep 8-12 jaar (Pro Persona, Arnhem e.o.)",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar van ouders met psychische of verslavingsproblemen; een à twee keer per jaar start een groep.",
+      "url": "https://www.propersona.nl/preventie/kopp-kov-doe-praatgroep-8-12-jaar/",
+      "bron": {
+        "url": "https://www.propersona.nl/preventie/kopp-kov-doe-praatgroep-8-12-jaar/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "arnhem",
+        "duiven",
+        "renkum",
+        "rheden",
+        "rozendaal",
+        "westervoort"
+      ],
+      "herken": "kopp|kov",
+      "domeinen": [
+        "propersona.nl/preventie/kopp-kov"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "Minibrussen 6-8 (Ypse)",
+      "omschrijving": "Groep voor kinderen van 6 tot 8 jaar met een broer of zus met een beperking of psychische problemen.",
+      "url": "https://www.ypse.nl/trainingen/minibrussen-6-8/",
+      "bron": {
+        "url": "https://www.ypse.nl/trainingen/minibrussen-6-8/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bernheze",
+        "boekel",
+        "boxtel",
+        "s-hertogenbosch",
+        "land-van-cuijk",
+        "maasdriel",
+        "maashorst",
+        "meierijstad",
+        "oss",
+        "sint-michielsgestel",
+        "vught",
+        "zaltbommel"
+      ],
+      "herken": "minibrus",
+      "domeinen": [
+        "ypse.nl/trainingen/minibrussen-6-8"
+      ],
+      "label": {
+        "situaties": [
+          "mantelzorg"
+        ]
+      }
+    },
+    {
+      "naam": "Piep zei de Muis (Ypse)",
+      "omschrijving": "Groep voor kinderen van 5 tot 8 jaar die in een gespannen thuissituatie opgroeien.",
+      "url": "https://www.ypse.nl/trainingen/piep-zei-de-muis/",
+      "bron": {
+        "url": "https://www.ypse.nl/trainingen/piep-zei-de-muis/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bernheze",
+        "boekel",
+        "boxtel",
+        "s-hertogenbosch",
+        "land-van-cuijk",
+        "maasdriel",
+        "maashorst",
+        "meierijstad",
+        "oss",
+        "sint-michielsgestel",
+        "vught",
+        "zaltbommel"
+      ],
+      "herken": "piep zei",
+      "domeinen": [
+        "ypse.nl/trainingen/piep-zei-de-muis"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "KOPP/KOV jongerengroep 12-16 (Ypse)",
+      "omschrijving": "Groep voor jongeren van 12 tot 16 jaar van ouders met psychische of verslavingsproblemen.",
+      "url": "https://www.ypse.nl/trainingen/kopp-kov-jongerengroep-12-16-jaar/",
+      "bron": {
+        "url": "https://www.ypse.nl/trainingen/kopp-kov-jongerengroep-12-16-jaar/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bernheze",
+        "boekel",
+        "boxtel",
+        "s-hertogenbosch",
+        "land-van-cuijk",
+        "maasdriel",
+        "maashorst",
+        "meierijstad",
+        "oss",
+        "sint-michielsgestel",
+        "vught",
+        "zaltbommel"
+      ],
+      "herken": "kopp.*12.?16|kov.*12.?16",
+      "domeinen": [
+        "ypse.nl/trainingen/kopp-kov-jongerengroep-12-16-jaar"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "Plezier op school (Ypse)",
+      "omschrijving": "Training voor kinderen in groep 8 die opzien tegen de overstap naar de middelbare school.",
+      "url": "https://www.ypse.nl/trainingen/plezier-op-school/",
+      "bron": {
+        "url": "https://www.ypse.nl/trainingen/plezier-op-school/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bernheze",
+        "boekel",
+        "boxtel",
+        "s-hertogenbosch",
+        "land-van-cuijk",
+        "maasdriel",
+        "maashorst",
+        "meierijstad",
+        "oss",
+        "sint-michielsgestel",
+        "vught",
+        "zaltbommel"
+      ],
+      "herken": "plezier op school",
+      "domeinen": [
+        "ypse.nl/trainingen/plezier-op-school"
+      ],
+      "label": {
+        "situaties": [
+          "gepest"
+        ]
+      }
+    },
+    {
+      "naam": "STARR (Ypse)",
+      "omschrijving": "Groepstraining voor jongeren met somberheidsklachten.",
+      "url": "https://www.ypse.nl/trainingen/starr/",
+      "bron": {
+        "url": "https://www.ypse.nl/trainingen/starr/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "boxtel",
+        "s-hertogenbosch",
+        "maasdriel",
+        "sint-michielsgestel",
+        "vught",
+        "zaltbommel"
+      ],
+      "herken": "starr",
+      "domeinen": [
+        "ypse.nl/trainingen/starr"
+      ],
+      "label": {
+        "situaties": [
+          "angst-of-somberheid"
+        ]
+      }
+    },
+    {
+      "naam": "Be Proud (Ypse)",
+      "omschrijving": "Groep voor jongeren van 16 tot 21 jaar met vragen over geaardheid of genderidentiteit.",
+      "url": "https://www.ypse.nl/trainingen/be-proud/",
+      "bron": {
+        "url": "https://www.ypse.nl/trainingen/be-proud/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bernheze",
+        "boekel",
+        "boxtel",
+        "s-hertogenbosch",
+        "land-van-cuijk",
+        "maasdriel",
+        "maashorst",
+        "meierijstad",
+        "oss",
+        "sint-michielsgestel",
+        "vught",
+        "zaltbommel"
+      ],
+      "herken": "be proud",
+      "domeinen": [
+        "ypse.nl/trainingen/be-proud"
+      ],
+      "label": {
+        "situaties": [
+          "genderidentiteit"
+        ]
+      }
+    },
+    {
+      "naam": "STARr van GGZ Rivierduinen",
+      "omschrijving": "Gratis training van GGZ Rivierduinen voor jongeren van 12 tot 18 jaar met sombere buien of lichte depressieve klachten.",
+      "url": "https://www.cjgleiden.nl/showcourses.asp?ac=view&cur_id=1508&web_id=222",
+      "bron": {
+        "url": "https://www.cjgvoorschoten.nl/showcourses.asp?ac=view&cur_id=1508&web_id=236",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "hillegom",
+        "katwijk",
+        "leiden",
+        "lisse",
+        "noordwijk",
+        "oegstgeest",
+        "teylingen",
+        "voorschoten",
+        "zoeterwoude"
+      ],
+      "herken": "starr",
+      "domeinen": [
+        "cur_id=1508"
+      ],
+      "label": {
+        "situaties": [
+          "angst-of-somberheid"
+        ]
+      }
+    },
+    {
+      "naam": "Piep zei de muis (Avedan, heel Twente)",
+      "omschrijving": "Gratis groep voor kinderen van 4 tot en met 7 jaar die thuis spanning of stress meemaken; kinderen uit heel Twente.",
+      "url": "https://www.avedan.nl/activiteit/piepzeidemuis_najaar/",
+      "bron": {
+        "url": "https://www.avedan.nl/activiteit/piepzeidemuis_najaar/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "almelo",
+        "borne",
+        "dinkelland",
+        "enschede",
+        "haaksbergen",
+        "hellendoorn",
+        "hengelo",
+        "hof-van-twente",
+        "losser",
+        "oldenzaal",
+        "rijssen-holten",
+        "tubbergen",
+        "twenterand",
+        "wierden"
+      ],
+      "herken": "piep zei",
+      "domeinen": [
+        "avedan.nl/activiteit/piepzeidemuis"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "Billy Boem (Twente)",
+      "omschrijving": "Gratis kinderclub voor kinderen van 8 tot en met 12 jaar die thuis veel spanning meemaken, voor inwoners van de veertien Twentse gemeenten.",
+      "url": "https://www.wijkrachtacademie.nl/aanbod/item/billy-boem-hengelo-eo",
+      "bron": {
+        "url": "https://www.wijkrachtacademie.nl/aanbod/item/billy-boem-hengelo-eo",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "almelo",
+        "borne",
+        "dinkelland",
+        "enschede",
+        "haaksbergen",
+        "hellendoorn",
+        "hengelo",
+        "hof-van-twente",
+        "losser",
+        "oldenzaal",
+        "rijssen-holten",
+        "tubbergen",
+        "twenterand",
+        "wierden"
+      ],
+      "herken": "billy boem",
+      "domeinen": [
+        "billy"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "BRAM: gesprekken na scheiding (Twente)",
+      "omschrijving": "Gratis gesprekken voor kinderen en jongeren na een scheiding, voor de veertien Twentse gemeenten.",
+      "url": "https://www.avedan.nl/gemeentepagina/bram/",
+      "bron": {
+        "url": "https://www.avedan.nl/gemeentepagina/bram/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "almelo",
+        "borne",
+        "dinkelland",
+        "enschede",
+        "haaksbergen",
+        "hellendoorn",
+        "hengelo",
+        "hof-van-twente",
+        "losser",
+        "oldenzaal",
+        "rijssen-holten",
+        "tubbergen",
+        "twenterand",
+        "wierden"
+      ],
+      "herken": "bram",
+      "domeinen": [
+        "bram"
+      ],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Rouwgroepen kinderen en jongeren (Rouwbegeleiding West-Brabant, WijZijn)",
+      "omschrijving": "Gespreksgroepen voor kinderen en jongeren die een familielid hebben verloren, in Roosendaal en Bergen op Zoom.",
+      "url": "https://www.wijzijn.nl/diensten/rouwbegeleiding",
+      "bron": {
+        "url": "https://www.wijzijn.nl/diensten/rouwbegeleiding",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bergen-op-zoom",
+        "roosendaal",
+        "rucphen",
+        "tholen",
+        "steenbergen",
+        "woensdrecht"
+      ],
+      "herken": "rouw",
+      "domeinen": [
+        "wijzijn.nl/diensten/rouwbegeleiding"
+      ],
+      "label": {
+        "situaties": [
+          "rouw"
+        ]
+      }
+    },
+    {
+      "naam": "Gezinsmaatjes (SMWO)",
+      "omschrijving": "Vrijwilligers die een gezin een tijd steunen bij opvoeden en dagelijkse dingen.",
+      "url": "https://www.smwo.nl/dienstverlening/opvoeding-en-opgroeien/gezinsmaatjes",
+      "bron": {
+        "url": "https://www.smwo.nl/dienstverlening/opvoeding-en-opgroeien/gezinsmaatjes",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "goes",
+        "borsele",
+        "noord-beveland",
+        "kapelle"
+      ],
+      "herken": "gezinsmaatje",
+      "domeinen": [
+        "smwo.nl/dienstverlening/opvoeding-en-opgroeien/gezinsmaatjes"
+      ],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Opvoeden en Opgroeien (CJG+ de Kempen)",
+      "omschrijving": "Hybride training (online plus bijeenkomsten) voor ouders van kinderen van 0-4, 4-12 of 12-18 jaar.",
+      "url": "https://www.kempengemeenten.nl/trainingen-door-cjg",
+      "bron": {
+        "url": "https://www.kempengemeenten.nl/welke-ondersteuning-bij-opvoeden-biedt-cjg-aan-u-enof-uw-kind",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bergeijk",
+        "bladel",
+        "eersel",
+        "reusel-de-mierden"
+      ],
+      "herken": "opvoeden en opgroeien",
+      "domeinen": [
+        "kempengemeenten.nl/trainingen-door-cjg"
+      ],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Kind en Scheiding (CJG+ de Kempen)",
+      "omschrijving": "Online training voor gescheiden ouders, met een training voor kinderen.",
+      "url": "https://www.kempengemeenten.nl/trainingen-door-cjg",
+      "bron": {
+        "url": "https://www.kempengemeenten.nl/welke-ondersteuning-bij-opvoeden-biedt-cjg-aan-u-enof-uw-kind",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "bergeijk",
+        "bladel",
+        "eersel",
+        "reusel-de-mierden"
+      ],
+      "herken": "kind en scheiding",
+      "domeinen": [
+        "kempengemeenten.nl/trainingen-door-cjg"
+      ],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Integrale Vroeghulp (Sylta)",
+      "omschrijving": "Gratis meedenken voor ouders die zich zorgen maken over de ontwikkeling van hun kind van 0 tot 7 jaar.",
+      "url": "https://www.sylta.nl/thema/integrale-vroeghulp-voor-kinderen-ivh/",
+      "bron": {
+        "url": "https://www.sylta.nl/thema/integrale-vroeghulp-voor-kinderen-ivh/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "alkmaar",
+        "bergen-nh",
+        "castricum",
+        "den-helder",
+        "drechterland",
+        "enkhuizen",
+        "dijk-en-waard",
+        "heiloo",
+        "hollands-kroon",
+        "hoorn",
+        "koggenland",
+        "medemblik",
+        "opmeer",
+        "schagen",
+        "stede-broec",
+        "texel",
+        "uitgeest"
+      ],
+      "herken": "vroeghulp",
+      "domeinen": [
+        "www.sylta.nl/thema/integrale-vroeghulp-voor-kinderen-ivh"
+      ],
+      "label": {}
+    },
+    {
+      "naam": "Mantelzorgondersteuning (Sylta)",
+      "omschrijving": "Ondersteuning voor mantelzorgers, ook ouders van een kind dat extra zorg nodig heeft.",
+      "url": "https://www.sylta.nl/thema/mantelzorg-zorg-bieden-aan-anderen/",
+      "bron": {
+        "url": "https://www.sylta.nl/thema/mantelzorg-zorg-bieden-aan-anderen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "alkmaar",
+        "bergen-nh",
+        "beverwijk",
+        "castricum",
+        "den-helder",
+        "drechterland",
+        "enkhuizen",
+        "heemskerk",
+        "heiloo",
+        "hoorn",
+        "koggenland",
+        "medemblik",
+        "opmeer",
+        "schagen",
+        "stede-broec",
+        "uitgeest",
+        "velsen"
+      ],
+      "herken": "mantelzorg",
+      "domeinen": [
+        "www.sylta.nl/thema/mantelzorg-zorg-bieden-aan-anderen"
+      ],
+      "label": {
+        "situaties": [
+          "mantelzorg"
+        ]
+      }
+    },
+    {
+      "naam": "JENS Maatje (gezin en kind)",
+      "omschrijving": "Een vrijwilliger van JENS helpt een gezin enkele weken met praktische zaken en plannen; aanmelden via een verwijzer.",
+      "url": "https://jenshelpt.nl/2026/06/16/jens-maatje-gezin-en-kind/",
+      "bron": {
+        "url": "https://jenshelpt.nl/2026/06/16/jens-maatje-gezin-en-kind/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "heerlen",
+        "landgraaf",
+        "voerendaal"
+      ],
+      "herken": "JENS Maatje",
+      "domeinen": [
+        "jenshelpt.nl/2026/06/16/jens-maatje-gezin-en-kind"
+      ]
+    },
+    {
+      "naam": "Steungezinnen (Versa Welzijn, BEL)",
+      "omschrijving": "Een vrijwillig steungezin vangt een kind regelmatig op, zodat ouders even lucht krijgen.",
+      "url": "https://www.versawelzijn.nl/ons-aanbod/steungezinnen/",
+      "bron": {
+        "url": "https://www.versawelzijn.nl/ons-aanbod/steungezinnen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "blaricum",
+        "eemnes",
+        "laren"
+      ],
+      "herken": "Steungezinnen",
+      "domeinen": [
+        "www.versawelzijn.nl/ons-aanbod/steungezinnen"
+      ],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Samen Oplopen (Versa Welzijn)",
+      "omschrijving": "Een vrijwilliger loopt een half jaar tot twee jaar mee met een gezin met jonge kinderen.",
+      "url": "https://www.versawelzijn.nl/ons-aanbod/samen-oplopen-bel/",
+      "bron": {
+        "url": "https://www.versawelzijn.nl/ons-aanbod/samen-oplopen-bel/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "blaricum",
+        "eemnes",
+        "laren",
+        "hilversum"
+      ],
+      "herken": "Samen Oplopen",
+      "domeinen": [
+        "www.versawelzijn.nl/ons-aanbod/samen-oplopen-bel"
+      ],
+      "label": {
+        "voorIedereen": true
+      }
+    },
+    {
+      "naam": "Scheiden in Friesland",
+      "omschrijving": "Provinciaal platform met informatie over scheiden voor (ex-)partners en voor kinderen en jongeren in Friesland.",
+      "url": "https://www.scheideninfriesland.nl",
+      "bron": {
+        "url": "https://www.scheideninfriesland.nl",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "achtkarspelen",
+        "ameland",
+        "dantumadiel",
+        "de-fryske-marren",
+        "harlingen",
+        "heerenveen",
+        "leeuwarden",
+        "noardeast-fryslan",
+        "ooststellingwerf",
+        "opsterland",
+        "schiermonnikoog",
+        "smallingerland",
+        "terschelling",
+        "tytsjerksteradiel",
+        "sudwest-fryslan",
+        "vlieland",
+        "weststellingwerf",
+        "waadhoeke"
+      ],
+      "herken": "Scheiden in Friesland",
+      "domeinen": [
+        "www.scheideninfriesland.nl"
+      ],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Kindergroep KOPP/KOV (Emergis)",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met een ouder met psychische problemen of een verslaving; heel Zeeland.",
+      "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+      "bron": {
+        "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "borsele",
+        "goes",
+        "hulst",
+        "kapelle",
+        "middelburg",
+        "noord-beveland",
+        "reimerswaal",
+        "schouwen-duiveland",
+        "sluis",
+        "terneuzen",
+        "tholen",
+        "veere",
+        "vlissingen"
+      ],
+      "herken": "kindergroep|kopp",
+      "domeinen": []
+    },
+    {
+      "naam": "Jongerengroep KOPP/KOV (Emergis)",
+      "omschrijving": "Groep voor jongeren van 12 tot 18 jaar met een ouder met psychische problemen of een verslaving; heel Zeeland.",
+      "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+      "bron": {
+        "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "borsele",
+        "goes",
+        "hulst",
+        "kapelle",
+        "middelburg",
+        "noord-beveland",
+        "reimerswaal",
+        "schouwen-duiveland",
+        "sluis",
+        "terneuzen",
+        "tholen",
+        "veere",
+        "vlissingen"
+      ],
+      "herken": "jongerengroep|kopp/kov",
+      "domeinen": []
+    },
+    {
+      "naam": "Brusjesgroep (Emergis)",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met een broer of zus met een beperking, ziekte of psychische problemen; gratis, heel Zeeland (in de Oosterschelderegio samen met SMWO).",
+      "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+      "bron": {
+        "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "borsele",
+        "goes",
+        "hulst",
+        "kapelle",
+        "middelburg",
+        "noord-beveland",
+        "reimerswaal",
+        "schouwen-duiveland",
+        "sluis",
+        "terneuzen",
+        "tholen",
+        "veere",
+        "vlissingen"
+      ],
+      "herken": "brusjesgroep",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "mantelzorg",
+          "langdurig-ziek",
+          "verstandelijke-beperking",
+          "autisme",
+          "adhd"
+        ]
+      }
+    },
+    {
+      "naam": "Plezier op school (Emergis)",
+      "omschrijving": "Tweedaagse training in de zomervakantie voor kinderen uit groep 8 die opzien tegen de middelbare school; vergoed door de gemeente.",
+      "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+      "bron": {
+        "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "borsele",
+        "goes",
+        "hulst",
+        "kapelle",
+        "middelburg",
+        "noord-beveland",
+        "reimerswaal",
+        "schouwen-duiveland",
+        "sluis",
+        "terneuzen",
+        "tholen",
+        "veere",
+        "vlissingen"
+      ],
+      "herken": "plezier op school",
+      "domeinen": []
+    },
+    {
+      "naam": "STARr (Emergis)",
+      "omschrijving": "Groepstraining vanaf 12 jaar bij stress, somberheid of angst; heel Zeeland.",
+      "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+      "bron": {
+        "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "borsele",
+        "goes",
+        "hulst",
+        "kapelle",
+        "middelburg",
+        "noord-beveland",
+        "reimerswaal",
+        "schouwen-duiveland",
+        "sluis",
+        "terneuzen",
+        "tholen",
+        "veere",
+        "vlissingen"
+      ],
+      "herken": "starr",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "angst-of-somberheid"
+        ]
+      }
+    },
+    {
+      "naam": "Gezinsinterventie KOPP/KOV (Emergis)",
+      "omschrijving": "Vier tot zes huisbezoeken voor gezinnen met kinderen van 4 tot 12 jaar met een ouder met psychische problemen of een verslaving.",
+      "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+      "bron": {
+        "url": "https://emergis.nl/wat-we-bieden/preventie/kinderen-jongeren",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "borsele",
+        "goes",
+        "hulst",
+        "kapelle",
+        "middelburg",
+        "noord-beveland",
+        "reimerswaal",
+        "schouwen-duiveland",
+        "sluis",
+        "terneuzen",
+        "tholen",
+        "veere",
+        "vlissingen"
+      ],
+      "herken": "gezinsinterventie",
+      "domeinen": []
+    },
+    {
+      "naam": "Doe-praatgroep 8-12 (Mondriaan)",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met een ouder met psychische problemen of een verslaving; twee keer per jaar in Parkstad, Westelijke Mijnstreek en Maastricht-Heuvelland.",
+      "url": "https://www.mondriaan.eu/activiteiten/doe-praatgroep-voor-kinderen-van-8-tot-12-jaar",
+      "bron": {
+        "url": "https://www.mondriaan.eu/activiteiten/doe-praatgroep-voor-kinderen-van-8-tot-12-jaar",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "heerlen",
+        "kerkrade",
+        "landgraaf",
+        "brunssum",
+        "beekdaelen",
+        "simpelveld",
+        "voerendaal",
+        "sittard-geleen",
+        "stein",
+        "beek",
+        "maastricht",
+        "eijsden-margraten",
+        "gulpen-wittem",
+        "meerssen",
+        "vaals",
+        "valkenburg-aan-de-geul"
+      ],
+      "herken": "doe-?\\s?praat",
+      "domeinen": [
+        "www.mondriaan.eu"
+      ]
+    },
+    {
+      "naam": "Tienergroep 12-16 (Mondriaan)",
+      "omschrijving": "Groep voor tieners van 12 tot 16 jaar met een ouder met psychische problemen of een verslaving; Parkstad, Westelijke Mijnstreek en Maastricht-Heuvelland.",
+      "url": "https://www.mondriaan.eu/activiteiten/",
+      "bron": {
+        "url": "https://www.mondriaan.eu/activiteiten/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "heerlen",
+        "kerkrade",
+        "landgraaf",
+        "brunssum",
+        "beekdaelen",
+        "simpelveld",
+        "voerendaal",
+        "sittard-geleen",
+        "stein",
+        "beek",
+        "maastricht",
+        "eijsden-margraten",
+        "gulpen-wittem",
+        "meerssen",
+        "vaals",
+        "valkenburg-aan-de-geul"
+      ],
+      "herken": "tienergroep|doe-?\\s?praat",
+      "domeinen": [
+        "www.mondriaan.eu"
+      ]
+    },
+    {
+      "naam": "Jongerengroep 16+ (Mondriaan)",
+      "omschrijving": "Groep voor jongeren vanaf 16 jaar met een ouder met psychische problemen of een verslaving; Parkstad, Westelijke Mijnstreek en Maastricht-Heuvelland.",
+      "url": "https://www.mondriaan.eu/activiteiten/jongerengroep-voor-jongeren-vanaf-16-jaar",
+      "bron": {
+        "url": "https://www.mondriaan.eu/activiteiten/jongerengroep-voor-jongeren-vanaf-16-jaar",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "heerlen",
+        "kerkrade",
+        "landgraaf",
+        "brunssum",
+        "beekdaelen",
+        "simpelveld",
+        "voerendaal",
+        "sittard-geleen",
+        "stein",
+        "beek",
+        "maastricht",
+        "eijsden-margraten",
+        "gulpen-wittem",
+        "meerssen",
+        "vaals",
+        "valkenburg-aan-de-geul"
+      ],
+      "herken": "jongerengroep|groep 16\\+",
+      "domeinen": [
+        "www.mondriaan.eu"
+      ]
+    },
+    {
+      "naam": "Ouderondersteuningsgroep (Mondriaan)",
+      "omschrijving": "Groep voor ouders met psychische of verslavingsproblemen, over opvoeden; afhankelijk van aanmeldingen, per regio.",
+      "url": "https://www.mondriaan.eu/activiteiten/",
+      "bron": {
+        "url": "https://www.mondriaan.eu/activiteiten/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "heerlen",
+        "kerkrade",
+        "landgraaf",
+        "brunssum",
+        "beekdaelen",
+        "simpelveld",
+        "voerendaal",
+        "sittard-geleen",
+        "stein",
+        "beek",
+        "maastricht",
+        "eijsden-margraten",
+        "gulpen-wittem",
+        "meerssen",
+        "vaals",
+        "valkenburg-aan-de-geul"
+      ],
+      "herken": "ouderondersteuningsgroep",
+      "domeinen": [
+        "www.mondriaan.eu"
+      ]
+    },
+    {
+      "naam": "Laat je niks wijsmaken (Mondriaan)",
+      "omschrijving": "Oudercursus over kinderen, alcohol en drugs; twee keer per jaar in Maastricht of Heerlen.",
+      "url": "https://www.mondriaan.eu/activiteiten/",
+      "bron": {
+        "url": "https://www.mondriaan.eu/activiteiten/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "heerlen",
+        "kerkrade",
+        "landgraaf",
+        "brunssum",
+        "beekdaelen",
+        "simpelveld",
+        "voerendaal",
+        "sittard-geleen",
+        "stein",
+        "beek",
+        "maastricht",
+        "eijsden-margraten",
+        "gulpen-wittem",
+        "meerssen",
+        "vaals",
+        "valkenburg-aan-de-geul"
+      ],
+      "herken": "laat je ni(ks|x) wijsmaken",
+      "domeinen": [
+        "www.mondriaan.eu"
+      ],
+      "label": {
+        "situaties": [
+          "verslaving-en-gamen"
+        ]
+      }
+    },
+    {
+      "naam": "Opvoeden & Zo (GGD Hollands Noorden)",
+      "omschrijving": "Praktische cursus voor ouders met een kind van 4 tot 12 jaar over alledaagse opvoedsituaties. U wisselt tips uit met andere ouders. Cursus van de GGD Hollands Noorden (4 bijeenkomsten), op wisselende plekken in de regio.",
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-opvoeden-zo",
+      "bron": {
+        "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-opvoeden-zo",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "alkmaar",
+        "bergen-nh",
+        "castricum",
+        "den-helder",
+        "dijk-en-waard",
+        "drechterland",
+        "enkhuizen",
+        "heiloo",
+        "hollands-kroon",
+        "hoorn",
+        "koggenland",
+        "medemblik",
+        "opmeer",
+        "schagen",
+        "stede-broec",
+        "texel"
+      ],
+      "herken": "opvoeden ?& ?zo",
+      "domeinen": []
+    },
+    {
+      "naam": "Omgaan met pubers (GGD Hollands Noorden)",
+      "omschrijving": "Cursus voor ouders van een puber van 12 tot 16 jaar over het puberbrein, contact houden en ruzie voorkomen. Cursus van de GGD Hollands Noorden (5 bijeenkomsten), op wisselende plekken in de regio.",
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-omgaan-met-pubers",
+      "bron": {
+        "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-omgaan-met-pubers",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "alkmaar",
+        "bergen-nh",
+        "castricum",
+        "den-helder",
+        "dijk-en-waard",
+        "drechterland",
+        "enkhuizen",
+        "heiloo",
+        "hollands-kroon",
+        "hoorn",
+        "koggenland",
+        "medemblik",
+        "opmeer",
+        "schagen",
+        "stede-broec",
+        "texel"
+      ],
+      "herken": "omgaan met pubers",
+      "domeinen": []
+    },
+    {
+      "naam": "Peuter in Zicht (GGD Hollands Noorden)",
+      "omschrijving": "Cursus voor ouders van een kind van 1,5 tot 4 jaar over de ontwikkeling van uw peuter, luisteren en positief grenzen stellen. Cursus van de GGD Hollands Noorden (4 bijeenkomsten), op wisselende plekken in de regio.",
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-peuter-in-zicht",
+      "bron": {
+        "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-peuter-in-zicht",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "alkmaar",
+        "bergen-nh",
+        "castricum",
+        "den-helder",
+        "dijk-en-waard",
+        "drechterland",
+        "enkhuizen",
+        "heiloo",
+        "hollands-kroon",
+        "hoorn",
+        "koggenland",
+        "medemblik",
+        "opmeer",
+        "schagen",
+        "stede-broec",
+        "texel"
+      ],
+      "herken": "peuter in zicht",
+      "domeinen": []
+    },
+    {
+      "naam": "Positief Opvoeden Triple P (GGD Gooi en Vechtstreek)",
+      "omschrijving": "Gesprekken met een gezins- en opvoedcoach van de GGD of een online cursus over opvoeden, bijvoorbeeld bij ruzie, driftbuien of een puber. De online cursus is ook in andere talen beschikbaar.",
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/positief-opvoeden/",
+      "bron": {
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/positief-opvoeden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "blaricum",
+        "eemnes",
+        "gooise-meren",
+        "hilversum",
+        "huizen",
+        "laren",
+        "wijdemeren"
+      ],
+      "herken": "triple p",
+      "domeinen": []
+    },
+    {
+      "naam": "Help: mijn kind heeft een eetstoornis (GGD Gooi en Vechtstreek)",
+      "omschrijving": "Training van de GGD voor ouders van een kind met een eetstoornis, in zes bijeenkomsten. U leert hoe u verbinding houdt met uw kind en ontmoet andere ouders. Een kinderarts en een diëtist geven tips.",
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/help-mijn-kind-heeft-een-eetstoornis/",
+      "bron": {
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/help-mijn-kind-heeft-een-eetstoornis/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "blaricum",
+        "eemnes",
+        "gooise-meren",
+        "hilversum",
+        "huizen",
+        "laren",
+        "wijdemeren"
+      ],
+      "herken": "eetstoornis",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "eetstoornis"
+        ]
+      }
+    },
+    {
+      "naam": "Stevig Ouderschap (GGD Gooi en Vechtstreek)",
+      "omschrijving": "Gratis programma van de GGD voor aanstaande ouders en ouders van een pasgeboren baby die extra steun willen. Een verpleegkundige komt een aantal keer langs en praat over wat u zelf belangrijk vindt.",
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/stevig-ouderschap/",
+      "bron": {
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/stevig-ouderschap/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "blaricum",
+        "eemnes",
+        "gooise-meren",
+        "hilversum",
+        "huizen",
+        "laren",
+        "wijdemeren"
+      ],
+      "herken": "stevig ouderschap",
+      "domeinen": []
+    },
+    {
+      "naam": "Baby in huis (GGD Gooi en Vechtstreek)",
+      "omschrijving": "Twee workshops van de GGD voor ouders met een baby van 0 tot 4 maanden. U krijgt uitleg over ontwikkeling, slapen en huilen en deelt ervaringen met andere ouders. Uw baby mag mee.",
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/baby-in-huis/",
+      "bron": {
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/baby-in-huis/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "blaricum",
+        "gooise-meren",
+        "hilversum",
+        "huizen",
+        "laren",
+        "wijdemeren"
+      ],
+      "herken": "baby in huis",
+      "domeinen": []
+    },
+    {
+      "naam": "Ik en de scheiding van mijn ouders (GGD Gooi en Vechtstreek)",
+      "omschrijving": "Voor kinderen van 6 tot 13 jaar van wie de ouders gaan scheiden of gescheiden zijn. Uw kind heeft 4 gesprekken met een gezins- en opvoedcoach van de GGD en praat, tekent of speelt over wat het meemaakt. Gratis.",
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/scheiding/ik-en-de-scheiding-van-mijn-ouders/",
+      "bron": {
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/scheiding/ik-en-de-scheiding-van-mijn-ouders/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "blaricum",
+        "hilversum",
+        "huizen",
+        "laren",
+        "wijdemeren"
+      ],
+      "herken": "ik en de scheiding",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Webinars Slaap lekker (CJG Rijnmond)",
+      "omschrijving": "Online bijeenkomst van het CJG van een uur over hoe uw kind slaapt, met antwoord op veelgestelde vragen. Er is een webinar voor ouders van baby's tot 1,5 jaar en een voor ouders van peuters van 1,5 tot 4 jaar.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-slaap-lekker-baby",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-slaap-lekker-baby",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-slaap\\-lekker\\-baby",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "slaapproblemen"
+        ]
+      }
+    },
+    {
+      "naam": "Webinar Positief opvoeden (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over wat u kunt doen als uw kind niet luistert, brutaal is of driftbuien heeft. Online, voor ouders in de regio Rijnmond.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-positief-opvoeden",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-positief-opvoeden",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-positief\\-opvoeden",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Pittige emoties (CJG Rijnmond)",
+      "omschrijving": "Gratis webinar van het CJG over omgaan met de heftige emoties van uw kind, met praktische tips.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-pittige-emoties",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-pittige-emoties",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-pittige\\-emoties",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Praten met je kind (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG met handvatten om het praten met uw kind makkelijker en leuker te maken. Online, voor ouders in de regio Rijnmond.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-praten-met-je-kind",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-praten-met-je-kind",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-praten\\-met\\-je\\-kind",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Rust, reinheid en regelmaat (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG voor ouders van baby's van 0 tot 4 maanden over onder andere slapen, huilen en ritme.",
+      "url": "https://cjgrijnmond.nl/cursus/rust-reinheid-en-regelmaat",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/rust-reinheid-en-regelmaat",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "rust\\-reinheid\\-en\\-regelmaat",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "veel-huilen"
+        ]
+      }
+    },
+    {
+      "naam": "Webinar Mediaopvoeding (0 tot 4 jaar) (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over schermtijd bij jonge kinderen: wat zijn de voor- en nadelen?",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-mediaopvoeding-0-4-jaar",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-mediaopvoeding-0-4-jaar",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-mediaopvoeding\\-0\\-4\\-jaar",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Met je puber in een achtbaan van emoties (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over omgaan met de wisselende emoties van uw puber.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-met-je-puber-in-een-achtbaan-van-emoties",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-met-je-puber-in-een-achtbaan-van-emoties",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-met\\-je\\-puber\\-in\\-een\\-achtbaan\\-van\\-emoties",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Van prepuber naar brugklasser (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over hoe u uw kind helpt bij de overstap naar de middelbare school.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-van-prepuber-naar-brugklasser",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-van-prepuber-naar-brugklasser",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-van\\-prepuber\\-naar\\-brugklasser",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Puberbrein: je puber in ontwikkeling (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over de veranderingen in de puberteit, hoe de hersenen zich ontwikkelen en hoe u uw kind daarbij steunt.",
+      "url": "https://cjgrijnmond.nl/cursus/puberbrein-je-puber-in-ontwikkeling",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/puberbrein-je-puber-in-ontwikkeling",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "puberbrein\\-je\\-puber\\-in\\-ontwikkeling",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Puberbrein: je puber en alle uitdagingen (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over de uitdagingen en verleidingen die pubers tegenkomen, met tips om erover te praten.",
+      "url": "https://cjgrijnmond.nl/cursus/puberbrein-je-puber-en-alle-uitdagingen",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/puberbrein-je-puber-en-alle-uitdagingen",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "puberbrein\\-je\\-puber\\-en\\-alle\\-uitdagingen",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Puberbrein: in contact blijven met je puber (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over hoe u in verbinding blijft met uw puber.",
+      "url": "https://cjgrijnmond.nl/cursus/puberbrein-in-contact-blijven-met-je-puber",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/puberbrein-in-contact-blijven-met-je-puber",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "puberbrein\\-in\\-contact\\-blijven\\-met\\-je\\-puber",
+      "domeinen": []
+    },
+    {
+      "naam": "Puberchallenge (CJG Rijnmond)",
+      "omschrijving": "Gratis online cursus van het CJG van vijf lessen voor ouders van pubers en toekomstige pubers. U ontvangt elke week een les per e-mail en kunt direct beginnen.",
+      "url": "https://cjgrijnmond.nl/cursus/online-puberchallenge-2",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/online-puberchallenge-2",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "online\\-puberchallenge\\-2",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Je puber is niet lui (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over waarom pubers laat wakker blijven en moeilijk uit bed komen, en wat schermen, daglicht en beweging daarmee te maken hebben.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-je-puber-is-niet-lui",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-je-puber-is-niet-lui",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-je\\-puber\\-is\\-niet\\-lui",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "slaapproblemen"
+        ]
+      }
+    },
+    {
+      "naam": "Webinar Pittige peuters (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG voor ouders van peuters, om de peuterfase met zo min mogelijk strijd door te komen.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-pittige-peuters",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-pittige-peuters",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-pittige\\-peuters",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar De eerste emoties (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over de emoties van heel jonge kinderen.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-de-eerste-emoties",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-de-eerste-emoties",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-de\\-eerste\\-emoties",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Emotionele ontwikkeling in de basisschooltijd (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over hoe kinderen op de basisschool met hun emoties leren omgaan en hoe u daarbij helpt.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-emotionele-ontwikkeling-in-de-basisschooltijd",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-emotionele-ontwikkeling-in-de-basisschooltijd",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-emotionele\\-ontwikkeling\\-in\\-de\\-basisschooltijd",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Dag luier! (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG voor ouders van peuters over zindelijk worden en potjestraining.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-dag-luier",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-dag-luier",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-dag\\-luier",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "zindelijkheid"
+        ]
+      }
+    },
+    {
+      "naam": "Webinar Mediaopvoeding (4 tot 12 jaar) (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over schermen, games en sociale media bij kinderen op de basisschool.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-mediaopvoeding-4-12-jaar",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-mediaopvoeding-4-12-jaar",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-mediaopvoeding\\-4\\-12\\-jaar",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Mediaopvoeding (12 jaar en ouder) (CJG Rijnmond)",
+      "omschrijving": "Webinar van het CJG over schermen, games en sociale media bij pubers en jongeren.",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-mediaopvoeding-12",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-mediaopvoeding-12",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-mediaopvoeding\\-12",
+      "domeinen": []
+    },
+    {
+      "naam": "Webinar Mijn lijf, jouw lijf (CJG Rijnmond)",
+      "omschrijving": "Gratis webinar van het CJG over de seksuele en sociale ontwikkeling van kinderen van 0 tot 12 jaar: wat is gewoon en hoe reageert u als ouder?",
+      "url": "https://cjgrijnmond.nl/cursus/webinar-mijn-lijf-jouw-lijf",
+      "bron": {
+        "url": "https://cjgrijnmond.nl/cursus/webinar-mijn-lijf-jouw-lijf",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "rotterdam",
+        "schiedam",
+        "vlaardingen",
+        "nissewaard",
+        "voorne-aan-zee",
+        "maassluis",
+        "krimpen-aan-den-ijssel",
+        "barendrecht",
+        "albrandswaard",
+        "ridderkerk",
+        "lansingerland",
+        "goeree-overflakkee"
+      ],
+      "herken": "webinar\\-mijn\\-lijf\\-jouw\\-lijf",
+      "domeinen": []
+    },
+    {
+      "naam": "Match (Humanitas Twente)",
+      "omschrijving": "Jongeren die een steuntje in de rug kunnen gebruiken, krijgen een jaar lang een vrijwilliger als maatje. Ze spreken elke week af en doen samen iets leuks.",
+      "url": "https://humanitastwente.nl/wat-we-doen/match/",
+      "bron": {
+        "url": "https://humanitastwente.nl/wat-we-doen/match/",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "enschede",
+        "hengelo",
+        "borne",
+        "oldenzaal",
+        "losser",
+        "almelo"
+      ],
+      "herken": "match",
+      "domeinen": [
+        "humanitastwente.nl/wat-we-doen/match"
+      ]
+    },
+    {
+      "naam": "Cursus Opvoeden & Zo (Cursusbureau Zaanstreek)",
+      "omschrijving": "Praktische cursus voor ouders met een kind van 4 tot 11 jaar over alledaagse opvoedsituaties (6 bijeenkomsten in Zaandam). Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/opvoeden-zo",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/opvoeden-zo",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "opvoeden\\-zo",
+      "domeinen": []
+    },
+    {
+      "naam": "Cursus Positief Opvoeden Triple P (2-12 jaar) (Cursusbureau Zaanstreek)",
+      "omschrijving": "Cursus voor ouders met een kind van 2 tot 12 jaar: omgaan met lastig gedrag en een goede sfeer thuis. Vier bijeenkomsten en een paar telefoongesprekken. Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/positief-opvoeden-triple-p-12-min",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/positief-opvoeden-triple-p-12-min",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "positief\\-opvoeden\\-triple\\-p\\-12\\-min",
+      "domeinen": []
+    },
+    {
+      "naam": "Cursus Omgaan met Pubers (Cursusbureau Zaanstreek)",
+      "omschrijving": "Cursus voor ouders met een kind van 11 tot 16 jaar over de opvoeding van pubers (6 of 7 avonden in Zaandam). Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/omgaan-met-pubers",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/omgaan-met-pubers",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "omgaan\\-met\\-pubers",
+      "domeinen": []
+    },
+    {
+      "naam": "Peuter in Zicht (Cursusbureau Zaanstreek)",
+      "omschrijving": "Cursus in vier bijeenkomsten voor ouders met een kind van 1 tot 4 jaar: hoe ga je om met een peuter die steeds zelfstandiger wordt? Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/peuter-in-zicht",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/peuter-in-zicht",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "peuter\\-in\\-zicht",
+      "domeinen": []
+    },
+    {
+      "naam": "Workshop Triple P Slapen (Cursusbureau Zaanstreek)",
+      "omschrijving": "Workshop in twee bijeenkomsten voor ouders met een kind van 0 tot 4 jaar: een goed slaappatroon en omgaan met slaapproblemen. Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/workshop-triple-p-slapen",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/workshop-triple-p-slapen",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "workshop\\-triple\\-p\\-slapen",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "slaapproblemen"
+        ]
+      }
+    },
+    {
+      "naam": "Workshop Triple P Ruzie & Agressie (Cursusbureau Zaanstreek)",
+      "omschrijving": "Workshop voor ouders met een kind van 4 tot 10 jaar: boos en agressief gedrag voorkomen met positieve opvoedtips. Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/workshop-triple-p-ruzie-agressie",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/workshop-triple-p-ruzie-agressie",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "workshop\\-triple\\-p\\-ruzie\\-agressie",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "gedragsproblemen"
+        ]
+      }
+    },
+    {
+      "naam": "Voorlichtingsavond ADHD (Cursusbureau Zaanstreek)",
+      "omschrijving": "Avond voor ouders van een kind met ADHD over wat ADHD is en hoe u met het gedrag omgaat; ook opa's, oma's en leerkrachten zijn welkom. Ongeveer elke vier maanden, in Zaandam. Gratis, van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/adhd-voorlichtingsavond",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/adhd-voorlichtingsavond",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "adhd\\-voorlichtingsavond",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "adhd"
+        ]
+      }
+    },
+    {
+      "naam": "Spel aan Huis (Cursusbureau Zaanstreek)",
+      "omschrijving": "Twintig weken lang komt een spelbegeleider (stagiair van een pedagogische opleiding) bij u thuis spelen met u en uw kind van 1,5 tot 7 jaar. Gratis, met een verwijzing van bijvoorbeeld de jeugdverpleegkundige. Van Cursusbureau Zaanstreek (GGD).",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/spel-aan-huis",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20ouders%20en%20verzorgers/spel-aan-huis",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "spel\\-aan\\-huis",
+      "domeinen": []
+    },
+    {
+      "naam": "Je Bibbers de Baas (Cursusbureau Zaanstreek)",
+      "omschrijving": "Training tegen faalangst voor kinderen van 9 tot 12 jaar (groep 6 tot en met 8), met een ouderbijeenkomst. Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20kinderen/faalangstreductietraining-je-bibbers-de-baas",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20kinderen/faalangstreductietraining-je-bibbers-de-baas",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "faalangstreductietraining\\-je\\-bibbers\\-de\\-baas",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "angst-of-somberheid"
+        ]
+      }
+    },
+    {
+      "naam": "JES: Jij en Scheiden (Cursusbureau Zaanstreek)",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met gescheiden ouders, met twee ouderbijeenkomsten; beide ouders doen mee. In Wormer. Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20kinderen/jes-jij-en-scheiden",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20kinderen/jes-jij-en-scheiden",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "jes\\-jij\\-en\\-scheiden",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "scheiding"
+        ]
+      }
+    },
+    {
+      "naam": "Plezier op School (Cursusbureau Zaanstreek)",
+      "omschrijving": "Zomertraining voor kinderen uit groep 8 die op de basisschool gepest werden of moeilijk contact maakten, voor een goede start op de middelbare school. Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20kinderen/plezier-op-school",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20kinderen/plezier-op-school",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "plezier\\-op\\-school",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "gepest"
+        ]
+      }
+    },
+    {
+      "naam": "Rots en Water (7-12 jaar) (Cursusbureau Zaanstreek)",
+      "omschrijving": "Weerbaarheidstraining voor kinderen van 7 tot 12 jaar: met sociale en fysieke oefeningen leren ze voor zichzelf op te komen. Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20kinderen/rots-en-water-weerbaarheidstraining",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20kinderen/rots-en-water-weerbaarheidstraining",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "rots\\-en\\-water\\-weerbaarheidstraining",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "gepest"
+        ]
+      }
+    },
+    {
+      "naam": "Sociale Vaardigheidstraining (7-12 jaar) (Cursusbureau Zaanstreek)",
+      "omschrijving": "Training voor kinderen van 7 tot 12 jaar die onzeker of juist opvliegend zijn in contact met andere kinderen, met een ouderavond. Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20kinderen/sociale-vaardigheidstraining",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20kinderen/sociale-vaardigheidstraining",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "sociale\\-vaardigheidstraining",
+      "domeinen": []
+    },
+    {
+      "naam": "Rots en Water voor jongeren (12-15 jaar) (Cursusbureau Zaanstreek)",
+      "omschrijving": "Weerbaarheidstraining voor jongeren van 12 tot 15 jaar op de middelbare school: grenzen aangeven en meer zelfvertrouwen. Gratis cursus van Cursusbureau Zaanstreek (GGD), voor inwoners van Zaanstad, Oostzaan en Wormerland.",
+      "url": "https://ggdzw.opleidingsportaal.nl/voor%20jongeren/r-w-next",
+      "bron": {
+        "url": "https://ggdzw.opleidingsportaal.nl/voor%20jongeren/r-w-next",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "zaanstad",
+        "oostzaan",
+        "wormerland"
+      ],
+      "herken": "r\\-w\\-next",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "gepest"
+        ]
+      }
+    },
+    {
+      "naam": "Cursus Je basisschoolkind en (een vermoeden van) autisme (CJG Kennemerland)",
+      "omschrijving": "Gratis cursus van het CJG voor ouders van een kind op de basisschool met (een vermoeden van) autisme: wat is autisme, wat ziet u bij uw kind en hoe helpt u het. U wisselt ervaringen uit met andere ouders.",
+      "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/je-basisschool-kind-en-een-vermoeden-van-autisme",
+      "bron": {
+        "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/je-basisschool-kind-en-een-vermoeden-van-autisme",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "haarlem",
+        "zandvoort",
+        "heemstede",
+        "bloemendaal",
+        "heemskerk"
+      ],
+      "herken": "je\\-basisschool\\-kind\\-en\\-een\\-vermoeden\\-van\\-autisme",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "autisme"
+        ]
+      }
+    },
+    {
+      "naam": "Cursus Je puber en (een vermoeden van) autisme (CJG Kennemerland)",
+      "omschrijving": "Gratis cursus van het CJG voor ouders van een puber met (een vermoeden van) autisme, over grenzen en ruimte geven, vrienden, social media, seksualiteit en zelfstandigheid op school.",
+      "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/je-puber-en-een-vermoeden-van-autisme",
+      "bron": {
+        "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/je-puber-en-een-vermoeden-van-autisme",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "haarlem",
+        "zandvoort",
+        "heemstede",
+        "bloemendaal",
+        "heemskerk"
+      ],
+      "herken": "je\\-puber\\-en\\-een\\-vermoeden\\-van\\-autisme",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "autisme"
+        ]
+      }
+    },
+    {
+      "naam": "Informatieavond ADHD en druk gedrag (CJG Kennemerland)",
+      "omschrijving": "Gratis informatieavond van het CJG voor ouders van een kind met (vermoedelijk) ADHD of druk gedrag. Gedragswetenschappers leggen uit wat ADHD is en hoe u aansluit bij wat uw kind nodig heeft.",
+      "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/informatieavond-adhd-en-druk-gedrag",
+      "bron": {
+        "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/informatieavond-adhd-en-druk-gedrag",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "haarlem",
+        "zandvoort",
+        "heemstede",
+        "bloemendaal",
+        "heemskerk"
+      ],
+      "herken": "informatieavond\\-adhd\\-en\\-druk\\-gedrag",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "adhd"
+        ]
+      }
+    },
+    {
+      "naam": "Happy Talk (CJG Kennemerland)",
+      "omschrijving": "Gratis training van het CJG voor kinderen van 6 tot 12 jaar die verlegen, onzeker of angstig zijn of gepest worden. Ze oefenen met kalmeren en helpende gedachten, en er is een ouderbijeenkomst.",
+      "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/happy-talk-kids",
+      "bron": {
+        "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/happy-talk-kids",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "haarlem",
+        "zandvoort",
+        "heemstede",
+        "bloemendaal",
+        "heemskerk"
+      ],
+      "herken": "happy\\-talk\\-kids",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "angst-of-somberheid"
+        ]
+      }
+    },
+    {
+      "naam": "Mindset voor kinderen (CJG Kennemerland)",
+      "omschrijving": "Gratis training van het CJG voor kinderen uit groep 6 en 7: ze leren het verschil tussen een vaste mindset en een groeimindset, durven fouten te maken en krijgen meer zelfvertrouwen.",
+      "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/mindset-voor-kinderen",
+      "bron": {
+        "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/mindset-voor-kinderen",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "haarlem",
+        "zandvoort",
+        "heemstede",
+        "bloemendaal",
+        "heemskerk"
+      ],
+      "herken": "mindset\\-voor\\-kinderen",
+      "domeinen": []
+    },
+    {
+      "naam": "Leren leren: Skills & Tools (CJG Kennemerland)",
+      "omschrijving": "Gratis training van het CJG voor kinderen in groep 8 en de eerste klas van de middelbare school: leren, plannen en organiseren, met een ouderbijeenkomst.",
+      "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/leren-leren-skills-tools",
+      "bron": {
+        "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/leren-leren-skills-tools",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "haarlem",
+        "zandvoort",
+        "heemstede",
+        "bloemendaal",
+        "heemskerk"
+      ],
+      "herken": "leren\\-leren\\-skills\\-tools",
+      "domeinen": []
+    },
+    {
+      "naam": "Cursus Omgaan met boze gevoelens van jezelf en van je kind (CJG Kennemerland)",
+      "omschrijving": "Gratis cursus van het CJG (drie bijeenkomsten) voor ouders van een kind op de basisschool die vaak ruzie hebben met hun kind. U leert wat er achter de boosheid zit, bij u en bij uw kind, en hoe u rustiger reageert.",
+      "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/cursus-omgaan-met-boze-gevoelens-van-jezelf-en-van-je-kind",
+      "bron": {
+        "url": "https://samenopgroeien.opleidingsportaal.nl/workshops%20en%20trainingen/cursus-omgaan-met-boze-gevoelens-van-jezelf-en-van-je-kind",
+        "geraadpleegd": "2026-11-07"
+      },
+      "gemeenten": [
+        "haarlem",
+        "zandvoort",
+        "heemstede",
+        "bloemendaal",
+        "heemskerk"
+      ],
+      "herken": "cursus\\-omgaan\\-met\\-boze\\-gevoelens\\-van\\-jezelf\\-en\\-van\\-je\\-kind",
+      "domeinen": [],
+      "label": {
+        "situaties": [
+          "gedragsproblemen"
+        ]
+      }
+    }
+  ]
+}

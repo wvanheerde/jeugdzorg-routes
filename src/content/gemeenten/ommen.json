@@ -202,14 +202,68 @@
       "url": "https://www.samenvoorallekinderen.nl"
     },
     {
-      "naam": "LOES: informatie over opgroeien en opvoeden",
+      "naam": "Informatie over opgroeien en opvoeden",
       "soort": "informatiepunt",
-      "omschrijving": "Website met tips, een activiteitenagenda en de mogelijkheid om online vragen te stellen aan deskundigen. De gemeente verwijst ernaar.",
+      "omschrijving": "Website van LOES met tips, een activiteitenagenda en de mogelijkheid om online vragen te stellen aan deskundigen. De gemeente verwijst ernaar.",
       "themas": [
         "opvoeden"
       ],
       "url": "https://www.loes.nl",
       "voorIedereen": true
+    },
+    {
+      "naam": "Gezinsvrijwilligers van Evenmens in Ommen",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vrijwilliger helpt een gezin dat veel zorgen en stress heeft: luistert, denkt mee en gaat bijvoorbeeld mee naar het consultatiebureau of er met de kinderen op uit. Het is vrijwillig en zonder tijdsdruk. Evenmens heeft ook vrijwillige gastgezinnen die een kind een tijdje opvangen.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://evenmens.nl/dienst/hulp-aan-gezinnen/gezinvrijwilligers/",
+      "contact": {
+        "naam": "Evenmens Ommen",
+        "telefoon": "0529 820 996",
+        "url": "https://evenmens.nl/werkgebied/ommen/",
+        "openingstijden": "Werkdagen 8.30–17.00 uur"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Webinars voor ouders over opvoeden en pubers",
+      "soort": "informatiepunt",
+      "omschrijving": "Online webinars van de jeugdgezondheidszorg van GGD IJsselland over opvoeden, bijvoorbeeld over pubers, bange kinderen en praten over alcohol. U kunt live meekijken of een eerder webinar terugkijken.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://www.ggdijsselland.nl/home/mijn-kind/webinars/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "KIES: kind in een scheiding (De Kern)",
+      "soort": "overig",
+      "omschrijving": "Spel- en praatgroep van Stichting De Kern voor kinderen van 7 tot en met 12 jaar van wie de ouders gaan scheiden of gescheiden zijn. Acht bijeenkomsten van een uur, met een kennismakingsgesprek vooraf.",
+      "themas": [
+        "scheiding"
+      ],
+      "url": "https://www.stdekern.nl/groepswerk/kies-kind-een-scheiding-1",
+      "contact": {
+        "naam": "Stichting De Kern",
+        "telefoon": "088 478 06 00",
+        "url": "https://www.stdekern.nl/gemeentes/ommen"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Rots en Water voor kinderen (De Kern)",
+      "soort": "overig",
+      "omschrijving": "Weerbaarheidstraining van Stichting De Kern voor kinderen uit groep 5 tot en met 8, met sportieve oefeningen tegen pesten, ruzie en meelopen. Er zijn groepen voor groep 5 en 6 en voor groep 7 en 8.",
+      "themas": [
+        "gedrag",
+        "school"
+      ],
+      "url": "https://www.stdekern.nl/groepswerk/rots-en-water-bo-1"
     }
   ],
   "directRegelen": [
@@ -372,7 +426,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Ommen: Ondersteuning bij jeugd en gezin",
@@ -488,6 +542,36 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Evenmens Ommen",
+        "url": "https://evenmens.nl/werkgebied/ommen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Evenmens: gezinsvrijwilligers",
+        "url": "https://evenmens.nl/dienst/hulp-aan-gezinnen/gezinvrijwilligers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD IJsselland: webinars",
+        "url": "https://www.ggdijsselland.nl/home/mijn-kind/webinars/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Stichting De Kern: groepswerk Ommen",
+        "url": "https://www.stdekern.nl/groepswerk?f%5B0%5D=gemeente%3AOmmen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Stichting De Kern: KIES",
+        "url": "https://www.stdekern.nl/groepswerk/kies-kind-een-scheiding-1",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Stichting De Kern: Rots en Water",
+        "url": "https://www.stdekern.nl/groepswerk/rots-en-water-bo-1",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Cliëntervaringsonderzoek jeugd en doorlooptijden toegang niet gevonden; een eigen klachtenregeling van SDO Support staat niet online, klachten lopen via de gemeente. Regionale journalistiek leverde niets op; e-mail oudersteunpunt Veld, Vaart & Vecht staat niet op de eigen site. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim."

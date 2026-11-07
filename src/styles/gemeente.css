@@ -77,3 +77,16 @@ details.tips-disclaimer p { margin: .5rem 0 0; }
   .woonplaatsen-meer > summary { display: none; }
   .woonplaatsen-meer { display: inline; }
 }
+/* Lokale steun bij veel initiatieven: "Voor elk gezin" als kaarten, daaronder per situatie ingeklapt (gemeenten/[slug].astro). */
+[data-lokaal-iedereen] > h3, .lokaal-situaties-kop { margin: 0 0 .6rem; }
+.lokaal-situaties-kop { margin-top: 1.75rem; }
+.lokaal-situaties-kop + .meta { margin: 0 0 .5rem; }
+.lokaal-groep { border-top: 1px solid var(--c-border); padding: .35rem 0; }
+.lokaal-groep:last-of-type { border-bottom: 1px solid var(--c-border); }
+.lokaal-groep > .lokale-steun { margin: 0 0 .75rem; padding-left: 1.2rem; }
+/* Situatiepagina: lokale steun van de gekozen gemeente boven de soorten hulp. */
+.situatie-lokaal { margin: 0 0 1.5rem; }
+.situatie-lokaal > h3 { margin: 0 0 .6rem; }
+.situatie-lokaal > .lokale-steun { padding-left: 1.2rem; }
+.soorten-kop { margin: 0 0 .6rem; }
+.lokaal-verwijzing { margin: .75rem 0 0; font-size: .9rem; }

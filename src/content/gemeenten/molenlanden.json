@@ -211,15 +211,334 @@
       ]
     },
     {
-      "naam": "Opvoedbegeleiding en webinars van Jong JGZ",
+      "naam": "Opvoedadvies en webinars voor ouders",
       "soort": "informatiepunt",
-      "omschrijving": "Gratis opvoedadvies van een pedagoog voor ouders van kinderen van 0 tot 18 jaar, en webinars over opgroeien en opvoeden.",
+      "omschrijving": "Gratis opvoedadvies van een pedagoog voor ouders van kinderen van 0 tot 18 jaar, en webinars over opgroeien en opvoeden. Van de jeugdgezondheidszorg (Jong JGZ).",
       "themas": [
         "opvoeden",
         "gezin"
       ],
       "url": "https://www.jongjgz.nl/opvoedadvies",
       "voorIedereen": true
+    },
+    {
+      "naam": "Buurtgezinnen Molenlanden",
+      "soort": "vrijwilligers",
+      "omschrijving": "Vrijwilligers uit de buurt helpen gezinnen met kinderen die een steuntje in de rug kunnen gebruiken. Er zijn contactpersonen voor Molenlanden-West en Molenlanden-Oost.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/molenlanden/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Peuter in zicht!",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de jeugdgezondheidszorg (Jong JGZ) voor ouders van peuters van 1,5 tot 4 jaar. U leert over de ontwikkeling van peuters en over omgaan met lastig gedrag, zoals driftbuien.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.molenlanden.nl/peuter-zicht",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Kinderclub Billy Boem (8 tot 12 jaar)",
+      "soort": "overig",
+      "omschrijving": "Gratis kinderclub van het Sociaal Team voor kinderen van 8 tot 12 jaar die thuis veel meemaken, bijvoorbeeld door een zieke ouder, een scheiding of een broer of zus met een beperking. Vooraf is er een kennismakingsgesprek met de ouders.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.molenlanden.nl/billy-boem-8-12-jaar",
+      "contact": {
+        "naam": "Sociaal Loket Molenlanden",
+        "telefoon": "088 75 15 100",
+        "url": "https://www.molenlanden.nl/hulp-en-ondersteuning-wmo"
+      },
+      "situaties": [
+        "scheiding",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Kinderclub Piep zei de muis (5 tot 8 jaar)",
+      "soort": "overig",
+      "omschrijving": "Gratis kinderclub van het Sociaal Team voor kinderen van 5 tot 8 jaar die thuis veel meemaken, bijvoorbeeld door een zieke ouder, een scheiding of een broer of zus met een beperking. Vooraf is er een kennismakingsgesprek met de ouders.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.molenlanden.nl/piep-zei-de-muis-5-8-jaar",
+      "contact": {
+        "naam": "Sociaal Loket Molenlanden",
+        "telefoon": "088 75 15 100",
+        "url": "https://www.molenlanden.nl/hulp-en-ondersteuning-wmo"
+      },
+      "situaties": [
+        "scheiding",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Training Dappere Dino's (6 tot 8 jaar)",
+      "soort": "overig",
+      "omschrijving": "Groepstraining van het Sociaal Team voor kinderen van 6 tot 8 jaar van wie de ouders gescheiden zijn. Ouders krijgen vooraf een kennismakingsgesprek.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.molenlanden.nl/dappere-dinos",
+      "contact": {
+        "naam": "Sociaal Loket Molenlanden",
+        "telefoon": "088 75 15 100",
+        "url": "https://www.molenlanden.nl/hulp-en-ondersteuning-wmo"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Training Krachtige kanjers (9 tot 12 jaar)",
+      "soort": "overig",
+      "omschrijving": "Groepstraining van het Sociaal Team voor kinderen van 9 tot 12 jaar die veel last hebben van angst. Ouders krijgen informatie en een oudergesprek.",
+      "themas": [
+        "angst",
+        "opvoeden"
+      ],
+      "url": "https://www.molenlanden.nl/krachtige-kanjers",
+      "contact": {
+        "naam": "Sociaal Loket Molenlanden",
+        "telefoon": "088 75 15 100",
+        "url": "https://www.molenlanden.nl/hulp-en-ondersteuning-wmo"
+      },
+      "situaties": [
+        "angst-of-somberheid"
+      ]
+    },
+    {
+      "naam": "Training Dapper zijn is fijn (6 tot 8 jaar)",
+      "soort": "overig",
+      "omschrijving": "Groepstraining van het Sociaal Team voor kinderen van 6 tot 8 jaar die angstig of somber zijn. Ouders krijgen na elke bijeenkomst een mail om hun kind thuis te helpen.",
+      "themas": [
+        "angst",
+        "opvoeden"
+      ],
+      "url": "https://www.molenlanden.nl/dapper-zijn-fijn",
+      "contact": {
+        "naam": "Sociaal Loket Molenlanden",
+        "telefoon": "088 75 15 100",
+        "url": "https://www.molenlanden.nl/hulp-en-ondersteuning-wmo"
+      },
+      "situaties": [
+        "angst-of-somberheid"
+      ]
+    },
+    {
+      "naam": "Ouderplatform Zuid-Holland Zuid",
+      "soort": "oudergroep",
+      "omschrijving": "Platform voor en door ouders van kinderen met een extra uitdaging in de ontwikkeling in de tien gemeenten van Zuid-Holland Zuid, waaronder Molenlanden. Deelt kennis over jeugdhulp, pgb en passend onderwijs, organiseert lotgenotencontact en behartigt belangen.",
+      "themas": [
+        "opvoeden",
+        "gezin",
+        "onderwijs",
+        "beperking"
+      ],
+      "url": "https://sites.google.com/site/ouderszhz/",
+      "situaties": [
+        "verstandelijke-beperking",
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Jonge mantelzorgers van Welzijn Molenlanden",
+      "soort": "informatiepunt",
+      "omschrijving": "Kinderen en jongeren onder de 18 jaar die langdurig voor een familielid zorgen, kunnen bij het Mantelzorg Punt terecht voor uitleg en steun.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.welzijnmolenlanden.nl/wat-doen-wij/jonge-mantelzorgers/",
+      "contact": {
+        "naam": "Mantelzorg Punt Welzijn Molenlanden",
+        "telefoon": "085 006 60 89",
+        "email": "info@welzijnmolenlanden.nl",
+        "url": "https://www.welzijnmolenlanden.nl/wat-doen-wij/jonge-mantelzorgers/",
+        "openingstijden": "Werkdagen 9.00 tot 16.00 uur"
+      },
+      "situaties": [
+        "mantelzorg"
+      ]
+    },
+    {
+      "naam": "Webinar Scheiden doe je samen",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken, voor ouders aan het begin van een scheiding. Tips voor het uit elkaar gaan met kinderen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Webinar over ziekte, verslaving of beperking in het gezin",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken over een kind in een gezin met langdurige ziekte, verslaving of een beperking, en over jonge mantelzorgers. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Webinar Game on",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken voor ouders van jongeren van 12 tot 18 jaar die veel gamen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "gamen",
+        "opvoeden"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "verslaving-en-gamen"
+      ]
+    },
+    {
+      "naam": "Webinar Zindelijkheid, hoe doe je dat?",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken over zindelijk worden en wanneer u hulp kunt vragen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "zindelijkheid",
+        "opvoeden"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "zindelijkheid"
+      ]
+    },
+    {
+      "naam": "Webinar Overmatig huilen",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken voor ouders van baby's tot ongeveer 3 maanden die veel huilen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "veel-huilen"
+      ]
+    },
+    {
+      "naam": "Webinar Ouderschap, hoe dan?",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken over hoe het is om ouder te zijn, met de mooie en de zware kanten. Voor ouders met kinderen van alle leeftijden.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      }
+    },
+    {
+      "naam": "Webinar Prikkelverwerking en stress bij kinderen",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken over prikkels en stress bij kinderen op de basisschool, met tips voor thuis. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      }
+    },
+    {
+      "naam": "Webinar Let's talk about sex",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken voor ouders van jongeren van 12 tot 18 jaar over praten over seksualiteit. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      }
+    },
+    {
+      "naam": "Webinar Help mijn kind praat niet",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken met tips om de taalontwikkeling van uw kind speels te stimuleren. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      }
     }
   ],
   "directRegelen": [
@@ -387,7 +706,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Molenlanden: Opvoeden en opgroeien",
@@ -437,7 +756,7 @@
       {
         "titel": "Gemeente Molenlanden: Trainingen en bijeenkomsten",
         "url": "https://www.molenlanden.nl/trainingen-en-bijeenkomsten",
-        "geraadpleegd": "2026-10-12"
+        "geraadpleegd": "2026-11-07"
       },
       {
         "titel": "Gemeente Molenlanden: Begroting en jaarstukken",
@@ -558,6 +877,56 @@
         "titel": "SWV Driegang: Enkelvoudige dyslexie (poortwachter ED)",
         "url": "https://www.driegang.nl/professionals/diensten/enkelvoudige-dyslexie/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Gemeente Molenlanden: Billy Boem",
+        "url": "https://www.molenlanden.nl/billy-boem-8-12-jaar",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Molenlanden: Piep zei de muis",
+        "url": "https://www.molenlanden.nl/piep-zei-de-muis-5-8-jaar",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Molenlanden: Dappere Dino's",
+        "url": "https://www.molenlanden.nl/dappere-dinos",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Molenlanden: Krachtige kanjers",
+        "url": "https://www.molenlanden.nl/krachtige-kanjers",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Molenlanden: Dapper zijn is fijn",
+        "url": "https://www.molenlanden.nl/dapper-zijn-fijn",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Molenlanden: Peuter in zicht",
+        "url": "https://www.molenlanden.nl/peuter-zicht",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Jong JGZ: Webinars",
+        "url": "https://www.jongjgz.nl/webinars",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen Molenlanden",
+        "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/molenlanden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Welzijn Molenlanden: Jonge mantelzorgers",
+        "url": "https://www.welzijnmolenlanden.nl/wat-doen-wij/jonge-mantelzorgers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ouderplatform Zuid-Holland Zuid",
+        "url": "https://sites.google.com/site/ouderszhz/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Begroting 2027 van de gemeente is nog niet verschenen. Website Driegang niet bereikbaar vanaf onze server; gegevens komen van de landelijke steunpuntenkaart. Nieuwere editie cliëntervaringsonderzoek Jeugd ZHZ dan 2022 niet gevonden. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim. Dyslexie: Driegang-pagina (laatst gewijzigd april 2025) noemt Gorinchem, Molenlanden en Hardinxveld-Giessendam met eigen procedure (toestemmingsverklaring, aanmelding in Grippa, deadlines 1 november en 1 april); wat er na het advies gebeurt (keuze aanbieder of beschikking) staat er voor deze gemeenten niet bij."

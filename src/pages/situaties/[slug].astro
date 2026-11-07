@@ -172,8 +172,25 @@ const brieven = (await gesorteerd('brieven')).filter((b) => b.data.situaties.inc
           </span>
           Welke hulp bestaat er?
         </h2>
+        {/* Na het kiezen van de gemeente eerst de lokale steun bij deze situatie (template situatie-lokaal): groepen, trainingen en
+            spreekuren dichtbij; daaronder de soorten jeugdhulp. */}
+        <div data-gemeente-slot="situatie-lokaal"></div>
+        {/* Alleen als er lokale steun boven staat: scheidt die van de kaarten (zonder lokale steun een dubbele kop). */}
+        <h3 class="soorten-kop" data-soorten-kop hidden>
+          Soorten jeugdhulp
+        </h3>
         <ToegangLegenda />
-        <div class="grid">{hulpsoorten.map((h) => h && <HulpsoortKaart h={h} naarTherapie={naarTherapie(h.id) ? inZin(d.titel) : undefined} />)}</div>
+        <div class="grid">
+          {hulpsoorten.map(
+            (h) =>
+              h && (
+                <HulpsoortKaart h={h} naarTherapie={naarTherapie(h.id) ? inZin(d.titel) : undefined}>
+                  {/* Opvoedondersteuning: wijst naar de lokale steun erboven, als die er staat (tekst uit het script hieronder). */}
+                  {h.id === 'opvoedondersteuning' && <p class="lokaal-verwijzing" data-lokaal-verwijzing hidden />}
+                </HulpsoortKaart>
+              ),
+          )}
+        </div>
         <p class="meta" style="margin-top:1rem">
           <a href={`${base}/situaties/#hulpsoorten`}>Alle hulpsoorten</a>
         </p>
@@ -299,7 +316,34 @@ const brieven = (await gesorteerd('brieven')).filter((b) => b.data.situaties.inc
     const any = Array.from(document.querySelectorAll<HTMLElement>('.gemeente-blok')).some((b) => !b.hidden);
     if (!any) document.querySelector<HTMLElement>('.gemeente-blok[data-gemeente=""]')!.hidden = false;
   };
-  const kies = (id: string) => laadGemeente(id).then((ok) => ok && show(id));
+  // Lokale steun: alleen de initiatieven bij deze situatie; geen enkele, dan geen blok.
+  const situatie = location.pathname.split('/').filter(Boolean).pop()!;
+  // Het kopje "Soorten jeugdhulp" staat er alleen als er lokale steun boven staat.
+  const lokaal = () => {
+    document.querySelectorAll<HTMLElement>('[data-situatie-lokaal]:not([hidden])').forEach((b) => {
+      b.querySelectorAll<HTMLElement>('li[data-li-sits]').forEach((li) => (li.hidden = !li.dataset.liSits!.split(' ').includes(situatie)));
+      b.hidden = !b.querySelector('li[data-li-sits]:not([hidden])');
+    });
+    const blok = document.querySelector<HTMLElement>('[data-situatie-lokaal]:not([hidden])');
+    const kop = document.querySelector<HTMLElement>('[data-soorten-kop]');
+    if (kop) kop.hidden = !blok;
+    // Op de kaart over opvoedondersteuning: een regel die naar de lokale steun hierboven wijst.
+    const v = document.querySelector<HTMLElement>('[data-lokaal-verwijzing]');
+    if (v) {
+      const n = blok ? blok.querySelectorAll('li[data-li-sits]:not([hidden])').length : 0;
+      v.textContent =
+        n === 1
+          ? 'Hierboven staat een laagdrempelig lokaal initiatief dat past bij deze situatie.'
+          : 'Hierboven staan enkele laagdrempelige lokale initiatieven die passen bij deze situatie.';
+      v.hidden = n === 0;
+    }
+  };
+  const kies = (id: string) =>
+    laadGemeente(id).then((ok) => {
+      if (!ok) return;
+      show(id);
+      lokaal();
+    });
   document.addEventListener('jr:gemeente', (e) => kies((e as CustomEvent).detail));
   // Beginstand: URL of eerder gekozen gemeente.
   kies(uitUrlOfOpslag('gemeente', OPSLAG.gemeente));

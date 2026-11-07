@@ -218,7 +218,7 @@
         "opvoeden",
         "gezin"
       ],
-      "url": "https://www.dorpsteamabg.nl/themas/kind-en-ouder/",
+      "url": "https://www.dorpsteamabg.nl/producten-en-diensten/kids-koffie/",
       "voorIedereen": true
     },
     {
@@ -252,6 +252,107 @@
       "situaties": [
         "slaapproblemen"
       ]
+    },
+    {
+      "naam": "Buurtgezinnen Alphen-Chaam, Baarle-Nassau en Gilze en Rijen",
+      "soort": "vrijwilligers",
+      "omschrijving": "Vrijwilligers uit de buurt steunen gezinnen die dat kunnen gebruiken: een stabiel gezin in de buurt geeft uw kind extra aandacht en ontlast u als ouder.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/brabant/abg-gemeenten/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Webinar Sterk en positief ouderschap (GGD West-Brabant)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de jeugdgezondheidszorg over positief opvoeden en omgaan met lastige momenten. U kijkt het terug wanneer het u uitkomt.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.ggdwb.nl/cursus/sterk-en-positief-ouderschap/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Webinar Helder opvoeden: hoe doe je dat? (GGD West-Brabant)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de jeugdgezondheidszorg met praktische handvatten voor het opvoeden van uw kind. U kijkt het terug wanneer het u uitkomt.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.ggdwb.nl/cursus/helder-opvoeden-hoe-doe-je-dat/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Webinar Zindelijkheid: een luier maakt luier (GGD West-Brabant)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de jeugdgezondheidszorg over hoe u uw peuter helpt zindelijk te worden. U kijkt het terug wanneer het u uitkomt.",
+      "themas": [
+        "zindelijkheid",
+        "opvoeden"
+      ],
+      "url": "https://www.ggdwb.nl/cursus/zindelijkheid-een-luier-maakt-luier/",
+      "situaties": [
+        "zindelijkheid"
+      ]
+    },
+    {
+      "naam": "Webinar Je puber is niet lui (GGD West-Brabant)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de jeugdgezondheidszorg over slapen bij pubers (10 tot 18 jaar): schermen, daglicht, ritme en wat u thuis kunt doen. U kijkt het terug wanneer het u uitkomt.",
+      "themas": [
+        "slaap",
+        "opvoeden"
+      ],
+      "url": "https://www.ggdwb.nl/cursus/je-puber-is-niet-lui/",
+      "situaties": [
+        "slaapproblemen"
+      ]
+    },
+    {
+      "naam": "Webinar Pesten: van schoolplein tot scherm (GGD West-Brabant)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de jeugdgezondheidszorg over hoe u uw kind kunt helpen bij pesten, op school en online.",
+      "themas": [
+        "pesten",
+        "opvoeden"
+      ],
+      "url": "https://www.ggdwb.nl/cursus/pesten-van-schoolplein-tot-scherm-hoe-kan-je-jouw-kind-helpen/",
+      "situaties": [
+        "gepest"
+      ]
+    },
+    {
+      "naam": "Webinar Pubers, als je ze begrijpt zijn ze best leuk (GGD West-Brabant)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de jeugdgezondheidszorg over hoe een puber denkt en wat u kunt doen bij discussies. U kijkt het terug wanneer het u uitkomt.",
+      "themas": [
+        "opvoeden",
+        "gedragsproblemen"
+      ],
+      "url": "https://www.ggdwb.nl/cursus/pubers-als-je-begrijpt-zijn-ze-best-leuk/"
+    },
+    {
+      "naam": "Webinar Mijn puber naar de brugklas (GGD West-Brabant)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de jeugdgezondheidszorg voor ouders van een kind dat naar de brugklas gaat. U kijkt het terug wanneer het u uitkomt.",
+      "themas": [
+        "opvoeden",
+        "school"
+      ],
+      "url": "https://www.ggdwb.nl/cursus/mijn-puber-naar-de-brugklas-leuk-toch/"
+    },
+    {
+      "naam": "Webinar Risicovolle verleidingen (GGD West-Brabant)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de jeugdgezondheidszorg voor ouders van kinderen van 2 tot 12 jaar: hoe u uw kind sterker maakt tegen sociale media, alcohol en vapen. U kijkt het terug wanneer het u uitkomt.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://www.ggdwb.nl/cursus/risicovolle-verleidingen-hoe-bereid-jij-je-kind-hierop-voor/"
     }
   ],
   "directRegelen": [
@@ -450,7 +551,7 @@
     }
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Alphen-Chaam - Jeugd en onderwijs",
@@ -596,6 +697,21 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Buurtgezinnen: ABG-gemeenten",
+        "url": "https://www.buurtgezinnen.nl/waar/brabant/abg-gemeenten/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Dorpsteam ABG: Kids & Koffie",
+        "url": "https://www.dorpsteamabg.nl/producten-en-diensten/kids-koffie/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD West-Brabant: Cursussen en webinars",
+        "url": "https://www.ggdwb.nl/cursussen/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Cliëntervaringsonderzoek: RIB 26-036 (12-06-2026) staat in de ingekomen stukken, maar de brief zelf is niet gevonden; klachtenregeling Dorpsteam niet online. Samenwerkingsverband basisonderwijs voor Alphen en Galder niet vastgesteld (RSV Breda noemt voor po alleen Chaam). Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers geheim."

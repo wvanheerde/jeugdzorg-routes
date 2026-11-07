@@ -221,14 +221,249 @@
       "voorIedereen": true
     },
     {
-      "naam": "Online trainingen van Het Bonkelaarhuis",
-      "soort": "informatiepunt",
-      "omschrijving": "Gratis en anonieme online trainingen voor jongeren en ouders, bijvoorbeeld over sociale media, de overgang naar de middelbare school en grip op emoties.",
+      "naam": "Buurtgezinnen Sliedrecht",
+      "soort": "vrijwilligers",
+      "omschrijving": "Vrijwilligers uit de buurt steunen een gezin of kind dat het moeilijk heeft, bijvoorbeeld met een regelmatige activiteit of logeerweekend. In Sliedrecht zoekt Buurtgezinnen steungezinnen.",
       "themas": [
-        "opvoeden"
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/sliedrecht/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Tips & Koffie",
+      "soort": "oudergroep",
+      "omschrijving": "Wekelijkse ochtend voor ouders om elkaar te ontmoeten, ervaringen te delen en vragen te stellen aan een professional. Van Het Bonkelaarhuis, gratis en zonder aanmelden.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://bonkelaarhuis.nl/zelf-doen/activiteiten/tips-en-koffie/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Sterk in Opvoeden",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis training van Het Bonkelaarhuis voor ouders van kinderen van 3 tot 9 jaar die soms sterk of uitdagend gedrag laten zien. Tien bijeenkomsten over grenzen stellen, samenwerken en het gedrag van uw kind begrijpen.",
+      "themas": [
+        "opvoeden",
+        "gedrag"
+      ],
+      "url": "https://bonkelaarhuis.nl/nieuws/oudertraining-sterk-in-opvoeden-2026/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Online training Echtscheiding",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis en anonieme online training van Het Bonkelaarhuis voor ouders die gaan scheiden, met tips over communicatie, conflicten en emoties, ook voor de kinderen.",
+      "themas": [
+        "scheiding",
+        "gezin"
       ],
       "url": "https://bonkelaarhuis.nl/zelf-doen/online-trainingen/",
-      "verbergen": true
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Online training Gescheiden ouders (voor jongeren)",
+      "soort": "overig",
+      "omschrijving": "Gratis en anonieme online training van Het Bonkelaarhuis voor jongeren met gescheiden ouders, over gevoelens, ruzies en praktische vragen.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://bonkelaarhuis.nl/zelf-doen/online-trainingen/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Online training Oplossingsgericht opvoeden",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis en anonieme online training van Het Bonkelaarhuis voor ouders van kinderen van 6 tot 12 jaar die een betere sfeer thuis willen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://bonkelaarhuis.nl/zelf-doen/online-trainingen/"
+    },
+    {
+      "naam": "Training Weerbaarheid voor kinderen groep 5 tot 8",
+      "soort": "overig",
+      "omschrijving": "Gratis groepstraining van het schoolmaatschappelijk werk van Het Bonkelaarhuis. Kinderen leren hun grenzen aan te geven en met kritiek om te gaan. Begint met een ouderavond.",
+      "themas": [
+        "opvoeden",
+        "school"
+      ],
+      "url": "https://bonkelaarhuis.nl/nieuws/trainingen-schooljaar-2026-2027/"
+    },
+    {
+      "naam": "Training Mindset voor kinderen groep 6 tot 8",
+      "soort": "overig",
+      "omschrijving": "Gratis groepstraining van het schoolmaatschappelijk werk van Het Bonkelaarhuis. Kinderen leren hoe denken, voelen en doen samenhangen en bouwen aan zelfvertrouwen. Begint met een ouderavond.",
+      "themas": [
+        "opvoeden",
+        "school"
+      ],
+      "url": "https://bonkelaarhuis.nl/nieuws/trainingen-schooljaar-2026-2027/"
+    },
+    {
+      "naam": "Training Emoties voor kinderen groep 5 tot 7",
+      "soort": "overig",
+      "omschrijving": "Gratis groepstraining van het schoolmaatschappelijk werk van Het Bonkelaarhuis. Kinderen leren emoties herkennen en er op een gezonde manier mee omgaan. Begint met een ouderavond.",
+      "themas": [
+        "opvoeden",
+        "school"
+      ],
+      "url": "https://bonkelaarhuis.nl/nieuws/trainingen-schooljaar-2026-2027/"
+    },
+    {
+      "naam": "Opvoedadvies van een pedagoog",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis en kortdurend opvoedadvies van een pedagoog voor ouders van kinderen van 0 tot 18 jaar, ongeveer vijf gesprekken. Van de jeugdgezondheidszorg (Jong JGZ).",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/opvoedadvies",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Ouderplatform Zuid-Holland Zuid",
+      "soort": "oudergroep",
+      "omschrijving": "Platform voor en door ouders van kinderen met een extra uitdaging in de ontwikkeling in de tien gemeenten van Zuid-Holland Zuid, waaronder Sliedrecht. Deelt kennis over jeugdhulp, pgb en passend onderwijs, organiseert lotgenotencontact en behartigt belangen.",
+      "themas": [
+        "opvoeden",
+        "gezin",
+        "onderwijs",
+        "beperking"
+      ],
+      "url": "https://sites.google.com/site/ouderszhz/",
+      "situaties": [
+        "verstandelijke-beperking",
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Webinar Scheiden doe je samen",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken, voor ouders aan het begin van een scheiding. Tips voor het uit elkaar gaan met kinderen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Webinar over ziekte, verslaving of beperking in het gezin",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken over een kind in een gezin met langdurige ziekte, verslaving of een beperking, en over jonge mantelzorgers. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Webinar Game on",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken voor ouders van jongeren van 12 tot 18 jaar die veel gamen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "gamen",
+        "opvoeden"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "verslaving-en-gamen"
+      ]
+    },
+    {
+      "naam": "Webinar Zindelijkheid, hoe doe je dat?",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken over zindelijk worden en wanneer u hulp kunt vragen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "zindelijkheid",
+        "opvoeden"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "zindelijkheid"
+      ]
+    },
+    {
+      "naam": "Webinar Overmatig huilen",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken voor ouders van baby's tot ongeveer 3 maanden die veel huilen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "veel-huilen"
+      ]
+    },
+    {
+      "naam": "Mama Vita Drechtsteden",
+      "soort": "oudergroep",
+      "omschrijving": "Ontmoetingsgroep voor moeders van een kind met autisme, georganiseerd door een ervaringsdeskundige moeder (regiomoeder). Ongeveer eens per maand een bijeenkomst, in Zwijndrecht. U mag eerst vrijblijvend een keer langskomen. Wilt u blijven, dan wordt u 'vriendin' van Mama Vita (donatie vanaf 30 euro per jaar). Data staan in de agenda, aanmelden gaat per mail.",
+      "themas": [
+        "autisme"
+      ],
+      "url": "https://www.mamavita.nl/agenda",
+      "contact": {
+        "naam": "Mama Vita Drechtsteden",
+        "email": "drechtsteden@mamavita.nl"
+      },
+      "situaties": [
+        "autisme"
+      ]
     }
   ],
   "directRegelen": [
@@ -361,7 +596,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Het Bonkelaarhuis: Aanmelden",
@@ -522,6 +757,51 @@
         "titel": "SWV Drechtsteden: aangesloten scholen",
         "url": "https://www.swvdrechtsteden.nl/voor-ouders/scholen",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Buurtgezinnen Sliedrecht",
+        "url": "https://www.buurtgezinnen.nl/waar/zuid-holland/sliedrecht/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Het Bonkelaarhuis: Tips & Koffie",
+        "url": "https://bonkelaarhuis.nl/zelf-doen/activiteiten/tips-en-koffie/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Het Bonkelaarhuis: Oudertraining Sterk in Opvoeden",
+        "url": "https://bonkelaarhuis.nl/nieuws/oudertraining-sterk-in-opvoeden-2026/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Het Bonkelaarhuis: Trainingen schooljaar 2026-2027",
+        "url": "https://bonkelaarhuis.nl/nieuws/trainingen-schooljaar-2026-2027/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Jong JGZ: Opvoedbegeleiding en advies",
+        "url": "https://www.jongjgz.nl/opvoedadvies",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Jong JGZ: Webinars",
+        "url": "https://www.jongjgz.nl/webinars",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ouderplatform Zuid-Holland Zuid",
+        "url": "https://sites.google.com/site/ouderszhz/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: agenda van de regiobijeenkomsten",
+        "url": "https://www.mamavita.nl/agenda",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: word vriendin",
+        "url": "https://www.mamavita.nl/word-vriendin",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Programmabegroting 2027 niet openbaar (login) en raadsstukken op raad.sliedrecht.nl achter bot-controle, dus niet gelezen. Cijfers CEO-rapport ZHZ niet gevonden. Regionale journalistiek beperkt doorzocht. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim. Dyslexie: route uit de handleiding van SWV Drechtsteden per 1-8-2026; dat de basisscholen in Sliedrecht onder SWV Drechtsteden vallen, blijkt uit de scholenlijst van het SWV (de handleiding noemt geen gemeenten)."

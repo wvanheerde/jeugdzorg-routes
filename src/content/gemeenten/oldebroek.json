@@ -199,6 +199,80 @@
         "gezin"
       ],
       "url": "https://www.oldebroek.nl/Inwoners/Jeugd_en_onderwijs/Oldebroek_heeft_Pit"
+    },
+    {
+      "naam": "Buurtgezinnen Oldebroek",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een steungezin uit de buurt helpt een gezin dat steun kan gebruiken. Kinderen krijgen extra aandacht en ouders hebben even tijd voor zichzelf. Vrijwilligers van Buurtgezinnen koppelen de gezinnen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/gelderland/oldebroek/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Oudercursus Positief opvoeden (Triple P)",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van het CJG voor ouders van kinderen van 2 tot 12 jaar uit Oldebroek, Nunspeet en Elburg. U deelt ervaringen met andere ouders en leert hoe u gewenst gedrag stimuleert en omgaat met lastig gedrag. De cursus is in Elburg; voor het werkboek vraagt het CJG een kleine bijdrage.",
+      "themas": [
+        "opvoeden",
+        "gedragsproblemen"
+      ],
+      "url": "https://www.cjgoldebroek.nl/cursussen/oudercursus-positief-opvoeden/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Online cursus positief opvoeden",
+      "soort": "oudergroep",
+      "omschrijving": "Opvoedcursus van het CJG die u thuis doet, in uw eigen tempo: 8 lessen met filmpjes en opdrachten. Er is een versie voor ouders van kinderen tot 12 jaar en een voor ouders van oudere kinderen. Handig als u niet met een groep mee kunt doen.",
+      "themas": [
+        "opvoeden",
+        "gedragsproblemen"
+      ],
+      "url": "https://www.cjgoldebroek.nl/cursussen/online-cursus-positief-opvoeden/"
+    },
+    {
+      "naam": "Brussengroep voor kinderen van 8 tot 12 jaar",
+      "soort": "overig",
+      "omschrijving": "Groep van het CJG voor kinderen van 8 tot 12 jaar uit Oldebroek, Nunspeet en Elburg met een broer of zus met bijvoorbeeld ADHD, autisme of het syndroom van Down. Ze delen ervaringen en leren voor zichzelf opkomen. Er is ook een ouderavond.",
+      "themas": [
+        "mantelzorg",
+        "brusjes"
+      ],
+      "url": "https://www.cjgoldebroek.nl/cursussen/brussengroep/",
+      "situaties": [
+        "mantelzorg",
+        "autisme",
+        "adhd",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "VRIENDENtraining voor kinderen van 8 tot 12 jaar",
+      "soort": "overig",
+      "omschrijving": "Training van het CJG voor kinderen van 8 tot 12 jaar uit Oldebroek, Nunspeet en Elburg die spanning of angst ervaren. Ze leren omgaan met gedachten en gevoelens, zodat spannende dingen minder groot worden. Er zijn ook ouderavonden.",
+      "themas": [
+        "angst",
+        "opvoeden"
+      ],
+      "url": "https://www.cjgoldebroek.nl/cursussen/vriendentraining/",
+      "situaties": [
+        "angst-of-somberheid"
+      ]
+    },
+    {
+      "naam": "Alles is anders: groep voor kinderen van gescheiden ouders",
+      "soort": "overig",
+      "omschrijving": "Groep van het CJG voor kinderen van wie de ouders gescheiden zijn en bij wie daardoor veel veranderd is. Kinderen ontmoeten anderen die hetzelfde meemaken. Op de cursuspagina van het CJG staat de beschrijving.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.cjgoldebroek.nl/cursussen/",
+      "situaties": [
+        "scheiding"
+      ]
     }
   ],
   "directRegelen": [
@@ -351,7 +425,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Oldebroek: Jeugdhulp",
@@ -512,6 +586,46 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "CJG Oldebroek: Cursussen",
+        "url": "https://www.cjgoldebroek.nl/cursussen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Oldebroek: Oudercursus Positief opvoeden",
+        "url": "https://www.cjgoldebroek.nl/cursussen/oudercursus-positief-opvoeden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Oldebroek: Online cursus positief opvoeden",
+        "url": "https://www.cjgoldebroek.nl/cursussen/online-cursus-positief-opvoeden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Oldebroek: Brussengroep",
+        "url": "https://www.cjgoldebroek.nl/cursussen/brussengroep/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Oldebroek: VRIENDENtraining",
+        "url": "https://www.cjgoldebroek.nl/cursussen/vriendentraining/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen: Oldebroek",
+        "url": "https://www.buurtgezinnen.nl/waar/gelderland/oldebroek/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Oldebroek: Sociale Kaart Jeugd en gezin",
+        "url": "https://www.oldebroek.nl/Inwoners/Zorg_en_ondersteuning/Sociale_Kaart/Jeugd_en_gezin",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Oldebroek: Relatie en scheiden",
+        "url": "https://www.oldebroek.nl/Inwoners/Zorg_en_ondersteuning/Relatie_en_scheiden",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Cliëntervaringsonderzoek Jeugd niet gevonden (alleen Wmo; de editie Wmo en Jeugd 2020 is te oud). Verordening Jeugdhulp 2026 staat nog niet op lokaleregelgeving.overheid.nl; pgb-regels uit het raadsstuk. Klachtencommissie heeft alleen een postadres. Regionale journalistiek niet doorzocht (WebSearch-limiet). Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim. Dyslexie: RID als controleur van het dossier en leeftijd t/m 12 jaar uit de regionale productomschrijvingen (versie 04-06-2026); hoe school en ouders het dossier indienen staat er niet in. Poortwachtercontract loopt af op 31-12-2026 (zie later-nakijken)."

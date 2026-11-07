@@ -198,6 +198,88 @@
       ],
       "url": "https://www.zosomeren.nl/jeugd-ouderschap/vragen-over-opvoeden",
       "voorIedereen": true
+    },
+    {
+      "naam": "Buurtgezinnen Someren",
+      "soort": "vrijwilligers",
+      "omschrijving": "Buurtgezinnen koppelt gezinnen die steun kunnen gebruiken aan een steungezin in de buurt. Kinderen krijgen extra aandacht en ouders worden ontlast.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/brabant/someren/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "OuderSupport (Onis Welzijn)",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vrijwilliger komt een aantal uur per week bij u thuis voor een gesprek, advies en hulp bij de opvoeding of het huishouden. Voor gezinnen met kinderen van 0 tot 21 jaar in Asten en Someren.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.oniswelzijn.nl/oniswelzijn/oudersupport/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Speelochtenden voor ouders en kinderen tot 4 jaar (Onis Welzijn)",
+      "soort": "oudergroep",
+      "omschrijving": "Open inloop voor ouders en kinderen tot 4 jaar: samen spelen en knutselen, andere ouders ontmoeten en koffie of thee drinken. Gratis, aanmelden is niet nodig, niet in de schoolvakanties.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.oniswelzijn.nl/oniswelzijn/oudersupport/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Scheidingsloket Someren",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis hulp bij vragen over scheiden. Voor vragen over de kinderen en opvoeden kunt u terecht bij de gezins- en jongerencoaches van ZO Someren, voor praktische en emotionele vragen bij het maatschappelijk werk van Onis Welzijn. Er is ook een wekelijkse inloopbijeenkomst over scheiden.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "contact": {
+        "naam": "Onis Welzijn",
+        "telefoon": "0493 44 12 34",
+        "email": "info@oniswelzijn.nl",
+        "url": "https://www.oniswelzijn.nl/oniswelzijn/scheidingsloket/"
+      },
+      "url": "https://www.oniswelzijn.nl/oniswelzijn/scheidingsloket/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Webinar Liefdevol opgroeien (terugkijken)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD over de seksuele ontwikkeling van kinderen van 0 tot 18 jaar: welk gedrag past bij welke leeftijd en hoe gaat u er als ouder mee om. U kunt het terugkijken.",
+      "themas": [
+        "opvoeden",
+        "ontwikkeling"
+      ],
+      "url": "https://www.ggdbzo.nl/cursus/liefdevol-opgroeien/"
+    },
+    {
+      "naam": "Webinar Hoe help je jouw kind veilig online (terugkijken)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD over mediawijsheid: online risico's en tips om een goede balans te vinden tussen online en offline. U kunt het terugkijken.",
+      "themas": [
+        "opvoeden",
+        "gedrag"
+      ],
+      "url": "https://www.ggdbzo.nl/cursus/ontdek-hoe-je-je-kind-mediawijs-maakt/"
+    },
+    {
+      "naam": "Webinar Daar gaan ze: van groep 8 naar de brugklas (terugkijken)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis online ouderavond van de GGD voor ouders van kinderen in groep 8: over het puberbrein, groepsdruk, huiswerk en plannen. U kunt hem terugkijken.",
+      "themas": [
+        "opvoeden",
+        "school"
+      ],
+      "url": "https://www.ggdbzo.nl/cursus/daar-gaan-ze-van-po-naar-vo/"
     }
   ],
   "directRegelen": [
@@ -344,7 +426,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "ZO Someren: Contact met ons team",
@@ -490,6 +572,36 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Buurtgezinnen: Someren",
+        "url": "https://www.buurtgezinnen.nl/waar/brabant/someren/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "ZO Someren: Sociale kaart Jeugd en gezin",
+        "url": "https://www.zosomeren.nl/sociale-kaart/jeugd-gezin",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "ZO Someren: Scheidingsloket",
+        "url": "https://www.zosomeren.nl/jeugd-ouderschap/scheidingsloket",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Onis Welzijn: OuderSupport",
+        "url": "https://www.oniswelzijn.nl/oniswelzijn/oudersupport/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Onis Welzijn: Scheidingsloket",
+        "url": "https://www.oniswelzijn.nl/oniswelzijn/scheidingsloket/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Brabant-Zuidoost: Cursussen en webinars",
+        "url": "https://www.ggdbzo.nl/cursussen/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Geen cliëntervaringsonderzoek jeugd (alleen Wmo 2025 van de Peelgemeenten) en geen doorlooptijden gevonden; jaarstukken 2025 en begroting 2027 zeggen niets over toegang. Wie de jeugdgezondheidszorg 0-4 jaar in Someren uitvoert, is niet apart bevestigd. Regionale journalistiek niet doorzocht."

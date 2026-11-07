@@ -213,6 +213,102 @@
         "gezin"
       ],
       "voorIedereen": true
+    },
+    {
+      "naam": "Home-Start Rivierenland",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een getrainde vrijwilliger komt gratis bij u thuis voor een steuntje in de rug bij het opvoeden. Voor gezinnen met kinderen, ook als u zwanger bent. Home-Start werkt in Neder-Betuwe en een aantal omliggende gemeenten; het is een dienst van Humanitas.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.home-start.nl/rivierenland/home",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Buurtgezinnen Neder-Betuwe",
+      "soort": "vrijwilligers",
+      "omschrijving": "Buurtgezinnen koppelt gezinnen die steun kunnen gebruiken aan een stabiel gezin in de buurt, onder het motto 'Opvoeden doen we samen'. Zo krijgen kinderen er een extra vertrouwd gezin bij en worden ouders ontlast.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/gelderland/neder-betuwe/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Stevig Ouderschap",
+      "soort": "informatiepunt",
+      "omschrijving": "Opvoedondersteuning van de jeugdgezondheidszorg (GGD Gelderland-Zuid) voor ouders met een pasgeboren baby. Een jeugdverpleegkundige komt zes keer bij u thuis en praat met u over uw kind en over hoe het met u gaat als ouder.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggdgelderlandzuid.nl/jeugdgezondheidszorg/ons-aanbod/stevig-ouderschap/"
+    },
+    {
+      "naam": "Ouderschapsbemiddeling Sterker",
+      "soort": "informatiepunt",
+      "omschrijving": "Hulp van Sterker Sociaal Werk voor ouders die na een scheiding hun ouderschap opnieuw willen inrichten. U kijkt samen hoe u de zorg voor de kinderen het beste regelt, ook als samen om tafel zitten nu nog niet lukt.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://www.sterker.nl/dienst/ouderschapsbemiddeling/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Begeleide omgang Sterker",
+      "soort": "informatiepunt",
+      "omschrijving": "Sterker Sociaal Werk begeleidt ontmoetingen tussen een kind en een ouder als het contact tijdens of na een scheiding is verloren. Zo bouwt u het contact rustig weer op.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://www.sterker.nl/dienst/begeleide-omgang/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Doe- en praatgroep voor kinderen van ouders met psychische of verslavingsproblemen (8-12 jaar)",
+      "soort": "overig",
+      "omschrijving": "Groep van Pro Persona voor kinderen van 8 tot 12 jaar met een ouder die psychische problemen of een verslaving heeft. Kinderen doen en praten samen met andere kinderen die hetzelfde thuis meemaken. Gratis; de groep start één keer per jaar voor kinderen uit Neder-Betuwe en de omliggende gemeenten.",
+      "themas": [
+        "gezin"
+      ],
+      "url": "https://www.propersona.nl/preventie/kopp-kov-doe-praatgroep-8-12-jaar/"
+    },
+    {
+      "naam": "Ondersteuning jonge mantelzorgers Mozaïek Welzijn",
+      "soort": "overig",
+      "omschrijving": "Jongeren tot en met 23 jaar die zorgen voor een ouder, broer, zus of familielid die ziek is of een beperking heeft, kunnen terecht bij het jongerenwerk van Mozaïek Welzijn. Zij krijgen gratis een luisterend oor en tips, en er zijn activiteiten om andere jonge mantelzorgers te ontmoeten.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.mozaiekwelzijn.nl/neder-betuwe/jongeren-in-neder-betuwe/jonge-mantelzorger-2/",
+      "contact": {
+        "naam": "Mozaïek Welzijn",
+        "telefoon": "0344 611 566",
+        "email": "info@mozaiekwelzijn.nl",
+        "url": "https://www.mozaiekwelzijn.nl/neder-betuwe/jongeren-in-neder-betuwe/jonge-mantelzorger-2/"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek"
+      ]
+    },
+    {
+      "naam": "Join Us Neder-Betuwe",
+      "soort": "overig",
+      "omschrijving": "Groep van Mozaïek Welzijn voor jongeren van 12 tot 25 jaar die het moeilijk vinden om vrienden te maken. Begeleiders helpen jongeren om samen leuke dingen te doen en sociaal sterker te worden. Deelname is gratis.",
+      "themas": [
+        "gezin"
+      ],
+      "url": "https://www.mozaiekwelzijn.nl/neder-betuwe/jongeren-in-neder-betuwe/join-us/"
     }
   ],
   "directRegelen": [
@@ -369,7 +465,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Kernpunt Neder-Betuwe: Contact",
@@ -540,6 +636,51 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Home-Start Rivierenland",
+        "url": "https://www.home-start.nl/rivierenland/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen Neder-Betuwe",
+        "url": "https://www.buurtgezinnen.nl/waar/gelderland/neder-betuwe/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Gelderland-Zuid: Stevig Ouderschap",
+        "url": "https://ggdgelderlandzuid.nl/jeugdgezondheidszorg/ons-aanbod/stevig-ouderschap/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sterker: Ouderschapsbemiddeling",
+        "url": "https://www.sterker.nl/dienst/ouderschapsbemiddeling/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sterker: Begeleide omgang",
+        "url": "https://www.sterker.nl/dienst/begeleide-omgang/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Pro Persona: Doe en Praatgroep KOPP/KOV (8-12 jaar)",
+        "url": "https://www.propersona.nl/preventie/kopp-kov-doe-praatgroep-8-12-jaar/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mozaïek Welzijn: Jonge mantelzorger Neder-Betuwe",
+        "url": "https://www.mozaiekwelzijn.nl/neder-betuwe/jongeren-in-neder-betuwe/jonge-mantelzorger-2/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mozaïek Welzijn: Join Us Neder-Betuwe",
+        "url": "https://www.mozaiekwelzijn.nl/neder-betuwe/jongeren-in-neder-betuwe/join-us/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kernpunt Neder-Betuwe: Opvoedvragen",
+        "url": "https://www.kernpuntnederbetuwe.nl/is/een-vraag-over/opvoeding-en-gezin/opvoeden/opvoedvragen",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Doorlooptijden van de toegang niet gevonden. Begrotingsportaal 2027 noemt vaststelling op 12 november 2026; die datum is nog niet verstreken. Jeugdgezondheidszorg 0-4 jaar niet apart bevestigd voor Neder-Betuwe; regionale journalistiek niet doorzocht."

@@ -43,6 +43,8 @@
   details.tips-disclaimer:not([open]) { display: block; }
   /* Blokken die op papier altijd open horen (zoals "Hoe gaat het met de jeugdhulp"), opengeklapt door scripts/afdrukken.ts: zonder de knop. */
   details[data-op-papier-open] > summary { display: none; }
+  /* Lokale steun op de gemeentepagina: alle groepen open, de situatie als kopje. */
+  .lokaal-groep[data-op-papier-open] > summary { display: block; font-weight: 700; }
   /* Kop van de site: alleen de naam, niet vast bovenaan. Onderaan alleen de voorwaarden. */
   .site-header { position: static; background: none; backdrop-filter: none; border-bottom: 1px solid #999; margin-bottom: .8rem; }
   .site-header .container { height: auto; padding-bottom: .4rem; }

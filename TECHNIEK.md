@@ -71,7 +71,7 @@ npx bddgen export --unused-steps   # stappen die geen scenario meer gebruikt (op
 
 **Opbouw (`tests/e2e/`)**
 - `features/*.feature`: de scenario's, in Gherkin met `# language: nl` (Functionaliteit, Achtergrond, Scenario, Gegeven, Als, Dan, En). Eén bestand per onderdeel: voorpagina, overzicht, afdrukken, hulpmiddelen, elke verdieping, de vellen om af te drukken (logboek, beschikking, mijn kind), datumveld, suggestielijst, leeftijd, gemeenten, situaties, hulpsoorten en therapievormen, brieven, moeilijke woorden, overige pagina's, zoekmachines, opmaak en menu.
-- `steps/*.ts`: de stappen achter de zinnen (Playwright via [playwright-bdd](https://vitalets.github.io/playwright-bdd/)). Hergebruik een bestaande zin waar dat kan; een nieuwe zin hoort in het bestand van het onderwerp (`algemeen`, `paginas`, `navigatie`, `startvragen`, `verdieping`, `velden`, `brieven`, `geld`, `woorden`, `afdrukken`, `zoeken`, `zoekmachines`).
+- `steps/*.ts`: de stappen achter de zinnen (Playwright via [playwright-bdd](https://vitalets.github.io/playwright-bdd/)). Hergebruik een bestaande zin waar dat kan; een nieuwe zin hoort in het bestand van het onderwerp (`algemeen`, `paginas`, `navigatie`, `startvragen`, `verdieping`, `velden`, `brieven`, `geld`, `lokaal`, `woorden`, `afdrukken`, `zoeken`, `zoekmachines`).
 - `steps/inhoud.ts`: scenario's gebruiken gewone namen ("Mijn kind wordt 18", "ADHD en ADD", "Apeldoorn", "12 tot 18"); de bijbehorende id's komen uit `src/content`.
 - `unit/*.spec.ts`: losse functies uit `src/lib` (termijnen en feestdagen, datums lezen, afbreken, organisaties herkennen, de woordenlijst, wat Mijn overzicht bij welke keuzes toont), zonder browser.
 - `server.mjs`: serveert `dist/`, ook onder het subpad van GitHub Pages (`BASE_PATH`).

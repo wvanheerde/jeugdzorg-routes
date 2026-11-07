@@ -1,6 +1,6 @@
 # Landelijk beeld: eigen tellingen uit 342 gemeentepagina's
 
-Gemaakt met `scripts/landelijk-beeld.py` op 2026-10-23. Eigen tellingen, geen officiële cijfers.
+Gemaakt met `scripts/landelijk-beeld.py` op 2026-11-07. Eigen tellingen, geen officiële cijfers.
 
 ## Openheid
 - Cliëntervaringsonderzoek gepubliceerd: 73 van 342
@@ -47,7 +47,7 @@ Gemaakt met `scripts/landelijk-beeld.py` op 2026-10-23. Eigen tellingen, geen of
   - geldregeling mantelzorg: gevonden in 312 gemeenten, niet gevonden in 9
   - geldregeling leerlingenvervoer: gevonden in 342 gemeenten, niet gevonden in 0
   - geldregeling bijzondere-bijstand: gevonden in 342 gemeenten, niet gevonden in 0
-- Gemeenten met lokale steun voor alle gezinnen (lokaleInitiatieven.voorIedereen, niet verborgen): 181 van 342; zonder: 161
+- Gemeenten met lokale steun voor alle gezinnen (lokaleInitiatieven.voorIedereen, niet verborgen): 329 van 342; zonder: 13
 
 ## Steekproef (controleer deze gemeenten per thema)
 - wachten: Aa en Hunze, Drimmelen, Hoogeveen, Nijkerk, Stichtse Vecht

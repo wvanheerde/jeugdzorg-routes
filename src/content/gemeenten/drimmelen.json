@@ -182,24 +182,6 @@
   },
   "lokaleInitiatieven": [
     {
-      "naam": "Trainingen en groepen van het CJG",
-      "soort": "informatiepunt",
-      "omschrijving": "Rots en Water (sociale weerbaarheid voor kinderen), KIES (praatgroep voor kinderen in een scheiding) en een Brusjesgroep voor broers en zussen van kinderen met extra zorg.",
-      "themas": [
-        "opvoeden",
-        "gezin",
-        "scheiding",
-        "brusjes"
-      ],
-      "url": "https://cjgdrimmelengeertruidenberg.nl/voor-ouders/",
-      "situaties": [
-        "scheiding",
-        "mantelzorg",
-        "langdurig-ziek",
-        "verstandelijke-beperking"
-      ]
-    },
-    {
       "naam": "Ouder- en jeugdsteunpunt RSV Breda",
       "soort": "informatiepunt",
       "omschrijving": "Gratis advies voor ouders en leerlingen over passend onderwijs, van het samenwerkingsverband.",
@@ -222,6 +204,116 @@
       "url": "https://www.ggdwb.nl/cursus/slapen-baby-in-het-eerste-jaar/",
       "situaties": [
         "slaapproblemen"
+      ]
+    },
+    {
+      "naam": "Rots en Water training",
+      "soort": "overig",
+      "omschrijving": "Weerbaarheidstraining van het CJG voor kinderen uit groep 5, 6 en 7, en een aparte training voor kinderen uit groep 8 die naar de middelbare school gaan. Voor kinderen die gepest worden, meelopen of vaak over hun eigen grens gaan. U meldt uw kind aan via een telefoontje; samen kijkt u of de training past.",
+      "themas": [
+        "pesten",
+        "opvoeden",
+        "school"
+      ],
+      "url": "https://cjgdrimmelengeertruidenberg.nl/voor-ouders/rots-en-water/",
+      "contact": {
+        "naam": "Centrum voor Jeugd en Gezin Drimmelen Geertruidenberg",
+        "telefoon": "0162 69 01 20",
+        "url": "https://cjgdrimmelengeertruidenberg.nl/contact/"
+      },
+      "situaties": [
+        "gepest"
+      ]
+    },
+    {
+      "naam": "KIES spel-praatgroep voor kinderen in een scheiding",
+      "soort": "overig",
+      "omschrijving": "Gratis spel- en praatgroep van het CJG voor kinderen van 7 tot en met 12 jaar van wie de ouders gaan scheiden of gescheiden zijn. De kinderen leren de scheiding te begrijpen en er een plek aan te geven.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://cjgdrimmelengeertruidenberg.nl/voor-ouders/scheiden/kies-spel-praatgroep-voor-kinderen-in-een-echtscheidingssituatie/",
+      "contact": {
+        "naam": "Centrum voor Jeugd en Gezin Drimmelen Geertruidenberg",
+        "telefoon": "0162 69 01 20",
+        "url": "https://cjgdrimmelengeertruidenberg.nl/contact/"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Brusjesgroep",
+      "soort": "overig",
+      "omschrijving": "Groep van het CJG voor kinderen met een broer of zus die extra zorg of begeleiding nodig heeft, bijvoorbeeld door ADHD of autisme. Kinderen herkennen zich in elkaar en kunnen praten over wat er thuis speelt. U belt eerst met het CJG om te bekijken of de groep past.",
+      "themas": [
+        "brusjes",
+        "gezin",
+        "mantelzorg"
+      ],
+      "url": "https://cjgdrimmelengeertruidenberg.nl/over-het-cjg/brusjestraining/",
+      "contact": {
+        "naam": "Centrum voor Jeugd en Gezin Drimmelen Geertruidenberg",
+        "telefoon": "0162 69 01 20",
+        "url": "https://cjgdrimmelengeertruidenberg.nl/contact/"
+      },
+      "situaties": [
+        "mantelzorg",
+        "autisme",
+        "adhd"
+      ]
+    },
+    {
+      "naam": "Scheidingsadvies",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis advies van het CJG als u twijfelt of gaat scheiden en uw kinderen daar iets van merken. U kunt een grote of kleine vraag stellen; een aanmelding is niet altijd nodig.",
+      "themas": [
+        "scheiding",
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://cjgdrimmelengeertruidenberg.nl/voor-ouders/scheiden/scheidingsadvies/",
+      "contact": {
+        "naam": "Centrum voor Jeugd en Gezin Drimmelen Geertruidenberg",
+        "telefoon": "0162 69 01 20",
+        "url": "https://cjgdrimmelengeertruidenberg.nl/contact/"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Buurtgezinnen Drimmelen",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een gezin uit de buurt steunt uw gezin bij de opvoeding, bijvoorbeeld door af en toe iets samen met uw kind te doen. Zo krijgen kinderen extra aandacht en worden ouders even ontlast. Het CJG werkt hierin samen met Buurtgezinnen.",
+      "themas": [
+        "opvoeden",
+        "gezin",
+        "vrijwilligers",
+        "ontlasting"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/brabant/drimmelen/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Jonge mantelzorgers bij SWO Drimmelen",
+      "soort": "overig",
+      "omschrijving": "Voor kinderen en jongeren die zorgen voor of opgroeien met een ouder, broer of zus met een ziekte, beperking, psychisch probleem of verslaving. SWO organiseert activiteiten om andere jonge mantelzorgers te ontmoeten en praat ook met ouders mee over wat nodig is.",
+      "themas": [
+        "mantelzorg",
+        "jonge mantelzorgers",
+        "gezin"
+      ],
+      "url": "https://swodrimmelen.nl/mantelzorg/jonge-mantelzorgers/",
+      "contact": {
+        "naam": "SWO Drimmelen",
+        "telefoon": "0162 45 18 94",
+        "url": "https://swodrimmelen.nl/contact/"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek"
       ]
     }
   ],
@@ -402,7 +494,7 @@
     "laatstBijgewerkt": "2026-10-13"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Drimmelen: Opvoeden en opgroeien",
@@ -543,6 +635,46 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "CJG Drimmelen Geertruidenberg: Rots en Water training",
+        "url": "https://cjgdrimmelengeertruidenberg.nl/voor-ouders/rots-en-water/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Drimmelen Geertruidenberg: KIES spel-praatgroep",
+        "url": "https://cjgdrimmelengeertruidenberg.nl/voor-ouders/scheiden/kies-spel-praatgroep-voor-kinderen-in-een-echtscheidingssituatie/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Drimmelen Geertruidenberg: Brusjesgroep",
+        "url": "https://cjgdrimmelengeertruidenberg.nl/over-het-cjg/brusjestraining/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Drimmelen Geertruidenberg: Scheidingsadvies",
+        "url": "https://cjgdrimmelengeertruidenberg.nl/voor-ouders/scheiden/scheidingsadvies/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Drimmelen Geertruidenberg: Buurtgezinnen",
+        "url": "https://cjgdrimmelengeertruidenberg.nl/voor-ouders/buurtgezinnen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen: Drimmelen",
+        "url": "https://www.buurtgezinnen.nl/waar/brabant/drimmelen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "SWO Drimmelen: Jonge mantelzorgers",
+        "url": "https://swodrimmelen.nl/mantelzorg/jonge-mantelzorgers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Surplus: Stevige Lokale Teams",
+        "url": "https://surplus.nl/surplus-in-de-wijk/kind-en-ouders/stevige-lokale-teams/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Begroting 2027 nog niet verschenen (raadsvergadering 5 november 2026); Beschikbaarheidswijzer bevat regio WBO niet. Geen recent cliëntervaringsonderzoek jeugd en geen gemeten doorlooptijden gevonden; crisispagina gemeente niet meer online, spoedlink wijst naar CJG-contactpagina. Regionale journalistiek niet doorzocht."

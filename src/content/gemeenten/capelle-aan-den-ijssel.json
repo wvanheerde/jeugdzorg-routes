@@ -199,9 +199,9 @@
       "voorIedereen": true
     },
     {
-      "naam": "Spreekuur Relatie en Scheiding (CJG en Welzijn Capelle)",
+      "naam": "Spreekuur Relatie en Scheiding",
       "soort": "informatiepunt",
-      "omschrijving": "Wekelijks inloopspreekuur zonder afspraak voor vragen over relatieproblemen of scheiden, ook met kinderen. Op de eerste en derde dinsdag van de maand is er ook een avondspreekuur.",
+      "omschrijving": "Wekelijks inloopspreekuur zonder afspraak van Welzijn Capelle en het CJG voor vragen over relatieproblemen of scheiden, ook met kinderen. Op de eerste en derde dinsdag van de maand is er ook een avondspreekuur.",
       "themas": [
         "gezin",
         "scheiding"
@@ -224,6 +224,242 @@
         "email": "secretariaat@adviesraadcapelle.nl"
       },
       "verbergen": true
+    },
+    {
+      "naam": "Home-Start Capelle aan den IJssel",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vrijwilliger komt gratis bij u thuis voor een steuntje in de rug bij het opvoeden, ook als u weinig steun om u heen heeft. Voor gezinnen met kinderen; er zijn aparte vormen voor kinderen tot 6 jaar en vanaf 7 jaar.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.home-start.nl/capelle/home",
+      "voorIedereen": true
+    },
+    {
+      "naam": "KIES-groep",
+      "soort": "overig",
+      "omschrijving": "Gratis spel- en praatgroep van het CJG voor kinderen van groep 4 tot en met 8 die een scheiding meemaken. Ze komen acht keer bij elkaar en vinden herkenning bij andere kinderen.",
+      "themas": [
+        "scheiding",
+        "kind"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/kies",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Alles Kidzzz",
+      "soort": "overig",
+      "omschrijving": "Gratis training van het CJG voor kinderen van 9 tot 12 jaar die vaak boos zijn en moeilijk met lastige situaties omgaan. Het kind oefent acht weken op school met een jeugd- en gezinscoach; aanmelden gaat via de intern begeleider van school.",
+      "themas": [
+        "gedragsproblemen",
+        "kind"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/alles-kidzzz"
+    },
+    {
+      "naam": "Rots en Water",
+      "soort": "overig",
+      "omschrijving": "Gratis weerbaarheidstraining van het CJG voor kinderen van groep 4 tot en met 8 die snel boos zijn of moeite hebben met vrienden maken. Acht weken oefenen en praten in groepjes.",
+      "themas": [
+        "gedragsproblemen",
+        "kind"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/rots-en-water"
+    },
+    {
+      "naam": "Omgaan met rouw",
+      "soort": "overig",
+      "omschrijving": "Gratis training van het CJG voor kinderen en jongeren van 6 tot en met 16 jaar van wie iemand uit hun omgeving is overleden. Ouders krijgen tijdens ouderbijeenkomsten tips om hun kind te steunen.",
+      "themas": [
+        "rouw",
+        "kind"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/omgaan-met-rouw",
+      "situaties": [
+        "rouw"
+      ]
+    },
+    {
+      "naam": "Zomertraining Plezier op school",
+      "soort": "overig",
+      "omschrijving": "Gratis training van het CJG van twee dagen voor kinderen uit groep 8 die gepest zijn of moeilijk vrienden maken, om met meer zelfvertrouwen naar de middelbare school te gaan.",
+      "themas": [
+        "pesten",
+        "onderwijs"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/plezier-op-school",
+      "situaties": [
+        "gepest"
+      ]
+    },
+    {
+      "naam": "Vriendenprogramma",
+      "soort": "overig",
+      "omschrijving": "Gratis training van het CJG voor kinderen van 5 tot en met 12 jaar die onzeker of angstig zijn, veel piekeren of bang zijn om fouten te maken. Ouders sluiten het laatste kwartier van elke bijeenkomst aan.",
+      "themas": [
+        "angst",
+        "kind"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/vriendenprogramma",
+      "situaties": [
+        "angst-of-somberheid"
+      ]
+    },
+    {
+      "naam": "Boost",
+      "soort": "overig",
+      "omschrijving": "Gratis training van het CJG voor jongeren van 13 tot en met 16 jaar die piekeren, onzeker zijn of last hebben van stress en sombere gevoelens. Ze leren omgaan met emoties en negatieve gedachten.",
+      "themas": [
+        "angst",
+        "puber"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/boost",
+      "situaties": [
+        "angst-of-somberheid"
+      ]
+    },
+    {
+      "naam": "ACT-groep voor jongeren",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van het CJG voor jongeren van 14 tot en met 17 jaar met sombere gevoelens, weinig zelfvertrouwen, verlies of scheiding in hun leven. Een aantal weken samen oefenen met lastige gevoelens.",
+      "themas": [
+        "somberheid",
+        "puber"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/act",
+      "situaties": [
+        "angst-of-somberheid"
+      ]
+    },
+    {
+      "naam": "BPTG: training bij gedragsproblemen",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis training van het CJG voor ouders van kinderen van 6 tot en met 12 jaar met gedragsproblemen, vaak bij ADHD of autisme (of een vermoeden daarvan). Tien weken samen met andere ouders.",
+      "themas": [
+        "adhd",
+        "autisme",
+        "gedragsproblemen"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/bptg",
+      "situaties": [
+        "adhd",
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Speel en Verbind",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis oudertraining van het CJG voor ouders van kinderen van 2 tot en met 12 jaar die druk, dwars of opstandig gedrag laten zien. U leert spelen, grenzen stellen en omgaan met sterke emoties.",
+      "themas": [
+        "opvoeden",
+        "gedragsproblemen"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/speel-en-verbind",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Peuterpower",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis training van het CJG van twee avonden voor ouders van kinderen van 1,5 tot 4 jaar die boos of driftig worden en alles zelf willen doen.",
+      "themas": [
+        "opvoeden",
+        "peuter"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/peuterpower",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Omgaan met pubers",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis training van het CJG voor ouders van kinderen van 9 tot en met 16 jaar met vragen over de puberteit, ruzies en opvoeden. Zes bijeenkomsten.",
+      "themas": [
+        "opvoeden",
+        "puber"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/trainingen/omgaan-met-pubers",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Online training Echtscheiding",
+      "soort": "oudergroep",
+      "omschrijving": "Online training van het CJG (Gezondeboel) voor ouders die gaan scheiden of gescheiden zijn, als de situatie niet erg ingewikkeld is. Over goede communicatie, omgaan met conflicten en hoe uw kind zich voelt.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/ouders/online-trainingen",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Online training Oplossingsgericht opvoeden",
+      "soort": "oudergroep",
+      "omschrijving": "Online training van het CJG (Gezondeboel) voor ouders van kinderen van 2 tot 16 jaar die een positievere sfeer in huis willen, bijvoorbeeld bij veel ruzies.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/ouders/online-trainingen"
+    },
+    {
+      "naam": "Online training Denken, voelen, doen",
+      "soort": "oudergroep",
+      "omschrijving": "Online training van het CJG (Gezondeboel) voor ouders van kinderen van 8 tot 12 jaar. U leert uw kind te helpen anders om te gaan met moeilijke situaties, met helpende gedachten en gedrag.",
+      "themas": [
+        "opvoeden",
+        "emoties"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/ouders/online-trainingen"
+    },
+    {
+      "naam": "Online training Zelfbeeld",
+      "soort": "oudergroep",
+      "omschrijving": "Online training van het CJG (Gezondeboel) voor ouders van kinderen van 8 tot 12 jaar met een negatief zelfbeeld. U leert de sterke punten van uw kind te steunen.",
+      "themas": [
+        "opvoeden",
+        "zelfbeeld"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/ouders/online-trainingen"
+    },
+    {
+      "naam": "Online training Faalangst voor ouders",
+      "soort": "oudergroep",
+      "omschrijving": "Online training van het CJG (Gezondeboel) in drie sessies voor ouders van kinderen van 12 tot 16 jaar die zelf een training over faalangst volgen. Ook over het contact met school.",
+      "themas": [
+        "opvoeden",
+        "onderwijs"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/ouders/online-trainingen"
+    },
+    {
+      "naam": "Ouderschap Blijft",
+      "soort": "informatiepunt",
+      "omschrijving": "Gesprekken met een professional van het CJG voor ouders die uit elkaar gaan en samen afspraken over de kinderen willen maken, bijvoorbeeld voor het ouderschapsplan. Past als er geen rechtszaak loopt.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.cjgcapelleaandenijssel.nl/ouderschap-blijft",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Mantelzorg Capelle: jonge mantelzorgers",
+      "soort": "overig",
+      "omschrijving": "Een mantelzorgcoach van Welzijn Capelle luistert naar kinderen en jongeren van 6 tot 23 jaar die voor een ouder, broer, zus of oma zorgen. Ze geven tips en kijken samen naar meer tijd voor jezelf.",
+      "themas": [
+        "mantelzorg",
+        "kind"
+      ],
+      "url": "https://www.welzijncapelle.nl/ondersteuning-advies/mantelzorg/",
+      "situaties": [
+        "mantelzorg"
+      ]
     }
   ],
   "directRegelen": [
@@ -475,7 +711,7 @@
     }
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Capelle aan den IJssel - Jeugd",
@@ -666,6 +902,41 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "CJG Capelle - Trainingen (overzicht en trainingspagina's)",
+        "url": "https://www.cjgcapelleaandenijssel.nl/trainingen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Capelle - Online trainingen (Gezondeboel)",
+        "url": "https://www.cjgcapelleaandenijssel.nl/ouders/online-trainingen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Capelle - Ouderschap Blijft",
+        "url": "https://www.cjgcapelleaandenijssel.nl/ouderschap-blijft",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Home-Start Capelle aan den IJssel",
+        "url": "https://www.home-start.nl/capelle/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Welzijn Capelle - Kinderen en jongeren",
+        "url": "https://www.welzijncapelle.nl/ondersteuning-advies/kinderen-en-jongeren/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Welzijn Capelle - Relaties (spreekuur relatie en scheiding)",
+        "url": "https://www.welzijncapelle.nl/ondersteuning-advies/relaties/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Welzijn Capelle - Mantelzorg (jonge mantelzorgers)",
+        "url": "https://www.welzijncapelle.nl/ondersteuning-advies/mantelzorg/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Raadsvragen over schoolverzuim en thuiszitters (2026) weggelaten tot het college antwoordt; dan nakijken. IGJ-rapport over het CJG (maart 2023) is ouder dan drie jaar en niet gelezen. Regionale journalistiek niet doorzocht."

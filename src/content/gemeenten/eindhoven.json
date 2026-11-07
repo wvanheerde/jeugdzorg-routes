@@ -221,6 +221,84 @@
         "gezin"
       ],
       "url": "https://eindhoven.steunwijzer.nl/"
+    },
+    {
+      "naam": "Home-Start Eindhoven",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vrijwilliger komt gratis bij u thuis en helpt als het opvoeden even veel is, bijvoorbeeld met een luisterend oor of een steuntje in de rug. Er is steun voor gezinnen met kinderen van 0 tot 6 jaar, vanaf 7 jaar en voor zwangeren. Home-Start Eindhoven werkt ook in Veldhoven, Best, Nuenen, Valkenswaard, Geldrop-Mierlo en Heeze-Leende.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.home-start.nl/eindhoven/home",
+      "contact": {
+        "naam": "Home-Start Eindhoven",
+        "telefoon": "040 206 5350",
+        "email": "home-start.eindhoven@humanitas.nl"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Buurtgezinnen Eindhoven",
+      "soort": "vrijwilligers",
+      "omschrijving": "Buurtgezinnen koppelt gezinnen die steun kunnen gebruiken aan een stabiel gezin in de buurt. Kinderen krijgen extra aandacht en ouders worden ontlast. Er zijn coördinatoren voor Stratum, Tongelre en Centrum, voor Woensel en voor Gestel en Strijp.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/brabant/eindhoven/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Interactieve cursus Positief opvoeden",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus van de jeugdgezondheidszorg (GGD Brabant-Zuidoost) voor ouders van peuters, in vier lessen met een jeugdverpleegkundige. U leert luisteren en praten zodat u en uw kind elkaar beter begrijpen. Gratis voor inwoners van Eindhoven en Veldhoven.",
+      "themas": [
+        "opvoeden",
+        "gedrag"
+      ],
+      "url": "https://www.ggdbzo.nl/cursus/interactieve-cursus-positief-opvoeden/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Oudertraining Het Begint Bij Mij",
+      "soort": "oudergroep",
+      "omschrijving": "Training van WIJeindhoven voor ouders die met meer zelfvertrouwen hun rol als opvoeder willen invullen. In zes bijeenkomsten met een groep van ongeveer acht ouders deelt u ervaringen en leert u van elkaar.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.wijeindhoven.nl/oudertraining/oudertraining-het-begint-bij-mij",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Online ouderbijeenkomsten over scheiden",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis en anonieme online bijeenkomsten voor ouders die uit elkaar gaan: wat een scheiding voor uw kind betekent en wat u kunt doen. Er zijn drie bijeenkomsten (Basis, Vervolg en Steun voor je kind); de gemeente Eindhoven biedt ze aan.",
+      "themas": [
+        "scheiding"
+      ],
+      "url": "https://www.ouderbijeenkomsten.nl/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Kindbehartigers Eindhoven",
+      "soort": "overig",
+      "omschrijving": "Een kindbehartiger steunt kinderen van 4 tot 18 jaar bij de scheiding van hun ouders en zorgt dat het kind een eigen plek krijgt in het proces. Gratis voor kinderen in Eindhoven, betaald door de gemeente. U hebt geen verwijzing nodig en kunt zelf contact opnemen.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.kindbehartigerseindhoven.nl/Gratis/",
+      "contact": {
+        "naam": "Kindbehartigers Eindhoven",
+        "email": "info@kindbehartigerseindhoven.nl"
+      },
+      "situaties": [
+        "scheiding"
+      ]
     }
   ],
   "directRegelen": [
@@ -499,7 +577,7 @@
     "laatstBijgewerkt": "2026-10-13"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "WIJeindhoven – Contact",
@@ -675,6 +753,46 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Home-Start Eindhoven",
+        "url": "https://www.home-start.nl/eindhoven/home",
+        "geraadpleegd": "2026-11-06"
+      },
+      {
+        "titel": "Buurtgezinnen Eindhoven",
+        "url": "https://www.buurtgezinnen.nl/waar/brabant/eindhoven/",
+        "geraadpleegd": "2026-11-06"
+      },
+      {
+        "titel": "GGD Brabant-Zuidoost: Cursussen en webinars",
+        "url": "https://www.ggdbzo.nl/cursussen/",
+        "geraadpleegd": "2026-11-06"
+      },
+      {
+        "titel": "GGD Brabant-Zuidoost: Interactieve cursus Positief opvoeden",
+        "url": "https://www.ggdbzo.nl/cursus/interactieve-cursus-positief-opvoeden/",
+        "geraadpleegd": "2026-11-06"
+      },
+      {
+        "titel": "WIJeindhoven: Oudertraining Het Begint Bij Mij",
+        "url": "https://www.wijeindhoven.nl/oudertraining/oudertraining-het-begint-bij-mij",
+        "geraadpleegd": "2026-11-06"
+      },
+      {
+        "titel": "Gemeente Eindhoven: Uit elkaar met kinderen, lokale ondersteuning (folder juli 2024)",
+        "url": "https://uitelkaarmetkinderen.eindhoven.nl/lokale-ondersteuning",
+        "geraadpleegd": "2026-11-06"
+      },
+      {
+        "titel": "Landelijk Contactpunt Ouderbijeenkomsten over Scheiden",
+        "url": "https://www.ouderbijeenkomsten.nl/",
+        "geraadpleegd": "2026-11-06"
+      },
+      {
+        "titel": "Kindbehartigers Eindhoven: Gratis",
+        "url": "https://www.kindbehartigerseindhoven.nl/Gratis/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Nog open: geen kwartaalrapportage Servicebureau na juni 2024, geen apart cliëntervaringsonderzoek Jeugd (alleen breed inwonersonderzoek WIJeindhoven), geen centrale lijst van inlooppunten."

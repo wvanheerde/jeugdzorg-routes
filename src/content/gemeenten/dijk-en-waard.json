@@ -217,6 +217,116 @@
       "situaties": [
         "mantelzorg"
       ]
+    },
+    {
+      "naam": "Home-Start Alkmaar, Dijk en Waard, Bergen, Heiloo, Castricum en Uitgeest",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een getrainde vrijwilliger komt gratis thuis en helpt bij alledaagse opvoedvragen of als u een steuntje in de rug kunt gebruiken. Voor gezinnen met kinderen, ook als het even niet lukt om zelf iemand te vragen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.home-start.nl/noord-kennemerland/home",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Buurtgezinnen Dijk en Waard, Heerhugowaard, Langedijk",
+      "soort": "vrijwilligers",
+      "omschrijving": "Buurtgezinnen koppelt gezinnen die steun kunnen gebruiken aan een stabiel gezin in de buurt. Kinderen krijgen extra aandacht en ouders worden ontlast.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/noord-holland/dijk-en-waard/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "JONK: Jeugd- en Oudersteunpunt Noord-Kennemerland",
+      "soort": "informatiepunt",
+      "omschrijving": "Informatie en meedenken voor ouders en jongeren als een kind extra ondersteuning op school nodig heeft (passend onderwijs). Ook bijeenkomsten voor ouders.",
+      "themas": [
+        "school",
+        "gezin"
+      ],
+      "url": "https://www.jo-nk.nl/",
+      "contact": {
+        "naam": "JONK",
+        "email": "info@jo-nk.nl"
+      },
+      "situaties": [
+        "school-loopt-vast"
+      ]
+    },
+    {
+      "naam": "Piep zei de Muis",
+      "soort": "overig",
+      "omschrijving": "Gratis groep voor kinderen van 4 tot 7 jaar die thuis veel spanning meemaken, bijvoorbeeld door een scheiding, een sterfgeval, ruzie of een ouder met psychische problemen of een verslaving. Er zijn ook bijeenkomsten voor ouders. Van GGZ Noord-Holland-Noord en Brijder; u kunt uw kind zelf aanmelden, een verwijzing is niet nodig.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.ggz-nhn.nl/piep-zei-de-muis",
+      "situaties": [
+        "scheiding",
+        "rouw",
+        "langdurig-ziek"
+      ]
+    },
+    {
+      "naam": "Samenspel in Heerhugowaard en Noord-Scharwoude",
+      "soort": "oudergroep",
+      "omschrijving": "Wekelijkse speelmomenten op school voor dreumesen en peuters van 1 tot 2,5 jaar, met ondersteuning voor ouders bij de opvoeding. Georganiseerd door MET Dijk en Waard.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.metdijkenwaard.nl/opvoeden/samenspel",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Activiteiten voor jonge mantelzorgers van MET Dijk en Waard",
+      "soort": "overig",
+      "omschrijving": "Een paar keer per jaar activiteiten om te ontspannen en andere jonge mantelzorgers te ontmoeten, voor kinderen en jongeren van 8 tot 24 jaar die zorgen voor een ouder, broer of zus. Ze kunnen ook bellen of appen voor een luisterend oor.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.metdijkenwaard.nl/mantelzorg/jonge-mantelzorgers",
+      "situaties": [
+        "mantelzorg"
+      ]
+    },
+    {
+      "naam": "Peuter in zicht!",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus van de jeugdgezondheidszorg (GGD Hollands Noorden) voor ouders van kinderen vanaf 1,5 jaar. U leert over de veranderingen bij uw kind tussen 1,5 en 4 jaar en hoe u daarmee omgaat.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.ggdhn.nl/cursussen",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Cursus Opvoeden & Zo",
+      "soort": "oudergroep",
+      "omschrijving": "Praktische cursus voor ouders met een kind van 4 tot 12 jaar over alledaagse opvoedsituaties. U wisselt tips uit met andere ouders. Cursus van de GGD Hollands Noorden (4 bijeenkomsten), op wisselende plekken in de regio.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-opvoeden-zo",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Cursus Omgaan met pubers",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus voor ouders van een puber van 12 tot 16 jaar over het puberbrein, contact houden en ruzie voorkomen. Cursus van de GGD Hollands Noorden (5 bijeenkomsten), op wisselende plekken in de regio.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-omgaan-met-pubers",
+      "voorIedereen": true
     }
   ],
   "directRegelen": [
@@ -503,7 +613,7 @@
     }
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Dijk en Waard - Jeugd en gezin",
@@ -704,6 +814,41 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Home-Start Alkmaar, Dijk en Waard, Bergen, Heiloo, Castricum en Uitgeest",
+        "url": "https://www.home-start.nl/noord-kennemerland/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen Dijk en Waard",
+        "url": "https://www.buurtgezinnen.nl/waar/noord-holland/dijk-en-waard/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "MET Dijk en Waard: Samenspel",
+        "url": "https://www.metdijkenwaard.nl/opvoeden/samenspel",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "MET Dijk en Waard: Jonge mantelzorgers",
+        "url": "https://www.metdijkenwaard.nl/mantelzorg/jonge-mantelzorgers",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGZ NHN: Piep zei de Muis",
+        "url": "https://www.ggz-nhn.nl/piep-zei-de-muis",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hollands Noorden: Cursusaanbod ouder en kind",
+        "url": "https://www.ggdhn.nl/cursussen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "JONK",
+        "url": "https://www.jo-nk.nl/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Rechtstreeks nummer van De Meedenker niet gevonden; het algemene nummer van MET Dijk en Waard staat erbij. Klachtenregeling specifiek voor Team Jeugd bestaat niet apart; de gemeentelijke klachtenregeling geldt. Geen IGJ- of rekenkamerrapport gevonden; regionale journalistiek leverde niets specifieks op. Spoedroute verwijst naar Gemeente Dijk en Waard: jeugdhulp (direct gevaar en crisisdienst jeugd). Crisisdienst (16-10-2026): volgens GGZ NHN voert vanaf 1 januari 2026 het CIT van Veilig Thuis NHN (088-0100502, dag en nacht) de crisisdienst jeugd uit. Dijk en Waard en zorginregiowestfriesland.nl noemen nog \"Crisisdienst Jeugd Noord-Holland Noord\" met 088 777 8887 (de vroegere ICD van GGZ NHN, Parlan en J&G); vermoedelijk verouderd. De crisispagina van Dijk en Waard (spoedroute) noemt nog het oude nummer. GI afgeleid uit werkgebied van de GI (provincie/regio), niet uit een gemeentebron."

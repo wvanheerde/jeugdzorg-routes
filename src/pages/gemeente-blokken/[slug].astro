@@ -6,6 +6,7 @@
  */
 import Icon from '../../components/Icon.astro';
 import Contact from '../../components/Contact.astro';
+import LokaalInitiatief from '../../components/LokaalInitiatief.astro';
 import ContactRegel from '../../components/ContactRegel.astro';
 import { registerVan } from '../../lib/register';
 import { getCollection } from 'astro:content';
@@ -89,6 +90,20 @@ const regTel = reg?.telefoon?.replace(/^\(014\)\s*0?/, '14 0').replace(/^\((0[89
     </template>
   );
 })}
+
+<!-- Situatiepagina: lokale steun van deze gemeente die bij een situatie hoort; de situatiepagina laat alleen die van zichzelf staan. -->
+<template data-slot="situatie-lokaal">
+  <div class="gemeente-blok situatie-lokaal" data-gemeente={g.id} data-situatie-lokaal hidden>
+    <h3>Lokale steun in {d.naam}</h3>
+    <ul class="lokale-steun">
+      {(d.lokaleInitiatieven ?? [])
+        .filter((i) => !i.verbergen && (i.situaties ?? []).length > 0)
+        .map((i) => (
+          <LokaalInitiatief i={i} vorm="regel" />
+        ))}
+    </ul>
+  </div>
+</template>
 
 <!-- Mijn overzicht: begint de situatie bij de huisarts of school, dan onder stap 1 toch één regel met het wijkteam. -->
 <template data-slot="overzicht-wijkteam-regel">

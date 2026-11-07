@@ -216,6 +216,117 @@
       ],
       "url": "https://www.swvpo.nl/ouder-en-jeugdsteunpunt/",
       "verbergen": true
+    },
+    {
+      "naam": "Gezin Gezien (Vorkmeer)",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vrijwilliger komt aan huis als opvoeden even zwaar is. Hij of zij luistert, denkt mee en helpt soms praktisch, een paar maanden tot een jaar. Het is een aanbod van welzijnsorganisatie Vorkmeer.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.vorkmeer.nl/ik-heb-ondersteuning-nodig-bij/opvoeden-en-opgroeien/",
+      "contact": {
+        "naam": "Vorkmeer",
+        "telefoon": "077 307 73 50",
+        "email": "ondersteuning@vorkmeer.nl"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "SOS Kinderen & Emoties",
+      "soort": "oudergroep",
+      "omschrijving": "Workshop van Vorkmeer voor ouders van kinderen van 7 tot en met 12 jaar over boosheid, angst, verdriet en verlies. Drie bijeenkomsten van twee uur, gratis voor inwoners van Peel en Maas.",
+      "themas": [
+        "opvoeden",
+        "gedrag"
+      ],
+      "url": "https://www.vorkmeer.nl/ik-wil-meedoen-aan-een-activiteit-of-training/sos-kinderen-emoties/",
+      "contact": {
+        "naam": "Vorkmeer",
+        "telefoon": "077 307 73 50",
+        "email": "ondersteuning@vorkmeer.nl"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "KIES-groep voor kinderen van gescheiden ouders (Vorkmeer)",
+      "soort": "overig",
+      "omschrijving": "Groep van Vorkmeer voor kinderen van 7 tot en met 12 jaar die te maken hebben met een scheiding. Zes bijeenkomsten, ook op school mogelijk.",
+      "themas": [
+        "scheiding"
+      ],
+      "url": "https://www.vorkmeer.nl/ik-wil-meedoen-aan-een-activiteit-of-training/kies-groep/",
+      "contact": {
+        "naam": "Vorkmeer",
+        "telefoon": "077 307 73 50",
+        "email": "ondersteuning@vorkmeer.nl"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Spelgroep Eigen Kracht (Vorkmeer)",
+      "soort": "overig",
+      "omschrijving": "Weerbaarheidstraining van Vorkmeer voor kinderen van 6 tot en met 8 jaar. Kinderen leren voor zichzelf op te komen en contact te maken.",
+      "themas": [
+        "weerbaarheid",
+        "sociale vaardigheden"
+      ],
+      "url": "https://www.vorkmeer.nl/ik-wil-meedoen-aan-een-activiteit-of-training/spelgroep-eigen-kracht/",
+      "contact": {
+        "naam": "Vorkmeer",
+        "telefoon": "077 307 73 50",
+        "email": "ondersteuning@vorkmeer.nl"
+      }
+    },
+    {
+      "naam": "Training Eigen Kracht 9-12 jaar (Vorkmeer)",
+      "soort": "overig",
+      "omschrijving": "Weerbaarheidstraining van Vorkmeer voor kinderen van 9 tot 12 jaar in een kleine groep. Ze leren voor zichzelf op te komen en met emoties om te gaan. Er is ook een ouderavond.",
+      "themas": [
+        "weerbaarheid",
+        "sociale vaardigheden"
+      ],
+      "url": "https://www.vorkmeer.nl/ik-wil-meedoen-aan-een-activiteit-of-training/training-kind-in-eigen-kracht/",
+      "contact": {
+        "naam": "Vorkmeer",
+        "telefoon": "077 307 73 50",
+        "email": "ondersteuning@vorkmeer.nl"
+      }
+    },
+    {
+      "naam": "Training Eigen Kracht 12-16 jaar (Vorkmeer)",
+      "soort": "overig",
+      "omschrijving": "Weerbaarheidstraining van Vorkmeer voor jongeren van 12 tot 16 jaar. Ze leren voor zichzelf op te komen en weerbaarder te worden.",
+      "themas": [
+        "weerbaarheid",
+        "sociale vaardigheden"
+      ],
+      "url": "https://www.vorkmeer.nl/ik-wil-meedoen-aan-een-activiteit-of-training/training-jongere-in-eigen-kracht/",
+      "contact": {
+        "naam": "Vorkmeer",
+        "telefoon": "077 307 73 50",
+        "email": "ondersteuning@vorkmeer.nl"
+      }
+    },
+    {
+      "naam": "Jonge mantelzorgers Peel en Maas",
+      "soort": "informatiepunt",
+      "omschrijving": "Informatie en tips voor jongeren onder de 25 die zorgen voor een zieke of gehandicapte ouder, broer of zus. Het Steunpunt Mantelzorg Peel en Maas denkt mee.",
+      "themas": [
+        "mantelzorg"
+      ],
+      "url": "https://mantelzorgpeelenmaas.nl/jonge-mantelzorger/",
+      "contact": {
+        "naam": "Vorkmeer",
+        "telefoon": "077 307 73 50",
+        "email": "ondersteuning@vorkmeer.nl"
+      },
+      "situaties": [
+        "mantelzorg"
+      ]
     }
   ],
   "directRegelen": [
@@ -376,7 +487,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Peel en Maas: Gezinscoach",
@@ -522,6 +633,36 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Vorkmeer: Opvoeden en opgroeien",
+        "url": "https://www.vorkmeer.nl/ik-heb-ondersteuning-nodig-bij/opvoeden-en-opgroeien/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Vorkmeer: Activiteit of training",
+        "url": "https://www.vorkmeer.nl/ik-wil-meedoen-aan-een-activiteit-of-training/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Vorkmeer: KIES-groep",
+        "url": "https://www.vorkmeer.nl/ik-wil-meedoen-aan-een-activiteit-of-training/kies-groep/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Vorkmeer: SOS Kinderen & Emoties",
+        "url": "https://www.vorkmeer.nl/ik-wil-meedoen-aan-een-activiteit-of-training/sos-kinderen-emoties/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mantelzorg Peel en Maas: Jonge mantelzorger",
+        "url": "https://mantelzorgpeelenmaas.nl/jonge-mantelzorger/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Peel en Maas: Mentale gezondheid",
+        "url": "https://www.peelenmaas.nl/zorg-en-ondersteuning/mentale-gezondheid",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "programmabegroting 2027 volgt (raad 10 november 2026). Telefoonnummer SWV VO en een aparte klachtenregeling voor de gezinscoaches niet gevonden. Regionale journalistiek niet doorzocht. Spoedroute verwijst naar Gemeente Peel en Maas: contact buiten kantoortijden (spoedeisende jeugdhulp). Crisisdienst (16-10-2026): handboek verwijzers juni 2026 (par. 4.7) noemt Crisishulp Jeugd (Mutsaersstichting en Xonar) voor alle doelgroepen, ook ggz, 24/7 op 043-6045777; ook venlo.nl/crisishulp. MET ggz in het aanbiedersoverzicht is geen aparte crisisdienst; tekst blijft."

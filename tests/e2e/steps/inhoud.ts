@@ -113,3 +113,38 @@ export const gemeentenMetSoorten = (soorten: string[]) =>
     .map(gemeenteNaam);
 export const aantalGemeenten = () => alleGemeenten().length;
 export const gemeenteZonderSoort = (soort: string) => alleGemeenten().find((s) => !geldregelingen(s).some((r) => r.soort === soort))!;
+
+export type LokaalInitiatief = { naam: string; situaties?: string[]; voorIedereen?: boolean; verbergen?: boolean };
+/** De lokale initiatieven van een gemeente (lokaleInitiatieven). */
+export const lokaleInitiatieven = (slug: string): LokaalInitiatief[] =>
+  JSON.parse(fs.readFileSync(path.join(CONTENT, 'gemeenten', `${slug}.json`), 'utf8')).lokaleInitiatieven ?? [];
+/** Eerste gemeente (op alfabet) waarvan het aantal lokale initiatieven past; in een scenario dus geen vaste naam die bij een onderzoeksronde verandert. */
+export const gemeenteMetInitiatieven = (past: (n: number) => boolean) => {
+  const slug = fs
+    .readdirSync(path.join(CONTENT, 'gemeenten'))
+    .map((f) => f.replace(/\.json$/, ''))
+    .sort()
+    .find((s) => past(lokaleInitiatieven(s).length) && lokaleInitiatieven(s).length > 0);
+  if (!slug) throw new Error('Geen gemeente met zoveel lokale initiatieven in src/content/gemeenten');
+  return slug;
+};
+/** De hulpsoorten die een situatie zelf noemt (frontmatter hulpsoorten: [..]). */
+const situatieHulpsoorten = (id: string) =>
+  (/^hulpsoorten:\s*\[(.*)\]/m.exec(fs.readFileSync(path.join(CONTENT, 'situaties', `${id}.md`), 'utf8'))?.[1] ?? '').split(',').map((x) => x.trim());
+/** Eerste paar (op alfabet: gemeente, dan situatie) waarvoor de gemeente wel of geen lokale steun bij die situatie heeft (zonder verborgen
+ *  initiatieven). Zonder: alleen gemeenten die wel lokale steun bij een andere situatie hebben, zodat het verschil zichtbaar is. */
+export const lokaleSteunBijSituatie = (met: boolean, metHulpsoort?: string) => {
+  const situaties = [...SITUATIES.values()].sort().filter((id) => !metHulpsoort || situatieHulpsoorten(id).includes(metHulpsoort));
+  for (const slug of fs
+    .readdirSync(path.join(CONTENT, 'gemeenten'))
+    .map((f) => f.replace(/\.json$/, ''))
+    .sort()) {
+    const li = lokaleInitiatieven(slug).filter((i) => !i.verbergen && i.situaties?.length);
+    if (!li.length) continue;
+    for (const situatie of situaties) {
+      const namen = li.filter((i) => i.situaties!.includes(situatie)).map((i) => i.naam);
+      if (met === namen.length > 0) return { slug, situatie, namen };
+    }
+  }
+  throw new Error('Geen gemeente en situatie met (of zonder) lokale steun in src/content/gemeenten');
+};

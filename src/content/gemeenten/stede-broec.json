@@ -201,7 +201,8 @@
         "opvoeden",
         "gezin"
       ],
-      "voorIedereen": true
+      "voorIedereen": true,
+      "url": "https://www.buurtgezinnen.nl/waar/noord-holland/stede-broec/"
     },
     {
       "naam": "Home-Start",
@@ -211,7 +212,8 @@
         "opvoeden",
         "gezin"
       ],
-      "voorIedereen": true
+      "voorIedereen": true,
+      "url": "https://www.home-start.nl/medemblik/home"
     },
     {
       "naam": "Ambulant jongerenwerk",
@@ -220,7 +222,124 @@
       "themas": [
         "jongeren"
       ],
-      "url": "https://www.onsstedebroec.nl/ambulant-jongerenwerk/"
+      "url": "https://www.onsstedebroec.nl/ambulant-jongerenwerk/",
+      "verbergen": true
+    },
+    {
+      "naam": "Ouder en kind café",
+      "soort": "oudergroep",
+      "omschrijving": "Wekelijks gezellig samenkomen met andere ouders en kinderen van 0 tot en met 4 jaar (oudere kinderen mogen mee). U ontmoet elkaar en deelt tips. Gratis, georganiseerd met het Leger des Heils en Ons Stede Broec.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.onsstedebroec.nl/ouder-en-kind-cafe/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Regenbogen na scheiding",
+      "soort": "overig",
+      "omschrijving": "Praat- en spelgroep van Ons Stede Broec voor kinderen van 8 tot en met 10 jaar van wie de ouders gescheiden zijn of gaan scheiden. Voor kinderen die in Stede Broec wonen, tegen een kleine eigen bijdrage.",
+      "themas": [
+        "scheiding",
+        "jeugd"
+      ],
+      "url": "https://www.onsstedebroec.nl/regenbogen-na-scheiding/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Rots en Water training",
+      "soort": "overig",
+      "omschrijving": "Weerbaarheidstraining van Ons Stede Broec voor kinderen uit groep 3 tot en met 8 die meer zelfvertrouwen en sociale vaardigheden willen. Voor kinderen die in Stede Broec wonen, tegen een kleine eigen bijdrage.",
+      "themas": [
+        "jeugd",
+        "gedrag"
+      ],
+      "url": "https://www.onsstedebroec.nl/rots-water-training/"
+    },
+    {
+      "naam": "Faalangsttraining",
+      "soort": "overig",
+      "omschrijving": "Training van Ons Stede Broec voor kinderen uit groep 6, 7 en 8 die veel spanning voelen bij toetsen, spreekbeurten of sociale situaties. Voor kinderen die in Stede Broec wonen, tegen een kleine eigen bijdrage.",
+      "themas": [
+        "jeugd",
+        "angst"
+      ],
+      "url": "https://www.onsstedebroec.nl/faalangsttraining/"
+    },
+    {
+      "naam": "Mantelzorgondersteuning voor jongeren",
+      "soort": "overig",
+      "omschrijving": "Ons Stede Broec helpt kinderen en jongeren tot en met 27 jaar die zorgen voor een ouder, broer of zus met een ziekte of beperking. Gratis, zonder verwijzing.",
+      "themas": [
+        "mantelzorg",
+        "jongeren"
+      ],
+      "url": "https://www.onsstedebroec.nl/mantelzorgondersteuning-jongeren/",
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek"
+      ]
+    },
+    {
+      "naam": "Kind naar Gezonder Gewicht",
+      "soort": "overig",
+      "omschrijving": "Gratis begeleiding voor gezinnen met een kind van 4 tot 12 jaar met overgewicht of obesitas, van de GGD met Sylta als partner. U krijgt een vaste contactpersoon die met u kijkt waar u hulp bij wilt.",
+      "themas": [
+        "gezondheid",
+        "gezin"
+      ],
+      "url": "https://www.sylta.nl/thema/kind-naar-gezonder-gewicht/",
+      "situaties": [
+        "overgewicht"
+      ]
+    },
+    {
+      "naam": "Mantelzorgondersteuning van Sylta",
+      "soort": "overig",
+      "omschrijving": "Steun voor wie zorgt voor een kind of ander gezinslid dat langdurig ziek is of een beperking heeft. Gratis, zonder verwijzing.",
+      "themas": [
+        "mantelzorg"
+      ],
+      "url": "https://www.sylta.nl/thema/mantelzorg-zorg-bieden-aan-anderen/",
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek"
+      ]
+    },
+    {
+      "naam": "Cursus Opvoeden & Zo",
+      "soort": "oudergroep",
+      "omschrijving": "Praktische cursus voor ouders met een kind van 4 tot 12 jaar over alledaagse opvoedsituaties. U wisselt tips uit met andere ouders. Cursus van de GGD Hollands Noorden (4 bijeenkomsten), op wisselende plekken in de regio.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-opvoeden-zo",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Cursus Omgaan met pubers",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus voor ouders van een puber van 12 tot 16 jaar over het puberbrein, contact houden en ruzie voorkomen. Cursus van de GGD Hollands Noorden (5 bijeenkomsten), op wisselende plekken in de regio.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-omgaan-met-pubers",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Cursus Peuter in Zicht!",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus voor ouders van een kind van 1,5 tot 4 jaar over de ontwikkeling van uw peuter, luisteren en positief grenzen stellen. Cursus van de GGD Hollands Noorden (4 bijeenkomsten), op wisselende plekken in de regio.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-peuter-in-zicht",
+      "voorIedereen": true
     }
   ],
   "directRegelen": [
@@ -377,7 +496,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Stede Broec: Hulp voor ouders en opvoeders (met Crisisdienst Jeugd)",
@@ -553,6 +672,61 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Ons Stede Broec: Trainingen jeugd en gezin",
+        "url": "https://www.onsstedebroec.nl/trainingen-jeugd-en-gezin/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ons Stede Broec: Rots en Water training",
+        "url": "https://www.onsstedebroec.nl/rots-water-training/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ons Stede Broec: Regenbogen na scheiding",
+        "url": "https://www.onsstedebroec.nl/regenbogen-na-scheiding/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ons Stede Broec: Faalangsttraining",
+        "url": "https://www.onsstedebroec.nl/faalangsttraining/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ons Stede Broec: Mantelzorgondersteuning voor jongeren",
+        "url": "https://www.onsstedebroec.nl/mantelzorgondersteuning-jongeren/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ons Stede Broec: Ouder en kind café",
+        "url": "https://www.onsstedebroec.nl/ouder-en-kind-cafe/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sylta: Kind naar Gezonder Gewicht",
+        "url": "https://www.sylta.nl/thema/kind-naar-gezonder-gewicht/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sylta: Mantelzorg en zorg bieden aan anderen",
+        "url": "https://www.sylta.nl/thema/mantelzorg-zorg-bieden-aan-anderen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Home-Start West-Friesland",
+        "url": "https://www.home-start.nl/medemblik/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen Stede Broec",
+        "url": "https://www.buurtgezinnen.nl/waar/noord-holland/stede-broec/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hollands Noorden: cursusaanbod ouder en kind",
+        "url": "https://www.ggdhn.nl/cursussen",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Programmabegroting 2027 nog niet verschenen. Cliëntervaringsonderzoek Jeugd en doorlooptijden toegang niet gevonden in jaarstukken en raadsinformatie. Regionale journalistiek niet doorzocht (WebSearch-limiet). Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim. Dyslexieroute: dat ouders zelf de aanbieder kiezen staat op de dyslexiepagina's van Hoorn en Koggenland (zelfde regionale overeenkomst); de eigen gemeentesite heeft geen dyslexiepagina. Crisisdienst (16-10-2026): volgens GGZ NHN voert vanaf 1 januari 2026 het CIT van Veilig Thuis NHN (088-0100502, dag en nacht) de crisisdienst jeugd uit. Dijk en Waard en zorginregiowestfriesland.nl noemen nog \"Crisisdienst Jeugd Noord-Holland Noord\" met 088 777 8887 (de vroegere ICD van GGZ NHN, Parlan en J&G); vermoedelijk verouderd."

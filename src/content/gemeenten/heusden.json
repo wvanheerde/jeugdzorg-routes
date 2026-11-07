@@ -245,6 +245,112 @@
         "zelfbeeld"
       ],
       "url": "https://www.bijeenheusden.nl/join-us"
+    },
+    {
+      "naam": "Opvoeden in 2 huizen",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD voor ouders na een scheiding. U denkt na over wat uw kind en uzelf nodig hebben en deelt ervaringen met andere ouders. De cursus wordt in Midden-Brabant gegeven, bijvoorbeeld in Waalwijk.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/opvoeden-in-2-huizen/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Opvoeden & zo",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis oudercursus van de GGD voor ouders van kinderen op de basisschool, met tips over sfeer thuis, regels en grenzen. De cursus wordt op wisselende plaatsen in Midden-Brabant gegeven.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/oudercursus-opvoeden-en-zo/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Peuter in zicht",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis oudercursus van de GGD over peuters, bijvoorbeeld over driftbuien en 'nee'-fases. U wisselt ervaringen uit met andere ouders. De cursus wordt op wisselende plaatsen in Midden-Brabant gegeven.",
+      "themas": [
+        "opvoeden",
+        "peuter"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/oudercursus-peuter-in-zicht-middenbrabant/"
+    },
+    {
+      "naam": "Omgaan met pubers",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD voor ouders van pubers, over omgaan met lastig gedrag en in gesprek blijven. De cursus wordt op wisselende plaatsen in Midden-Brabant gegeven.",
+      "themas": [
+        "opvoeden",
+        "puber"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/omgaan-met-pubers-midden-brabant/"
+    },
+    {
+      "naam": "Ouderavonden van Bijeen Heusden",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis avonden voor ouders over thema's in de opvoeding, zoals schermgebruik, pubers of een kind met veel onrust. Ze worden georganiseerd door Bijeen Heusden met het Jeugd- en Gezinsteam en andere professionals.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.bijeenheusden.nl/ouderavonden",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Mamacafé",
+      "soort": "oudergroep",
+      "omschrijving": "Wekelijkse inloop in buurthuis De Schakel voor jonge moeders met kinderen tot 4 jaar. U ontmoet andere moeders, met een activiteit na de koffie. Georganiseerd door Bijeen Heusden.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.bijeenheusden.nl/lotgenoten",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Spel & Boek",
+      "soort": "informatiepunt",
+      "omschrijving": "Wekelijkse spelinloop in de bibliotheken van Drunen en Oudheusden voor ouders met kinderen tot 7 jaar. Kinderen spelen, ouders maken een praatje. Georganiseerd door Bijeen Heusden.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.bijeenheusden.nl/lotgenoten",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Oudercursus Help, mijn kind kan niet zonder",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis online cursus van Novadic-Kentron voor ouders in Noord-Brabant van een kind van 12 tot 23 jaar dat veel drinkt, gokt, gamet of drugs gebruikt. U oefent met grenzen stellen en wisselt ervaringen uit met andere ouders. Nieuwe groepen starten in 2027.",
+      "themas": [
+        "verslaving",
+        "gamen",
+        "opvoeden"
+      ],
+      "url": "https://www.novadic-kentron.nl/voor-naasten/ik-wil-hulp/oudercursus-help-mijn-kind-kan-niet-zonder/",
+      "situaties": [
+        "verslaving-en-gamen"
+      ]
+    },
+    {
+      "naam": "Mama Vita Heusden",
+      "soort": "oudergroep",
+      "omschrijving": "Ontmoetingsgroep voor moeders van een kind met autisme, georganiseerd door een ervaringsdeskundige moeder (regiomoeder). Ongeveer eens per maand een bijeenkomst; waar, hoort u na aanmelding. U mag eerst vrijblijvend een keer langskomen. Wilt u blijven, dan wordt u 'vriendin' van Mama Vita (donatie vanaf 30 euro per jaar). Data staan in de agenda, aanmelden gaat per mail.",
+      "themas": [
+        "autisme"
+      ],
+      "url": "https://www.mamavita.nl/agenda",
+      "contact": {
+        "naam": "Mama Vita Heusden",
+        "email": "heusden@mamavita.nl"
+      },
+      "situaties": [
+        "autisme"
+      ]
     }
   ],
   "directRegelen": [
@@ -397,7 +503,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Bijeen Heusden: Jeugd- en Gezinsteam",
@@ -548,6 +654,56 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Opvoeden in 2 huizen",
+        "url": "https://www.ggdhvb.nl/cursus/opvoeden-in-2-huizen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Peuter in zicht",
+        "url": "https://www.ggdhvb.nl/cursus/oudercursus-peuter-in-zicht-middenbrabant/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Opvoeden & zo",
+        "url": "https://www.ggdhvb.nl/cursus/oudercursus-opvoeden-en-zo/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Omgaan met pubers",
+        "url": "https://www.ggdhvb.nl/cursus/omgaan-met-pubers-midden-brabant/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Over de GGD (werkgebied)",
+        "url": "https://www.ggdhvb.nl/over-de-ggd/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Bijeen Heusden: Ouderavonden",
+        "url": "https://www.bijeenheusden.nl/ouderavonden",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Bijeen Heusden: Lotgenoten (Mamacafé, Spel & Boek)",
+        "url": "https://www.bijeenheusden.nl/lotgenoten",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Novadic-Kentron: Oudercursus Help, mijn kind kan niet zonder",
+        "url": "https://www.novadic-kentron.nl/voor-naasten/ik-wil-hulp/oudercursus-help-mijn-kind-kan-niet-zonder/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: agenda van de regiobijeenkomsten",
+        "url": "https://www.mamavita.nl/agenda",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: word vriendin",
+        "url": "https://www.mamavita.nl/word-vriendin",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Cliëntervaringsonderzoek jeugd van de gemeente niet gevonden; alleen kleine eigen meting JGT (2024). Doorlooptijden JGT niet gevonden. Regionale journalistiek nauwelijks doorzocht."

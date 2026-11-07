@@ -189,7 +189,54 @@
       "geraadpleegd": "2026-10-14"
     }
   },
-  "lokaleInitiatieven": [],
+  "lokaleInitiatieven": [
+    {
+      "naam": "Scheiden in Friesland",
+      "soort": "informatiepunt",
+      "omschrijving": "Website voor Friese gemeenten met informatie over scheiden voor ouders, kinderen en jongeren, en verwijzingen naar hulp in Friesland. Online te gebruiken, ook vanaf het eiland.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.scheideninfriesland.nl",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Ondersteuning voor mantelzorgers Schiermonnikoog",
+      "soort": "informatiepunt",
+      "omschrijving": "De gemeente helpt mensen die langdurig zorgen voor een naaste, bijvoorbeeld een kind met een beperking of een ziekte. U krijgt informatie, advies, een luisterend oor, vervangende zorg of contact met lotgenoten.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.schiermonnikoog.nl/mantelzorg-ondersteuning",
+      "contact": {
+        "naam": "Mantelzorgondersteuning gemeente Schiermonnikoog",
+        "email": "mantelzorg@schiermonnikoog.nl",
+        "url": "https://www.schiermonnikoog.nl/contactinformatie-mantelzorg"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Jonge mantelzorgers Schiermonnikoog",
+      "soort": "overig",
+      "omschrijving": "Voor kinderen en jongeren van 8 tot 24 jaar die zorgen voor een ouder, broer of zus met een ziekte of beperking. De gemeente organiseert met andere Friese gemeenten een uitje om andere jonge mantelzorgers te ontmoeten.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.schiermonnikoog.nl/jonge-mantelzorger",
+      "situaties": [
+        "mantelzorg"
+      ]
+    }
+  ],
   "directRegelen": [
     {
       "naam": "Aanbieders zoeken in de Beschikbaarheidswijzer Friesland",
@@ -336,7 +383,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Schiermonnikoog: Zorg, werk en inkomen",
@@ -457,6 +504,21 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Gemeente Schiermonnikoog: Mantelzorg ondersteuning",
+        "url": "https://www.schiermonnikoog.nl/mantelzorg-ondersteuning",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Schiermonnikoog: Jonge mantelzorger",
+        "url": "https://www.schiermonnikoog.nl/jonge-mantelzorger",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Scheiden in Friesland",
+        "url": "https://www.scheideninfriesland.nl",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Geen eigen jeugdpagina; koppeling met Gebiedsteam Noardeast-Fryslân komt uit verordening en zomernota. Raad besluit 20 oktober 2026 over nieuwe verordening (nu geldt die van 2018) en 3 november over begroting 2027; doorlooptijden, cliëntervaringsonderzoek, pgb-pagina, klachtenregeling Noardeast-Fryslân en jeugdcrisispagina niet gevonden. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 de verwijzercijfers geheim (totaal 10 trajecten)."

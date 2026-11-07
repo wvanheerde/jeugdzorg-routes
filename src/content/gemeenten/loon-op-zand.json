@@ -242,6 +242,91 @@
         "jongeren"
       ],
       "url": "https://r-newt.nl/"
+    },
+    {
+      "naam": "Buurtgezinnen Loon op Zand",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een stabiel gezin in de buurt steunt een gezin dat extra steun kan gebruiken, bijvoorbeeld met een speelmaatje voor uw kind of af en toe opvang. Buurtgezinnen zoekt in Loon op Zand nog steungezinnen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/brabant/loon-op-zand/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Opvoeden in 2 huizen",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD voor ouders na een scheiding, met twee avonden. U denkt na over wat uw kind en uzelf nodig hebben en deelt ervaringen met andere ouders. De cursus wordt gegeven in Midden-Brabant, voor inwoners van onder meer Loon op Zand.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/opvoeden-in-2-huizen/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Opvoeden & zo",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis oudercursus van de GGD voor ouders van kinderen van 4 tot en met 11 jaar, met tips over sfeer thuis, regels en grenzen. U wisselt ervaringen uit met andere ouders. Open voor inwoners van Loon op Zand en omliggende gemeenten.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/oudercursus-opvoeden-en-zo/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Peuter in zicht",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis oudercursus van de GGD voor ouders van peuters van 1,5 tot 4 jaar, bijvoorbeeld over driftbuien en nee-fases. U wisselt ervaringen uit met andere ouders. Open voor inwoners van Loon op Zand en omliggende gemeenten.",
+      "themas": [
+        "opvoeden",
+        "peuter"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/oudercursus-peuter-in-zicht-middenbrabant/"
+    },
+    {
+      "naam": "Omgaan met pubers",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD voor ouders van kinderen van 11 tot en met 16 jaar, over in gesprek blijven, afspraken maken en grenzen stellen. Open voor inwoners van Loon op Zand en omliggende gemeenten.",
+      "themas": [
+        "opvoeden",
+        "puber"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/omgaan-met-pubers-midden-brabant/"
+    },
+    {
+      "naam": "Alsjeuitelkaargaat Loon op Zand",
+      "soort": "informatiepunt",
+      "omschrijving": "Hulp voor ouders bij scheiden, van maatschappelijk werk van Farent. Loopt het scheidingsproces vast, dan kijkt een medewerker mee naar een volgende stap. Meld u aan via het secretariaat van Farent.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.alsjeuitelkaargaat.nl/hart-van-brabant/",
+      "contact": {
+        "naam": "Farent (secretariaat)",
+        "telefoon": "088 023 7500",
+        "email": "teamloonopzand@farent.nl"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Jonge mantelzorgers R-Newt",
+      "soort": "overig",
+      "omschrijving": "Jongeren onder de 18 die thuis zorgen voor iemand die ziek, beperkt of in de war is, kunnen terecht bij R-Newt voor een luisterend oor, advies en activiteiten met andere jongeren. De gemeente verwijst jonge mantelzorgers hiernaar.",
+      "themas": [
+        "mantelzorg",
+        "jongeren"
+      ],
+      "url": "https://www.r-newt.nl/mantelzorg/",
+      "situaties": [
+        "mantelzorg"
+      ]
     }
   ],
   "directRegelen": [
@@ -467,7 +552,7 @@
     "laatstBijgewerkt": "2026-10-13"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Loon op Zand: Jeugdhulp",
@@ -613,6 +698,51 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Cursussen, webinars en activiteiten",
+        "url": "https://www.ggdhvb.nl/cursussen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Cursusbureau Midden-Brabant",
+        "url": "https://www.ggdhvb.nl/cursusbureau-midden-brabant/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Omgaan met pubers Midden-Brabant",
+        "url": "https://www.ggdhvb.nl/cursus/omgaan-met-pubers-midden-brabant/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen Loon op Zand",
+        "url": "https://www.buurtgezinnen.nl/waar/brabant/loon-op-zand/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Als je uit elkaar gaat: Hart van Brabant",
+        "url": "https://www.alsjeuitelkaargaat.nl/hart-van-brabant/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "R-Newt: jonge mantelzorgers",
+        "url": "https://www.r-newt.nl/mantelzorg/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Loon op Zand: Kinderen en scheiden",
+        "url": "https://www.loonopzand.nl/zorg-jeugdhulp-onderwijs/jeugd/kinderen-en-scheiden",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Loon op Zand: Jonge mantelzorgers",
+        "url": "https://www.loonopzand.nl/zorg-jeugdhulp-onderwijs/ouder-worden/mantelzorg/jonge-mantelzorgers",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "ContourdeTwern: Gemeente Loon op Zand",
+        "url": "https://www.contourdetwern.nl/gemeente-loonopzand/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Klachtenregeling is die van de gemeente; geen aparte regeling of externe commissie voor het Zorgloket gevonden. Verordening jeugdhulp 2026 nog niet op lokaleregelgeving.overheid.nl; bron is het raadsstuk. Regionale journalistiek, rekenkamer en IGJ niet doorzocht (WebSearch-limiet)."

@@ -204,6 +204,75 @@
       ],
       "url": "https://passendonderwijsijmond.nl/veelgestelde-vragen/",
       "verbergen": true
+    },
+    {
+      "naam": "Home-Start Uitgeest (Noord-Kennemerland)",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een getrainde vrijwilliger komt bij u thuis en helpt bij alledaagse opvoedvragen of als u een steuntje in de rug kunt gebruiken. Gratis, voor gezinnen met kinderen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.home-start.nl/noord-kennemerland/home",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Buurtgezinnen Uitgeest",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een gezin in de buurt (steungezin) helpt een gezin dat steun kan gebruiken, bijvoorbeeld met een vaste dag of dagdeel voor het kind. Kinderen krijgen extra aandacht en ouders hebben even tijd voor zichzelf.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/noord-holland/uitgeest/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Scheidingsplein Bergen, Uitgeest, Castricum en Heiloo",
+      "soort": "informatiepunt",
+      "omschrijving": "Informatie en hulpaanbod voor ouders en kinderen bij een scheiding, met een eigen deel voor kinderen en jongeren. Voor inwoners van Uitgeest en de andere BUCH-gemeenten.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://scheidingsplein.nl/buch/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Sylta: ouderschap en opvoeden",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis advies en ondersteuning van welzijnsorganisatie Sylta bij opvoedvragen, bij een kind dat zich anders ontwikkelt en bij een kind met een beperking. Ook voor vragen als uw kind 18 wordt. Beschikbaar in Uitgeest.",
+      "themas": [
+        "opvoeden",
+        "gezin",
+        "beperking"
+      ],
+      "url": "https://www.sylta.nl/thema/ouderschap-opvoeden/"
+    },
+    {
+      "naam": "Integrale Vroeghulp voor kinderen (Sylta)",
+      "soort": "informatiepunt",
+      "omschrijving": "Voor ouders die zich zorgen maken over de ontwikkeling of het gedrag van een kind van 0 tot 7 jaar. U kunt bellen met vragen; Sylta kijkt samen met u wat nodig is.",
+      "themas": [
+        "ontwikkeling",
+        "opvoeden"
+      ],
+      "url": "https://www.sylta.nl/thema/integrale-vroeghulp-voor-kinderen-ivh/"
+    },
+    {
+      "naam": "Sylta: mantelzorg en broers en zussen (BRUS)",
+      "soort": "informatiepunt",
+      "omschrijving": "Ondersteuning voor mantelzorgers, bijvoorbeeld ouders van een kind met een beperking of ziekte. Ook voor broers en zussen van een kind met een beperking, en hun ouders.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.sylta.nl/thema/mantelzorg-zorg-bieden-aan-anderen/",
+      "situaties": [
+        "mantelzorg"
+      ]
     }
   ],
   "directRegelen": [
@@ -378,7 +447,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Uitgeest: Onderwijs en jeugd",
@@ -544,6 +613,41 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Home-Start Noord-Kennemerland",
+        "url": "https://www.home-start.nl/noord-kennemerland/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen Uitgeest",
+        "url": "https://www.buurtgezinnen.nl/waar/noord-holland/uitgeest/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Scheidingsplein BUCH",
+        "url": "https://scheidingsplein.nl/buch/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sylta: Integrale Vroeghulp",
+        "url": "https://www.sylta.nl/thema/integrale-vroeghulp-voor-kinderen-ivh/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sylta: Mantelzorg en zorg bieden aan anderen",
+        "url": "https://www.sylta.nl/thema/mantelzorg-zorg-bieden-aan-anderen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sylta: Ouderschap en opvoeden",
+        "url": "https://www.sylta.nl/thema/ouderschap-opvoeden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Kennemerland: Opvoeden en gezondheid",
+        "url": "https://www.ggdkennemerland.nl/mijn-kind/opvoeden-en-gezondheid",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Programmabegroting 2027 (aangeboden 8 oktober 2026) nog niet online; geen cliëntervaringsonderzoek jeugd en geen gemeten doorlooptijden gevonden, de 'actuele wachttijd 8 weken' in de presentatie van november 2025 lijkt op de Wmo te slaan. Contactgegevens SWV VO via archiefkopie gelezen (site geeft 403); regionale journalistiek niet bruikbaar gevonden. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim. Crisisdienst (16-10-2026): volgens GGZ NHN voert vanaf 1 januari 2026 het CIT van Veilig Thuis NHN (088-0100502, dag en nacht) de crisisdienst jeugd uit. Dijk en Waard en zorginregiowestfriesland.nl noemen nog \"Crisisdienst Jeugd Noord-Holland Noord\" met 088 777 8887 (de vroegere ICD van GGZ NHN, Parlan en J&G); vermoedelijk verouderd. GI afgeleid uit werkgebied van de GI (provincie/regio), niet uit een gemeentebron."

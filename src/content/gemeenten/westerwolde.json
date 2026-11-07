@@ -187,7 +187,7 @@
         "opvoeden",
         "gezin"
       ],
-      "url": "https://www.welzijnwesterwolde.nl/gezin-en-maatschappelijk-werk/",
+      "url": "https://www.welzijnwesterwolde.nl/gezin-en-maatschappelijk-werk/steunouder/",
       "voorIedereen": true
     },
     {
@@ -198,7 +198,38 @@
         "jongeren",
         "school"
       ],
-      "url": "https://www.welzijnwesterwolde.nl/jongeren-3/"
+      "url": "https://www.welzijnwesterwolde.nl/jongeren-3/",
+      "verbergen": true
+    },
+    {
+      "naam": "Jonge mantelzorgers (Welzijn Westerwolde)",
+      "soort": "overig",
+      "omschrijving": "Voor jongeren tot en met 24 jaar die thuis zorgen voor een ziek of verslaafd familielid. Ze kunnen contact opnemen met Welzijn Westerwolde om te praten over hun situatie.",
+      "themas": [
+        "jongeren",
+        "gezin"
+      ],
+      "url": "https://www.welzijnwesterwolde.nl/mantelzorg/",
+      "contact": {
+        "naam": "Welzijn Westerwolde",
+        "email": "mantelzorg@welzijnwesterwolde.nl"
+      },
+      "situaties": [
+        "mantelzorg"
+      ]
+    },
+    {
+      "naam": "Villa Pinedo: online buddy en SCHEID-DOOS",
+      "soort": "overig",
+      "omschrijving": "Steun voor kinderen van gescheiden ouders: een online buddy (een jonge vrijwilliger met gescheiden ouders) om mee te chatten. De gemeente werkt hierin samen met Villa Pinedo.",
+      "themas": [
+        "scheiding",
+        "jongeren"
+      ],
+      "url": "https://www.westerwolde.nl/westerwolde-zet-met-villa-pinedo-op-steun-voor-kinderen-bij-scheidingen",
+      "situaties": [
+        "scheiding"
+      ]
     }
   ],
   "directRegelen": [
@@ -374,7 +405,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Westerwolde: Hulp bij opgroeien",
@@ -530,6 +561,26 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Welzijn Westerwolde: Steunouder",
+        "url": "https://www.welzijnwesterwolde.nl/gezin-en-maatschappelijk-werk/steunouder/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Welzijn Westerwolde: Mantelzorg en jonge mantelzorgers",
+        "url": "https://www.welzijnwesterwolde.nl/mantelzorg/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Westerwolde: Villa Pinedo, steun voor kinderen bij scheidingen",
+        "url": "https://www.westerwolde.nl/westerwolde-zet-met-villa-pinedo-op-steun-voor-kinderen-bij-scheidingen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Steunouder Westerwolde",
+        "url": "https://steunouder.nl/westerwolde/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Programmabegroting 2027 nog niet verschenen; geen cliëntervaringsonderzoek jeugd (alleen Wmo), geen doorlooptijden toegang en geen aparte klachtregeling CJGV gevonden. Telefoonnummer SWV PO 20-01 is een 06-nummer en niet overgenomen; regionale journalistiek niet doorzocht. Gemeente heeft geen eigen pgb-pagina, regels uit de verordening. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim. Dyslexieroute uit de sites van OCRN (contract met alle Groningse gemeenten; aanmelding met formulier van school en ouders, OCRN screent het dossier) en Molendrift (provincie Groningen, 7 t/m 12 jaar, start voor 13e); geen gemeentelijke of RIGG-bron die de route beschrijft. Een oudere OCRN-tekst noemde een melding van school aan CJG/WIJ/sociaal team een week vooraf; niet meer op de site."

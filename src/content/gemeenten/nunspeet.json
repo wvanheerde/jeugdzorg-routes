@@ -204,15 +204,96 @@
       "url": "https://alsouderstajenietalleen.nl"
     },
     {
-      "naam": "Cursussen van het CJG Nunspeet",
+      "naam": "Cursussen voor ouders in Nunspeet",
       "soort": "overig",
-      "omschrijving": "Cursussen en trainingen voor ouders, bijvoorbeeld Baby in Zicht en Peuter in Zicht.",
+      "omschrijving": "Overzicht van cursussen en trainingen van het CJG voor ouders en kinderen, bijvoorbeeld Baby in Zicht en Peuter in Zicht.",
       "themas": [
         "opvoeden",
         "gezin"
       ],
-      "url": "https://www.cjgnunspeet.nl/cursussen/",
+      "url": "https://www.cjgnunspeet.nl/cursussen/"
+    },
+    {
+      "naam": "Oudercursus Positief opvoeden",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus van het CJG met tips voor als uw kind slecht luistert, driftig of verdrietig is. Deelname is gratis; voor het werkboek vraagt het CJG een kleine bijdrage.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.cjgnunspeet.nl/cursussen/oudercursus-positief-opvoeden/",
       "voorIedereen": true
+    },
+    {
+      "naam": "Online cursus positief opvoeden",
+      "soort": "oudergroep",
+      "omschrijving": "Online opvoedcursus (Triple P) met 8 korte lessen die u thuis op uw eigen tempo doet. Aanmelden kan via het CJG.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.cjgnunspeet.nl/cursussen/online-cursus-positief-opvoeden/"
+    },
+    {
+      "naam": "Peuter in zicht",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus van het CJG voor ouders van peuters van 2 tot 3,5 jaar, over omgaan met typisch peutergedrag en grenzen stellen. Meedoen is gratis.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.cjgnunspeet.nl/initiatieven/peuter-zicht/"
+    },
+    {
+      "naam": "Alles is anders",
+      "soort": "overig",
+      "omschrijving": "Groep van het CJG voor kinderen van wie de ouders gescheiden zijn. Zij ontmoeten andere kinderen die dit ook meemaken.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.cjgnunspeet.nl/cursussen/alles-is-anders2/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Brussengroep",
+      "soort": "overig",
+      "omschrijving": "Groep van het CJG voor kinderen van 8 tot 12 jaar met een broer of zus met bijvoorbeeld ADHD, autisme of het syndroom van Down. De groep komt samen in Elburg en is ook voor kinderen uit Nunspeet en Oldebroek.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.cjgnunspeet.nl/cursussen/brussengroep/",
+      "situaties": [
+        "mantelzorg",
+        "autisme",
+        "adhd",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "VRIENDENtraining",
+      "soort": "overig",
+      "omschrijving": "Groepstraining van het CJG voor kinderen die onzeker zijn of het moeilijk vinden om iets te durven, bijvoorbeeld een spreekbeurt. Het CJG geeft de training elk voor- en najaar, in Elburg.",
+      "themas": [
+        "angst",
+        "zelfvertrouwen"
+      ],
+      "url": "https://www.cjgnunspeet.nl/cursussen/vriendentraining/",
+      "situaties": [
+        "angst-of-somberheid"
+      ]
+    },
+    {
+      "naam": "Meidenwerk Nunspeet",
+      "soort": "overig",
+      "omschrijving": "Kleine groep van Stichting Welzijn Nunspeet voor meiden van 12 tot en met 18 jaar. Een plek om uw verhaal kwijt te kunnen en te leren praten over problemen.",
+      "themas": [
+        "gezin"
+      ],
+      "url": "https://www.cjgnunspeet.nl/initiatieven/meidenwerk/"
     }
   ],
   "directRegelen": [
@@ -442,7 +523,7 @@
     "laatstBijgewerkt": "2026-10-13"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Nunspeet: Opvoed-ondersteuning en jeugdhulp (met Spoed)",
@@ -598,6 +679,36 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "CJG Nunspeet: Cursussen",
+        "url": "https://www.cjgnunspeet.nl/cursussen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Nunspeet: Initiatieven",
+        "url": "https://www.cjgnunspeet.nl/initiatieven/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Nunspeet: Peuter in zicht",
+        "url": "https://www.cjgnunspeet.nl/initiatieven/peuter-zicht/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Nunspeet: Meidenwerk (Stichting Welzijn Nunspeet)",
+        "url": "https://www.cjgnunspeet.nl/initiatieven/meidenwerk/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Nunspeet: Brussengroep",
+        "url": "https://www.cjgnunspeet.nl/cursussen/brussengroep/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Nunspeet: Oudercursus Positief opvoeden",
+        "url": "https://www.cjgnunspeet.nl/cursussen/oudercursus-positief-opvoeden/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Geen cliëntervaringsonderzoek jeugd (alleen Wmo) en geen doorlooptijden van de toegang gevonden. Beschikbaarheidswijzer noemt geen gemeentelijst; de regionale inkoopsite verwijst er wel naar. Klachtregeling CJG alleen op de CJG-site; regionale journalistiek niet gevonden. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim. Dyslexie: RID als controleur van het dossier en leeftijd t/m 12 jaar uit de regionale productomschrijvingen (versie 04-06-2026); hoe school en ouders het dossier indienen staat er niet in. Poortwachtercontract loopt af op 31-12-2026 (zie later-nakijken)."

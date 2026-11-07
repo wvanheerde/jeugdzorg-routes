@@ -140,7 +140,7 @@
     "categorieen": [
       {
         "naam": "Opvoed- en opgroeiondersteuning",
-        "omschrijving": "Gesprekken, coaching en ontmoeting bij vragen over opvoeden. U kunt zelf terecht, zonder aanvraag, bij Jeugd en Gezin (consultatiebureau, gezins- en opvoedcoaches) en het MamaCafé en Ontmoetingscafé; ook de gemeente begeleidt, onder meer met ambulante begeleiders en de praktijkondersteuner jeugd.",
+        "omschrijving": "Gesprekken, coaching en ontmoeting bij vragen over opvoeden. U kunt zelf terecht, zonder aanvraag, bij Jeugd en Gezin (consultatiebureau, gezins- en opvoedcoaches) en het MamaCafé en Ontmoetingscafé in Huizen en Hilversum; ook de gemeente begeleidt, onder meer met ambulante begeleiders en de praktijkondersteuner jeugd.",
         "hulpsoorten": [
           "opvoedondersteuning"
         ]
@@ -213,7 +213,7 @@
     {
       "naam": "MamaCafé en Ontmoetingscafé",
       "soort": "oudergroep",
-      "omschrijving": "Ontmoeting met andere (aanstaande) ouders en uitwisseling van ervaringen, georganiseerd door Jeugd en Gezin.",
+      "omschrijving": "Ontmoeting met andere (aanstaande) ouders en uitwisseling van ervaringen, georganiseerd door Jeugd en Gezin in Huizen en Hilversum.",
       "themas": [
         "opvoeden"
       ],
@@ -230,6 +230,112 @@
       ],
       "url": "https://www.steunpuntgv.nl/",
       "verbergen": true
+    },
+    {
+      "naam": "ScheidingsATLAS",
+      "soort": "oudergroep",
+      "omschrijving": "Korte training van de GGD voor ouders na een scheiding, in twee bijeenkomsten met andere ouders. Gratis voor ouders uit Laren. U krijgt tips voor ouderschap na een scheiding, en aandacht voor stress en conflicten.",
+      "themas": [
+        "scheiding",
+        "opvoeden",
+        "conflict"
+      ],
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/scheidingsatlas/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Ik en de scheiding van mijn ouders",
+      "soort": "overig",
+      "omschrijving": "Voor kinderen van 6 tot 13 jaar van wie de ouders gaan scheiden of gescheiden zijn. Uw kind heeft 4 gesprekken met een gezins- en opvoedcoach van de GGD en praat, tekent of speelt over wat het meemaakt. Gratis.",
+      "themas": [
+        "kinderen",
+        "scheiding"
+      ],
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/scheiding/ik-en-de-scheiding-van-mijn-ouders/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Positief Opvoeden (Triple P)",
+      "soort": "oudergroep",
+      "omschrijving": "Gesprekken met een gezins- en opvoedcoach van de GGD of een online cursus over opvoeden, bijvoorbeeld bij ruzie, driftbuien of een puber. De online cursus is ook in andere talen beschikbaar.",
+      "themas": [
+        "opvoeden",
+        "gedrag",
+        "puber"
+      ],
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/positief-opvoeden/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Help: mijn kind heeft een eetstoornis",
+      "soort": "oudergroep",
+      "omschrijving": "Training van de GGD voor ouders van een kind met een eetstoornis, in zes bijeenkomsten. U leert hoe u verbinding houdt met uw kind en ontmoet andere ouders. Een kinderarts en een diëtist geven tips.",
+      "themas": [
+        "eetstoornis",
+        "opvoeden"
+      ],
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/help-mijn-kind-heeft-een-eetstoornis/",
+      "situaties": [
+        "eetstoornis"
+      ]
+    },
+    {
+      "naam": "Stevig Ouderschap",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis programma van de GGD voor aanstaande ouders en ouders van een pasgeboren baby die extra steun willen. Een verpleegkundige komt een aantal keer langs en praat over wat u zelf belangrijk vindt.",
+      "themas": [
+        "opvoeden",
+        "baby"
+      ],
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/stevig-ouderschap/"
+    },
+    {
+      "naam": "Baby in huis (workshops)",
+      "soort": "oudergroep",
+      "omschrijving": "Twee workshops van de GGD voor ouders met een baby van 0 tot 4 maanden. U krijgt uitleg over ontwikkeling, slapen en huilen en deelt ervaringen met andere ouders. Uw baby mag mee.",
+      "themas": [
+        "baby",
+        "opvoeden"
+      ],
+      "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/baby-in-huis/"
+    },
+    {
+      "naam": "Steungezinnen Blaricum, Eemnes en Laren (Versa Welzijn)",
+      "soort": "vrijwilligers",
+      "omschrijving": "Uw kind is regelmatig welkom bij een vrijwillig steungezin uit de buurt, bijvoorbeeld een middag per week. Voor gezinnen in Blaricum, Eemnes en Laren die even extra steun kunnen gebruiken. U begint met een vrijblijvende kennismaking.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.versawelzijn.nl/ons-aanbod/steungezinnen/",
+      "contact": {
+        "naam": "Versa Welzijn",
+        "telefoon": "035 623 11 00",
+        "email": "info@versawelzijn.nl",
+        "url": "https://www.versawelzijn.nl/contact/"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Samen Oplopen Blaricum, Eemnes en Laren (Versa Welzijn)",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vaste vrijwilliger komt een half jaar tot twee jaar bij uw gezin langs en helpt bij opvoeden, papieren of een praatje. Voor ouders in Blaricum, Eemnes en Laren die veel zorgen hebben en weinig mensen om zich heen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.versawelzijn.nl/ons-aanbod/samen-oplopen-bel/",
+      "contact": {
+        "naam": "Versa Welzijn",
+        "telefoon": "035 623 11 00",
+        "email": "info@versawelzijn.nl",
+        "url": "https://www.versawelzijn.nl/contact/"
+      },
+      "voorIedereen": true
     }
   ],
   "directRegelen": [
@@ -377,7 +483,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Maatschappelijke Zaken: Jeugdhulp",
@@ -548,6 +654,51 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "GGD Gooi en Vechtstreek: ScheidingsATLAS",
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/scheidingsatlas/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Gooi en Vechtstreek: Ik en de scheiding van mijn ouders",
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/scheiding/ik-en-de-scheiding-van-mijn-ouders/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Gooi en Vechtstreek: Positief Opvoeden",
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/positief-opvoeden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Gooi en Vechtstreek: Help, mijn kind heeft een eetstoornis",
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/help-mijn-kind-heeft-een-eetstoornis/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Gooi en Vechtstreek: Stevig Ouderschap",
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/stevig-ouderschap/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Gooi en Vechtstreek: Baby in huis",
+        "url": "https://www.ggdgv.nl/opvoeding-en-ouderschap/cursussen-en-ouderavonden/baby-in-huis/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Versa Welzijn: Steungezinnen",
+        "url": "https://www.versawelzijn.nl/ons-aanbod/steungezinnen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Versa Welzijn: Samen Oplopen",
+        "url": "https://www.versawelzijn.nl/ons-aanbod/samen-oplopen-bel/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Versa Welzijn: vrijwilligers voor gezinnen",
+        "url": "https://www.versawelzijn.nl/ons-aanbod/vrijwilligers-voor-gezinnen/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Programmabegroting 2027 van Laren: tekst alleen als beeld gelezen, doorlooptijden van de toegang niet gevonden. Klachtenregeling van Jeugd en Gezin niet onderzocht; regionale journalistiek niet doorzocht. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim. Crisisdienst (16-10-2026): bevestigd op de site van Veilig Thuis Gooi en Vechtstreek (Crisisdienst ook na kantooruren via 0800-2000) en de regiopagina (crisisdienst voor jongeren ondergebracht bij Veilig Thuis)."

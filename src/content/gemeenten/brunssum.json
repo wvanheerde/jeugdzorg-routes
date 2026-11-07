@@ -194,6 +194,104 @@
       ],
       "url": "https://www.brunssum.nl/Jeugd_en_Onderwijs/Kanskracht",
       "voorIedereen": true
+    },
+    {
+      "naam": "Buurtgezinnen Brunssum",
+      "soort": "vrijwilligers",
+      "omschrijving": "Vrijwilligers uit de buurt steunen gezinnen die wat hulp kunnen gebruiken. Een kind speelt bijvoorbeeld af en toe bij een steungezin, of u krijgt even tijd voor uzelf. U meldt zich aan als gezin dat steun zoekt, of als steungezin.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/limburg/brunssum/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Centering Ouderschap in Brunssum",
+      "soort": "oudergroep",
+      "omschrijving": "Groepsbijeenkomsten van de GGD-jeugdgezondheidszorg voor ouders met baby’s van 4 weken tot 14 maanden. U krijgt de controles van het consultatiebureau in een groep en praat over ontwikkeling, slapen en opvoeden. Een van de locaties is KansKracht in Brunssum.",
+      "themas": [
+        "opvoeden",
+        "baby"
+      ],
+      "url": "https://www.ggdzl.nl/onderwerpen/kind-en-gezin/ouder-baby/centering-ouderschap/"
+    },
+    {
+      "naam": "Doe-praatgroep voor kinderen van 8 tot 12 jaar",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van Mondriaan voor kinderen van 8 tot 12 jaar met een ouder met psychische problemen of een verslaving. Kinderen ontmoeten anderen die hetzelfde meemaken en leren dat de problemen niet hun schuld zijn. Aanmelden kan het hele jaar en zonder verwijzing.",
+      "themas": [
+        "psychisch",
+        "verslaving"
+      ],
+      "url": "https://www.mondriaan.eu/activiteiten/doe-praatgroep-voor-kinderen-van-8-tot-12-jaar",
+      "contact": {
+        "naam": "Mondriaan preventie",
+        "telefoon": "088 506 72 00",
+        "email": "preventie@mondriaan.eu"
+      }
+    },
+    {
+      "naam": "Tienergroep voor tieners van 12 tot 16 jaar",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van Mondriaan voor tieners van 12 tot 16 jaar met een ouder met psychische problemen of een verslaving. Ze leren omgaan met hun gevoelens en horen dat het niet hun schuld is. Aanmelden kan het hele jaar en zonder verwijzing.",
+      "themas": [
+        "psychisch",
+        "verslaving"
+      ],
+      "url": "https://www.mondriaan.eu/activiteiten/tienergroep-voor-tieners-van-12-tot-16-jaar",
+      "contact": {
+        "naam": "Mondriaan preventie",
+        "telefoon": "088 506 72 00",
+        "email": "preventie@mondriaan.eu"
+      }
+    },
+    {
+      "naam": "Ouderondersteuningsgroep",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis groep van Mondriaan voor ouders met psychische problemen of een verslaving, en hun partner. U deelt ervaringen en leert wat u uw kind kunt vertellen en hoe u het opvoeden aanpakt als het zelf moeilijk is. Aanmelden kan zonder verwijzing.",
+      "themas": [
+        "psychisch",
+        "verslaving",
+        "opvoeden"
+      ],
+      "url": "https://www.mondriaan.eu/activiteiten/ouderondersteuningsgroep",
+      "contact": {
+        "naam": "Mondriaan preventie",
+        "telefoon": "088 506 72 00",
+        "email": "preventie@mondriaan.eu"
+      }
+    },
+    {
+      "naam": "Oudercursus ‘Laat je niks wijsmaken’",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van Mondriaan met drie bijeenkomsten voor ouders van een puber, over alcohol, drugs, vapen, gamen en gokken. U leert hoe u het gesprek aangaat en afspraken maakt.",
+      "themas": [
+        "verslaving",
+        "gamen",
+        "puberteit"
+      ],
+      "url": "https://www.mondriaan.eu/activiteiten/oudercursus-laat-je-niks-wijsmaken-over-puberteit-alcohol-andere-drugs-en-gamen",
+      "contact": {
+        "naam": "Mondriaan preventie",
+        "telefoon": "088 506 72 00",
+        "email": "preventie@mondriaan.eu"
+      },
+      "situaties": [
+        "verslaving-en-gamen"
+      ]
+    },
+    {
+      "naam": "Jongerengroep voor jongeren vanaf 16 jaar",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van Mondriaan Preventie voor jongeren vanaf 16 jaar die opgroeien met een ouder met psychische problemen of een verslaving.",
+      "themas": [
+        "jongeren",
+        "gezin",
+        "psychische problemen",
+        "verslaving"
+      ],
+      "url": "https://www.mondriaan.eu/activiteiten/jongerengroep-voor-jongeren-vanaf-16-jaar"
     }
   ],
   "directRegelen": [
@@ -427,7 +525,7 @@
     "laatstBijgewerkt": "2026-10-13"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Brunssum: Jeugdhulp (Team Jeugd, contact, crisis)",
@@ -568,6 +666,51 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Buurtgezinnen: Brunssum",
+        "url": "https://www.buurtgezinnen.nl/waar/limburg/brunssum/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Zuid-Limburg: Centering Ouderschap",
+        "url": "https://www.ggdzl.nl/onderwerpen/kind-en-gezin/ouder-baby/centering-ouderschap/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CMWW: welzijnsactiviteiten Brunssum",
+        "url": "https://www.cmww.nl/welzijnsactiviteiten-brunssum/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Brunssum: Buurtgezinnen en KansKracht",
+        "url": "https://www.brunssum.nl/nieuws_en_actualiteit/nieuwsberichten/Gemeente_KansKracht_en_Buurtgezinnen_versterken_samenwerking_rond_gezinnen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Doe-praatgroep voor kinderen van 8 tot 12 jaar",
+        "url": "https://www.mondriaan.eu/activiteiten/doe-praatgroep-voor-kinderen-van-8-tot-12-jaar",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Tienergroep voor tieners van 12 tot 16 jaar",
+        "url": "https://www.mondriaan.eu/activiteiten/tienergroep-voor-tieners-van-12-tot-16-jaar",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Ouderondersteuningsgroep",
+        "url": "https://www.mondriaan.eu/activiteiten/ouderondersteuningsgroep",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Oudercursus Laat je niks wijsmaken",
+        "url": "https://www.mondriaan.eu/activiteiten/oudercursus-laat-je-niks-wijsmaken-over-puberteit-alcohol-andere-drugs-en-gamen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Jongerengroep voor jongeren vanaf 16 jaar",
+        "url": "https://www.mondriaan.eu/activiteiten/jongerengroep-voor-jongeren-vanaf-16-jaar",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "E-mail en telefoon van het steunpunt samenwerkingsverband niet op de eigen site gevonden (alleen contactformulier). Regionale journalistiek en IGJ niet gevonden."

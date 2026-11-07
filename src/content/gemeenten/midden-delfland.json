@@ -212,14 +212,15 @@
       "url": "https://www.middendelfland.nl/wij-midden-delfland"
     },
     {
-      "naam": "Home-Start Humanitas",
+      "naam": "Home-Start Delft en Midden-Delfland",
       "soort": "vrijwilligers",
-      "omschrijving": "Sinds 2025 aanvullende ondersteuning voor gezinnen met lichte hulpvragen.",
+      "omschrijving": "Getrainde vrijwilligers ondersteunen gezinnen met kinderen gratis thuis, bijvoorbeeld bij opvoedvragen of als u weinig steun om u heen heeft.",
       "themas": [
         "opvoeden",
         "gezin"
       ],
-      "voorIedereen": true
+      "voorIedereen": true,
+      "url": "https://www.home-start.nl/delft/home"
     },
     {
       "naam": "Jeugdfonds Sport en Cultuur",
@@ -229,6 +230,92 @@
         "gezin"
       ],
       "url": "https://www.middendelfland.nl/jeugdfonds-sport-en-cultuur"
+    },
+    {
+      "naam": "Kenniscentrum Kind en Scheiding",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis inloopspreekuur in Schipluiden voor ouders, kinderen en jongeren bij een scheiding, ook al voor de scheiding. Maatschappelijk deskundigen, psychologen, mediators en advocaten geven advies.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "contact": {
+        "naam": "Kenniscentrum Kind en Scheiding",
+        "email": "info@kenniscentrumkindenscheiding.nl",
+        "url": "https://www.kenniscentrumkindenscheiding.nl/contact/"
+      },
+      "url": "https://www.kenniscentrumkindenscheiding.nl/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "KIES-groep",
+      "soort": "overig",
+      "omschrijving": "Groepstraining voor kinderen van 8 tot 12 jaar die een scheiding van hun ouders meemaken. Kinderen praten met leeftijdsgenoten en een trainer. Van het Kenniscentrum Kind en Scheiding.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.kenniscentrumkindenscheiding.nl/training/kies-groep/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Dappere Dino's",
+      "soort": "overig",
+      "omschrijving": "Groepstraining voor kinderen van 6 tot 8 jaar die een scheiding van hun ouders meemaken. Kinderen praten met leeftijdsgenoten en een trainer. Van het Kenniscentrum Kind en Scheiding.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.kenniscentrumkindenscheiding.nl/training/dappere-dinos/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Stoere Schildpadden",
+      "soort": "overig",
+      "omschrijving": "Groepstraining voor kinderen van 4 tot 6 jaar die een scheiding van hun ouders meemaken. Kinderen praten met leeftijdsgenoten en een trainer. Van het Kenniscentrum Kind en Scheiding.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.kenniscentrumkindenscheiding.nl/training/stoere-schildpadden/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Positief opvoeden",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis online thema-avond van de jeugdgezondheidszorg (JGZ) over omgaan met lastig gedrag van kinderen van 4 tot 12 jaar. Voor ouders die in Midden-Delfland wonen of waarvan het kind er naar school gaat.",
+      "themas": [
+        "opvoeden",
+        "gedragsproblemen"
+      ],
+      "url": "https://www.jgzzhw.nl/cursussen",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Een kijkje in het puberbrein",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis online thema-avond van de JGZ voor ouders van kinderen van 12 tot 18 jaar over de puberteit en praten met uw puber.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://www.jgzzhw.nl/cursussen"
+    },
+    {
+      "naam": "Peuterontwikkeling",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis online thema-avond van de JGZ voor ouders van kinderen van 1,5 tot 3 jaar. U wisselt ervaringen uit met andere ouders over lastige momenten.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://www.jgzzhw.nl/cursussen"
     }
   ],
   "directRegelen": [
@@ -384,7 +471,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Midden-Delfland: Jeugdhulp",
@@ -540,6 +627,31 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Kenniscentrum Kind en Scheiding: trainingen",
+        "url": "https://www.kenniscentrumkindenscheiding.nl/trainingen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Midden-Delfland: Kenniscentrum Kind en Scheiding (spreekuur)",
+        "url": "https://www.middendelfland.nl/scheiding",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "JGZ Zuid-Holland West: Cursussen",
+        "url": "https://www.jgzzhw.nl/cursussen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Home-Start Delft en Midden-Delfland",
+        "url": "https://www.home-start.nl/delft/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Stichting Welzijn Midden-Delfland",
+        "url": "https://www.swmd.nl/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Cliëntervaringsonderzoek jeugd en doorlooptijden toegang niet gevonden (wel een Wmo-onderzoek 2025), en geen aparte klachtenregeling van het Sociaal Team. Home-Start Humanitas heeft geen eigen website; cliëntondersteuning voor jeugd door SWMD niet apart bevestigd en regionale journalistiek niet doorzocht. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim."

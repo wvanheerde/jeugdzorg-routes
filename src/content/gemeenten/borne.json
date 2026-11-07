@@ -213,9 +213,9 @@
       "verbergen": true
     },
     {
-      "naam": "Loes",
+      "naam": "Advies voor ouders over opvoeden en opgroeien",
       "soort": "informatiepunt",
-      "omschrijving": "Gratis opvoedondersteuning van GGD Twente, ook anoniem: antwoorden op opvoedvragen, tips, cursussen en inlooppunten.",
+      "omschrijving": "Gratis opvoedondersteuning van Loes (GGD Twente), ook anoniem: antwoorden op opvoedvragen, tips, cursussen en inlooppunten.",
       "themas": [
         "opvoeden"
       ],
@@ -225,13 +225,14 @@
     {
       "naam": "Ouder-kindcafé in de bibliotheek",
       "soort": "oudergroep",
-      "omschrijving": "Ontmoetingsplek voor ouders en verzorgers, ook jonge ouders. U kunt er gewoon praten over vragen over opvoeden.",
-      "voorIedereen": true
+      "omschrijving": "Ontmoetingsplek in de bibliotheek voor ouders, verzorgers en grootouders met jonge kinderen. U kunt er gewoon praten over opvoeden, onder het genot van koffie of thee. Van Wijkracht in het Sociaal Hus.",
+      "voorIedereen": true,
+      "url": "https://sociaalhus.nl/publicaties/497/hulp-bij-opvoeden"
     },
     {
-      "naam": "Webinar Baby's en slaappatronen (Loes, GGD Twente)",
+      "naam": "Webinar Baby's en slaappatronen",
       "soort": "informatiepunt",
-      "omschrijving": "Gratis online avond van een jeugdverpleegkundige: hoe u uw baby helpt met slapen en troosten, met tijd voor uw vragen. Voor ouders van een baby tot 1 jaar; er is ook een webinar over eten, slapen en zindelijk worden bij peuters.",
+      "omschrijving": "Gratis online avond van een jeugdverpleegkundige: hoe u uw baby helpt met slapen en troosten, met tijd voor uw vragen. Voor ouders van een baby tot 1 jaar; er is ook een webinar over eten, slapen en zindelijk worden bij peuters. Van Loes (GGD Twente).",
       "themas": [
         "slaap",
         "opvoeden"
@@ -240,6 +241,213 @@
       "situaties": [
         "slaapproblemen"
       ]
+    },
+    {
+      "naam": "Home-Start Twente",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een ervaren en opgeleide vrijwilliger van Home-Start komt gratis bij u thuis voor een steuntje in de rug bij het opvoeden. Voor gezinnen met kinderen, ook als u zwanger bent. Het werkgebied omvat Borne.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.home-start.nl/twente/home",
+      "contact": {
+        "naam": "Home-Start Twente (Humanitas)",
+        "telefoon": "074 243 7733",
+        "email": "twente@humanitas.nl"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Steunpunt Relatie en Scheiding Borne",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis gesprekken met een jeugdregisseur van de gemeente en een maatschappelijk werker van Wijkracht voor ouders die twijfelen over scheiden, gaan scheiden of gescheiden zijn. Er is aandacht voor wat de scheiding voor uw kinderen betekent. U meldt u eerst bij het Sociaal Hus.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://www.borne.nl/steunpunt-relatie-en-scheiding",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "KIES: Kinderen In Echtscheiding Situatie (Borne)",
+      "soort": "overig",
+      "omschrijving": "Groep van Wijkracht voor kinderen van 7 tot en met 12 jaar van wie de ouders uit elkaar gaan of gescheiden zijn. De groep komt bij elkaar op een basisschool in Borne.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.wijkrachtacademie.nl/aanbod/item/kies-training-kind-in-een-scheiding-borne",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "BRAM: gesprekken na scheiding",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis gesprekken voor ouders die gaan scheiden of gescheiden zijn, zodat het ook na de scheiding goed gaat met de kinderen. Uw kinderen praten ook met een hulpverlener. Van Avedan, Wijkracht en de Wijkteams Enschede, voor inwoners van alle Twentse gemeenten.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://www.avedan.nl/gemeentepagina/bram/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Jonge mantelzorg (Wijkracht)",
+      "soort": "overig",
+      "omschrijving": "Informatie, advies en activiteiten voor kinderen en jongeren die zich zorgen maken om een ouder, broer of zus met een ziekte, beperking, psychische problemen of verslaving, of die voor hen zorgen. U kunt ook een maatje krijgen. Van Wijkracht in Borne.",
+      "themas": [
+        "gezin"
+      ],
+      "url": "https://www.wijkrachtborne.nl/jmz",
+      "contact": {
+        "naam": "Wijkracht Jonge Mantelzorg",
+        "telefoon": "088 945 57 22",
+        "email": "jmz@wijkracht.nl"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Billy Boem: kindergroep bij spanning thuis",
+      "soort": "overig",
+      "omschrijving": "Gratis kinderclub voor kinderen van 8 tot en met 12 jaar die thuis veel spanning of stress meemaken, met drie bijeenkomsten voor ouders. Van Wijkracht en andere organisaties, voor inwoners van alle Twentse gemeenten; de groep is in Hengelo, Almelo of Enschede.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.wijkrachtacademie.nl/aanbod/item/billy-boem-hengelo-eo"
+    },
+    {
+      "naam": "Piep zei de muis: kindergroep bij spanning thuis",
+      "soort": "overig",
+      "omschrijving": "Gratis groep voor kinderen van 4 tot en met 7 jaar die spanning of stress meemaken thuis, bijvoorbeeld bij een zieke ouder of een scheiding. Kinderen uit heel Twente kunnen meedoen; de groep is in Almelo of een andere Twentse gemeente.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.avedan.nl/activiteit/piepzeidemuis_najaar/"
+    },
+    {
+      "naam": "Groep voor jongeren met autisme (Skillz)",
+      "soort": "overig",
+      "omschrijving": "Besloten groep van het jongerenwerk van Wijkracht voor jongens van 12 tot en met 23 jaar met autisme. Ze ontmoeten elkaar en doen samen activiteiten. De groep is in Hengelo en is voor jongens uit Hengelo en Borne.",
+      "themas": [
+        "autisme",
+        "gezin"
+      ],
+      "url": "https://www.wijkrachtacademie.nl/aanbod/item-no-form/ass-groep",
+      "situaties": [
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Online cursus Positief opvoeden (Triple P)",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis online cursus van Loes (GGD Twente) voor ouders van kinderen van 2 tot 12 jaar. U kiest zelf onderwerpen, zoals driftbuien of slecht luisteren, en werkt in uw eigen tempo.",
+      "themas": [
+        "opvoeden",
+        "gedragsproblemen"
+      ],
+      "url": "https://loes.nl/agenda/evenement/2209-online-cursus-positief-opvoeden-triple-p",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Webinar Positief opvoeden met minder stress",
+      "soort": "oudergroep",
+      "omschrijving": "Webinar van Loes (GGD Twente) voor ouders van kinderen van 0 tot 18 jaar over stress als ouder en wat u eraan kunt doen. U kunt het op een moment naar keuze terugkijken.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://loes.nl/agenda/evenement/2610-on-demand-positief-opvoeden-met-minder-stress",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Webinar Samen sterk in de opvoeding: ouders op één lijn",
+      "soort": "oudergroep",
+      "omschrijving": "Webinar van Loes (GGD Twente) over omgaan met verschillen in opvoeden tussen ouders en samen afspraken maken. U kunt het op een moment naar keuze terugkijken.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://loes.nl/agenda/evenement/2752-on-demand-samen-sterk-in-de-opvoeding-ouders-op-een-lijn",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Online cursus Samenwerken als ouders",
+      "soort": "oudergroep",
+      "omschrijving": "Online cursus van Loes (GGD Twente) voor ouders met jonge kinderen die moe of onzeker zijn en als team willen samenwerken. U kiest zelf onderwerpen, zoals slaapgebrek en gezond ruzie maken.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://loes.nl/agenda/evenement/2337-online-cursus-samenwerken-als-ouders"
+    },
+    {
+      "naam": "Webinar Help je kind de scheiding door",
+      "soort": "oudergroep",
+      "omschrijving": "Webinar van Loes (GGD Twente) voor ouders van kinderen van 2 tot 15 jaar over hoe u uw kinderen begeleidt bij een scheiding. U kunt het op een moment naar keuze terugkijken.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://loes.nl/agenda/evenement/2431-on-demand-help-je-kind-de-scheiding-door",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Webinar Broertjes en zusjes, zo hou je het leuk",
+      "soort": "oudergroep",
+      "omschrijving": "Webinar van Loes (GGD Twente) voor ouders van kinderen van 2 tot 12 jaar over ruzie tussen broers en zussen. U kunt het op een moment naar keuze terugkijken.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://loes.nl/agenda/evenement/2537-on-demand-broertjes-zusjes-zo-hou-je-het-leuk"
+    },
+    {
+      "naam": "Webinar Kom maar op met die peuterpuberteit",
+      "soort": "oudergroep",
+      "omschrijving": "Webinar van Loes (GGD Twente) voor ouders van kinderen van 1 tot 4 jaar over dwars gedrag en driftbuien. U kunt het op een moment naar keuze terugkijken.",
+      "themas": [
+        "opvoeden",
+        "gedragsproblemen"
+      ],
+      "url": "https://loes.nl/agenda/evenement/2570-on-demand-kom-maar-op-met-die-peuterpuberteit"
+    },
+    {
+      "naam": "Webinar Tieners en sociale druk",
+      "soort": "oudergroep",
+      "omschrijving": "Webinar van Loes (GGD Twente) voor ouders van kinderen van 10 tot 16 jaar over groepsdruk, prestatiedruk en social media. U kunt het op een moment naar keuze terugkijken.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://loes.nl/agenda/evenement/2593-on-demand-tieners-en-sociale-druk-groepsdruk"
+    },
+    {
+      "naam": "Match: maatje voor jongeren (Humanitas Twente)",
+      "soort": "vrijwilligers",
+      "omschrijving": "Jongeren die een steuntje in de rug kunnen gebruiken, krijgen een jaar lang een vrijwilliger als maatje. Ze spreken elke week af en doen samen iets leuks.",
+      "themas": [
+        "jongeren",
+        "zelfvertrouwen"
+      ],
+      "url": "https://humanitastwente.nl/wat-we-doen/match/",
+      "contact": {
+        "naam": "Humanitas Twente",
+        "telefoon": "074 243 7733",
+        "email": "twente@humanitas.nl"
+      }
     }
   ],
   "directRegelen": [
@@ -395,7 +603,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Borne: Jeugdhulp",
@@ -536,6 +744,51 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Home-Start Twente",
+        "url": "https://www.home-start.nl/twente/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Borne: Steunpunt Relatie en Scheiding",
+        "url": "https://www.borne.nl/steunpunt-relatie-en-scheiding",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Hus Borne: Hulp bij opvoeden (ouder-kindcafé)",
+        "url": "https://sociaalhus.nl/publicaties/497/hulp-bij-opvoeden",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Wijkracht Academie: aanbod",
+        "url": "https://www.wijkrachtacademie.nl/aanbod",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Wijkracht Borne: Jonge mantelzorg",
+        "url": "https://www.wijkrachtborne.nl/jmz",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Avedan: BRAM",
+        "url": "https://www.avedan.nl/gemeentepagina/bram/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Avedan: Piep zei de muis",
+        "url": "https://www.avedan.nl/activiteit/piepzeidemuis_najaar/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Loes: agenda met cursussen en webinars",
+        "url": "https://loes.nl/agenda",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Humanitas Twente: Match",
+        "url": "https://humanitastwente.nl/wat-we-doen/match/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Doorlooptijden toegang niet gevonden in jaarstukken, monitor en raadsinformatie; regionale journalistiek niet doorzocht. Contactgegevens SWV VO Twente Oost: alleen 06-nummer en een e-mailadres met afwijkende mailto, daarom niet opgenomen. Of de raad de begroting 2027 en de strakkere toegang jeugd heeft vastgesteld, is nog niet gecontroleerd."

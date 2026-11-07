@@ -208,15 +208,6 @@
       "voorIedereen": true
     },
     {
-      "naam": "Jongerenwerk Servanda",
-      "soort": "informatiepunt",
-      "omschrijving": "Jongerenwerkers voor alle kinderen en jongeren: een luisterend oor en activiteiten rond verbinding en talent.",
-      "themas": [
-        "jongeren"
-      ],
-      "url": "https://www.hardinxveld-giessendam.nl/Zorg_en_onderwijs/Jeugd_en_welzijn/Opvoeden_en_steun_aan_gezin"
-    },
-    {
       "naam": "Ouder- en jeugdsteunpunt Driegang en Munio",
       "soort": "informatiepunt",
       "omschrijving": "Onafhankelijk advies over passend onderwijs voor ouders en jongeren, per samenwerkingsverband voor basis- en voortgezet onderwijs.",
@@ -226,6 +217,172 @@
       ],
       "url": "https://www.driegang.nl/voor-ouders/oudersteunpunt/",
       "verbergen": true
+    },
+    {
+      "naam": "Ouderplatform Zuid-Holland Zuid",
+      "soort": "oudergroep",
+      "omschrijving": "Platform voor en door ouders van kinderen met een extra uitdaging in de ontwikkeling in de tien gemeenten van Zuid-Holland Zuid, waaronder Hardinxveld-Giessendam. Deelt kennis over jeugdhulp, pgb en passend onderwijs, organiseert lotgenotencontact en behartigt belangen.",
+      "themas": [
+        "opvoeden",
+        "gezin",
+        "onderwijs",
+        "beperking"
+      ],
+      "url": "https://sites.google.com/site/ouderszhz/",
+      "situaties": [
+        "verstandelijke-beperking",
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Opvoedadvies van een pedagoog",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis en kortdurend opvoedadvies van een pedagoog voor ouders van kinderen van 0 tot 18 jaar, ongeveer vijf gesprekken. Van de jeugdgezondheidszorg (Jong JGZ).",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/opvoedadvies",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Webinar Scheiden doe je samen",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken, voor ouders aan het begin van een scheiding. Tips voor het uit elkaar gaan met kinderen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Webinar over ziekte, verslaving of beperking in het gezin",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken over een kind in een gezin met langdurige ziekte, verslaving of een beperking, en over jonge mantelzorgers. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Webinar Game on",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken voor ouders van jongeren van 12 tot 18 jaar die veel gamen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "gamen",
+        "opvoeden"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "verslaving-en-gamen"
+      ]
+    },
+    {
+      "naam": "Webinar Zindelijkheid, hoe doe je dat?",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken over zindelijk worden en wanneer u hulp kunt vragen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "zindelijkheid",
+        "opvoeden"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "zindelijkheid"
+      ]
+    },
+    {
+      "naam": "Webinar Overmatig huilen",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar om terug te kijken voor ouders van baby's tot ongeveer 3 maanden die veel huilen. Van de jeugdgezondheidszorg.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jongjgz.nl/webinars",
+      "contact": {
+        "naam": "Jong JGZ",
+        "telefoon": "088 566 4549",
+        "email": "contact@jongjgz.nl",
+        "url": "https://www.jongjgz.nl/contact"
+      },
+      "situaties": [
+        "veel-huilen"
+      ]
+    },
+    {
+      "naam": "Mama Vita Drechtsteden",
+      "soort": "oudergroep",
+      "omschrijving": "Ontmoetingsgroep voor moeders van een kind met autisme, georganiseerd door een ervaringsdeskundige moeder (regiomoeder). Ongeveer eens per maand een bijeenkomst, in Zwijndrecht. U mag eerst vrijblijvend een keer langskomen. Wilt u blijven, dan wordt u 'vriendin' van Mama Vita (donatie vanaf 30 euro per jaar). Data staan in de agenda, aanmelden gaat per mail.",
+      "themas": [
+        "autisme"
+      ],
+      "url": "https://www.mamavita.nl/agenda",
+      "contact": {
+        "naam": "Mama Vita Drechtsteden",
+        "email": "drechtsteden@mamavita.nl"
+      },
+      "situaties": [
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Jonge mantelzorgers (Kenniscentrum Mantelzorg)",
+      "soort": "overig",
+      "omschrijving": "Voor kinderen en jongeren tot 24 jaar die thuis zorgen voor een ziek of beperkt gezinslid. Gratis uitjes met andere jonge mantelzorgers en een gesprek voor jezelf. Van Kenniscentrum Mantelzorg in de Drechtsteden.",
+      "themas": [
+        "jonge mantelzorger",
+        "mantelzorg",
+        "jongeren"
+      ],
+      "url": "https://kenniscentrummantelzorg.nl/mantelzorgers/herken-jonge-mantelzorgers-2/",
+      "contact": {
+        "naam": "Kenniscentrum Mantelzorg",
+        "telefoon": "078 206 32 02",
+        "email": "info@kenniscentrummantelzorg.nl"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek"
+      ]
     }
   ],
   "directRegelen": [
@@ -382,7 +539,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Hardinxveld-Giessendam: Sociaal Team",
@@ -528,6 +685,51 @@
         "titel": "SWV Driegang: Enkelvoudige dyslexie (poortwachter ED)",
         "url": "https://www.driegang.nl/professionals/diensten/enkelvoudige-dyslexie/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Ouderplatform Zuid-Holland Zuid",
+        "url": "https://sites.google.com/site/ouderszhz/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Jong JGZ: Opvoedadvies",
+        "url": "https://www.jongjgz.nl/opvoedadvies",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Jong JGZ: Webinars",
+        "url": "https://www.jongjgz.nl/webinars",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Home-Start Sliedrecht en Hardinxveld-Giessendam",
+        "url": "https://www.home-start.nl/sliedrecht/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: agenda van de regiobijeenkomsten",
+        "url": "https://www.mamavita.nl/agenda",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: word vriendin",
+        "url": "https://www.mamavita.nl/word-vriendin",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Servanda - Jeugdwerk stopt bij Servanda",
+        "url": "https://servanda.nl/2025/11/26/jeugdwerk-stopt-bij-servanda/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kenniscentrum Mantelzorg - Jonge mantelzorgers",
+        "url": "https://kenniscentrummantelzorg.nl/mantelzorgers/herken-jonge-mantelzorgers-2/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kenniscentrum Mantelzorg - Over ons (werkgebied)",
+        "url": "https://kenniscentrummantelzorg.nl/over-ons/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Programmabegroting 2027 nog niet verschenen (alleen Perspectiefnota 2027-2030). Cliëntervaringsonderzoek jeugd, doorlooptijden en een online klachtenregeling van het Sociaal Team niet gevonden; jaarrapportage Sociaal Team en raadsinformatie zitten achter bot-controle. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim. Dyslexie: Driegang-pagina (laatst gewijzigd april 2025) noemt Gorinchem, Molenlanden en Hardinxveld-Giessendam met eigen procedure (toestemmingsverklaring, aanmelding in Grippa, deadlines 1 november en 1 april); wat er na het advies gebeurt (keuze aanbieder of beschikking) staat er voor deze gemeenten niet bij."

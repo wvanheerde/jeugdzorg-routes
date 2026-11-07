@@ -100,9 +100,7 @@
         "type": "spoed",
         "naam": "Spoedeisende hulp",
         "omschrijving": "Bij onveiligheid of een psychische crisis, buiten de gewone route om.",
-        "stappen": [
-          "Kijk voor de crisisdiensten in deze gemeente op de spoed- of crisispagina van de gemeente."
-        ],
+        "stappen": ["Kijk voor de crisisdiensten in deze gemeente op de spoed- of crisispagina van de gemeente."],
         "contact": {
           "naam": "Sociale Zaken Maastricht Heuvelland: Crisishulp Jeugd",
           "url": "https://www.socialezaken-mh.nl/kind-en-gezin/crisishulp-jeugd"
@@ -149,9 +147,7 @@
       {
         "naam": "Opvoed- en opgroeiondersteuning",
         "omschrijving": "Gezins- en jongerencoaches van Trajekt en MEE Zuid-Limburg helpen gratis bij opvoeding, structuur in de dag en problemen thuis, zonder aanvraag. Online kunt u terecht bij CJG043 voor informatie, chat en cursussen.",
-        "hulpsoorten": [
-          "opvoedondersteuning"
-        ]
+        "hulpsoorten": ["opvoedondersteuning"]
       },
       {
         "naam": "Praktijkondersteuner jeugd bij de huisarts",
@@ -161,47 +157,32 @@
       {
         "naam": "Begeleiding, behandeling en jeugd-ggz",
         "omschrijving": "Hulp thuis, op school of bij de aanbieder bij gedrag, ontwikkeling, psychische problemen of een beperking, ook in een groep. U komt er via het jeugdteam van Sociale Zaken Maastricht Heuvelland of een verwijzing van de huisarts, jeugdarts of medisch specialist. Begeleiding kan ook hulp bij persoonlijke verzorging bevatten, zoals wassen en aankleden; verzorging bij ziekte loopt via de zorgverzekering.",
-        "hulpsoorten": [
-          "ambulante-begeleiding",
-          "behandeling-jeugd-ggz",
-          "persoonlijke-verzorging"
-        ]
+        "hulpsoorten": ["ambulante-begeleiding", "behandeling-jeugd-ggz", "persoonlijke-verzorging"]
       },
       {
         "naam": "Ernstige dyslexie",
         "omschrijving": "Onderzoek en behandeling voor basisschoolkinderen met ernstige lees- en spellingsproblemen. Na extra begeleiding op school stuurt school het leerlingdossier naar een dyslexieaanbieder van de regio; die aanbieder doet ook de behandeling.",
-        "hulpsoorten": [
-          "dyslexiezorg"
-        ]
+        "hulpsoorten": ["dyslexiezorg"]
       },
       {
         "naam": "Groepsbegeleiding en logeren",
         "omschrijving": "Begeleiding of behandeling in een groep, voor kinderen die meer nodig hebben dan school of opvang kan bieden. Logeren en deeltijdpleegzorg geven u als ouder even rust; de Zuid-Limburgse gemeenten kopen dit samen in.",
-        "hulpsoorten": [
-          "dagbesteding",
-          "logeren-respijt"
-        ]
+        "hulpsoorten": ["dagbesteding", "logeren-respijt"]
       },
       {
         "naam": "Wonen: pleegzorg, gezinshuis of woongroep",
         "omschrijving": "Voor kinderen die tijdelijk of langer niet thuis kunnen wonen. Zuid-Limburg heeft pleegzorg, gezinshuizen, leefhuizen (woongroepen) en begeleid zelfstandig wonen vanaf 16 jaar; een pleeggezin of gezinshuis gaat voor.",
-        "hulpsoorten": [
-          "verblijf-pleegzorg"
-        ]
+        "hulpsoorten": ["verblijf-pleegzorg"]
       },
       {
         "naam": "Crisishulp",
         "omschrijving": "Hulp die direct start als de veiligheid van uw kind ernstig in gevaar is, dag en nacht. In Zuid-Limburg doen Mondriaan, XONAR en Koraal dit samen als Crisishulp Jeugd Zuid-Limburg, met hulp aan huis of zo nodig een korte opvangplek.",
-        "hulpsoorten": [
-          "crisishulp"
-        ]
+        "hulpsoorten": ["crisishulp"]
       },
       {
         "naam": "Jeugdbescherming",
         "omschrijving": "Na een maatregel van de kinderrechter, zoals een ondertoezichtstelling, begeleidt een jeugdbeschermer het gezin. In Zuid-Limburg doet Bureau Jeugdzorg Limburg dit. Soms doet een landelijke instelling het: de William Schrikker Stichting (bij een beperking in het gezin) of het Leger des Heils.",
-        "hulpsoorten": [
-          "jeugdbescherming"
-        ]
+        "hulpsoorten": ["jeugdbescherming"]
       }
     ]
   },
@@ -225,35 +206,220 @@
       "naam": "Buurtgezinnen Valkenburg",
       "soort": "vrijwilligers",
       "omschrijving": "Een gezin dat het zwaar heeft, krijgt een steungezin uit de buurt dat af en toe op de kinderen let. In de proef van 2024 tot 2026 kregen 11 gezinnen een steungezin.",
-      "themas": [
-        "opvoeden",
-        "gezin"
-      ],
-      "voorIedereen": true
+      "themas": ["opvoeden", "gezin"],
+      "voorIedereen": true,
+      "url": "https://www.buurtgezinnen.nl/waar/limburg/valkenburg-aan-de-geul/"
     },
     {
       "naam": "CJG043 (online)",
       "soort": "informatiepunt",
       "omschrijving": "Online platform met informatie, chat en cursussen over opvoeden en opgroeien, voor gemeenten in Maastricht-Heuvelland.",
-      "themas": [
-        "opvoeden",
-        "gezin"
-      ],
+      "themas": ["opvoeden", "gezin"],
       "url": "https://www.cjg043.nl/",
       "verbergen": true
     },
     {
-      "naam": "Chatspreekuur slaapproblemen (CJG043)",
+      "naam": "Chatspreekuur slaapproblemen",
       "soort": "informatiepunt",
       "omschrijving": "Elke maand een avond waarop u gratis en anoniem chat met een slaapdeskundige over het slapen van uw kind, van baby tot puber. De data staan in de agenda van CJG043.",
-      "themas": [
-        "slaap",
-        "opvoeden"
-      ],
+      "themas": ["slaap", "opvoeden"],
       "url": "https://www.cjg043.nl/chatspreekuur-slaapproblemen-bij-kinderen/",
-      "situaties": [
-        "slaapproblemen"
-      ]
+      "situaties": ["slaapproblemen"]
+    },
+    {
+      "naam": "Opvoedcoaching volgens Triple P",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis coaching voor ouders met kinderen van 0 tot 16 jaar die moeite hebben met gedrag van hun kind, zoals driftbuien, slapen of eten. Een opvoedondersteuner komt maximaal vier keer, ook bij u thuis. Aanbod van het CJG, gegeven door professionals van de GGD.",
+      "themas": ["opvoeden", "gedrag"],
+      "url": "https://www.cjg043.nl/positief-opvoeden-volgens-triple-p/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Online ouderworkshops van Trajekt",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis online workshops voor ouders van kinderen van 4 tot 12 jaar, bijvoorbeeld over omgaan met emoties van uw kind of social media en gamen. Aanbod van het CJG, gegeven door Trajekt.",
+      "themas": ["opvoeden", "gedrag"],
+      "url": "https://www.cjg043.nl/online-ouderworkshops-trajekt/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Kortdurende opvoedondersteuning van Trajekt",
+      "soort": "informatiepunt",
+      "omschrijving": "Een opvoedondersteuner van welzijnsorganisatie Trajekt denkt een aantal gesprekken met u mee over opvoeden en opgroeien. Voor gezinnen in Maastricht-Heuvelland, zonder beschikking.",
+      "themas": ["opvoeden", "gezin"],
+      "url": "https://www.cjg043.nl/kortdurende-opvoedondersteuning-van-trajekt/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Online oudercursus Ouders Inc.",
+      "soort": "oudergroep",
+      "omschrijving": "Online cursus voor ouders met een kind van 0 tot 4 jaar, om als partners beter samen te werken in de opvoeding. De gemeenten in Maastricht-Heuvelland bieden hem gratis aan via het CJG.",
+      "themas": ["opvoeden", "gezin"],
+      "url": "https://www.cjg043.nl/oudersinc/"
+    },
+    {
+      "naam": "Workshop Opvoeden in Twee Huizen",
+      "soort": "oudergroep",
+      "omschrijving": "Workshop van twee bijeenkomsten voor ouders die gescheiden zijn: hoe blijft u samen zorgen voor de kinderen. U wisselt tips uit met andere ouders. Aanbod van het CJG, gegeven door Trajekt.",
+      "themas": ["scheiding", "opvoeden"],
+      "url": "https://www.cjg043.nl/aanmelden-opvoeden-in-twee-huizen/",
+      "situaties": ["scheiding"]
+    },
+    {
+      "naam": "KIES-coaching",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 7 tot 12 jaar van wie de ouders gaan scheiden of gescheiden zijn: acht wekelijkse bijeenkomsten voor het kind en bijeenkomsten voor ouders. Gratis, via het CJG en gegeven door Trajekt.",
+      "themas": ["scheiding"],
+      "url": "https://www.cjg043.nl/aanmelden-kies/",
+      "situaties": ["scheiding"]
+    },
+    {
+      "naam": "Chatspreekuur Relatie & Scheiding",
+      "soort": "informatiepunt",
+      "omschrijving": "Elke vrijdag online chatten met een vrijwilliger van Humanitas over relatie en scheiding, voor ouders in de regio. Gratis. Van het CJG.",
+      "themas": ["scheiding", "opvoeden"],
+      "url": "https://www.cjg043.nl/chatspreekuur-relatie-scheiding/",
+      "situaties": ["scheiding"]
+    },
+    {
+      "naam": "Communicatie Ondersteuning (COR) van Humanitas",
+      "soort": "informatiepunt",
+      "omschrijving": "Begeleiding voor ouders die gescheiden zijn of gaan scheiden, om weer als ouders met elkaar te praten in plaats van als ex-partners. Voor ouders uit alle gemeenten van Maastricht-Heuvelland.",
+      "themas": ["scheiding", "opvoeden"],
+      "url": "https://www.cjg043.nl/de-cor-van-humanitas-communicatie-ondersteuning-voor-gescheiden-ouders/",
+      "situaties": ["scheiding"]
+    },
+    {
+      "naam": "Begeleide Omgangsregeling (BOR) van Humanitas",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een getrainde vrijwilliger begeleidt de omgang tussen kind en ouder na een scheiding, zodat contact veilig en rustig blijft. Actief in de regio Maastricht-Heuvelland.",
+      "themas": ["scheiding", "gezin"],
+      "url": "https://www.cjg043.nl/de-begeleide-omgangsregeling-bor-van-humanitas/",
+      "situaties": ["scheiding"]
+    },
+    {
+      "naam": "Lotgenotengroep voor gescheiden vaders",
+      "soort": "oudergroep",
+      "omschrijving": "Groep voor gescheiden vaders die geen of nog weinig contact met hun kind hebben. U wisselt ervaringen uit met andere vaders; de groep komt ongeveer eens per vier tot zes weken bij elkaar in Maastricht. Van Humanitas.",
+      "themas": ["scheiding"],
+      "url": "https://www.cjg043.nl/lotgenotengroep-voor-gescheiden-vaders/",
+      "situaties": ["scheiding"]
+    },
+    {
+      "naam": "Oudercursus Laat je nix wijsmaken",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus voor ouders van pubers van 12 tot 18 jaar over het puberbrein, alcohol en drugs, gamen en internet. U deelt ervaringen met andere ouders. Aanbod van het CJG, gegeven door Mondriaan.",
+      "themas": ["puber", "verslaving", "gamen"],
+      "url": "https://www.cjg043.nl/aanmelden-laat-je-nix-wijsmaken/",
+      "situaties": ["verslaving-en-gamen"]
+    },
+    {
+      "naam": "Ouderbijeenkomst Help, mijn kind gaat uit!",
+      "soort": "oudergroep",
+      "omschrijving": "Bijeenkomst voor ouders van pubers over het uitgaan: wat kunt u nog bepalen en hoe pakt u dat aan. Een paar keer per jaar, van het CJG en Mondriaan.",
+      "themas": ["puber", "opvoeden"],
+      "url": "https://www.cjg043.nl/ouderbijeenkomst-help-mijn-kind-gaat-uit/"
+    },
+    {
+      "naam": "Chatspreekuur voor ouders van pubers",
+      "soort": "informatiepunt",
+      "omschrijving": "Twee keer per week gratis en anoniem chatten met een deskundige van Mondriaan Preventie over stemming, middelengebruik, gokken, social media of uitgaan van uw puber. Via de chat van het CJG.",
+      "themas": ["puber", "verslaving"],
+      "url": "https://www.cjg043.nl/wekelijks-chatspreekuur-voor-ouders-van-pubers/"
+    },
+    {
+      "naam": "Rots & Water training",
+      "soort": "overig",
+      "omschrijving": "Weerbaarheidstraining van acht bijeenkomsten voor kinderen vanaf 6 jaar tot en met de tweede klas van de middelbare school, met bijeenkomsten voor ouders. Gratis voor kinderen uit Maastricht-Heuvelland; gegeven door Trajekt.",
+      "themas": ["opvoeden", "gedrag"],
+      "url": "https://www.cjg043.nl/rots-en-water-training-maakt-kinderen-sterker-in-lijf-en-hoofd/"
+    },
+    {
+      "naam": "Training Leer te Durven",
+      "soort": "overig",
+      "omschrijving": "Training voor kinderen van 8 tot 12 jaar die snel piekeren, faalangstig of somber zijn of wat minder weerbaar. Ze leren omgaan met emoties en stress. Gratis aanbod van het CJG.",
+      "themas": ["angst", "somberheid"],
+      "url": "https://www.cjg043.nl/aanmelden-training-leer-te-durven/",
+      "situaties": ["angst-of-somberheid"]
+    },
+    {
+      "naam": "HeadUp training voor jongeren",
+      "soort": "overig",
+      "omschrijving": "Training voor jongeren die piekeren, angstig of somber zijn of wat minder weerbaar. Voor ouders is er een aparte bijeenkomst. Gratis aanbod van het CJG.",
+      "themas": ["angst", "somberheid"],
+      "url": "https://www.cjg043.nl/aanmelden-headup/",
+      "situaties": ["angst-of-somberheid"]
+    },
+    {
+      "naam": "Piep zei de Muis Club",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 4,5 tot 8 jaar die thuis veel stress of spanning meemaken, bijvoorbeeld door ziekte, ruzie of scheiding. Er zijn ook bijeenkomsten voor ouders. Aanbod van het CJG, gegeven door Trajekt.",
+      "themas": ["opvoeden", "gezin"],
+      "url": "https://www.cjg043.nl/interview-sara-hautvast-opvoeden-in-stressvolle-situaties/"
+    },
+    {
+      "naam": "Doe-Praatgroepen voor kinderen van ouders met psychische problemen of verslaving",
+      "soort": "overig",
+      "omschrijving": "Gratis groepen voor kinderen en tieners met een ouder met psychische of verslavingsproblemen. Aanbod van het CJG, gegeven door Mondriaan.",
+      "themas": ["psychisch", "verslaving", "gezin"],
+      "url": "https://www.cjg043.nl/kopp-kov-doe-praatgroepen-kinderen-tieners-ouders-psychische-verslavingsproblemen/"
+    },
+    {
+      "naam": "Ouderondersteuningsgroep KopOpOuders",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis groep voor ouders met psychische problemen of verslavingsproblemen en kinderen van 2 tot 18 jaar. U werkt aan opvoedvaardigheden en leert praten met uw kind over uw situatie. Aanbod van het CJG, gegeven door Mondriaan.",
+      "themas": ["psychisch", "verslaving", "opvoeden"],
+      "url": "https://www.cjg043.nl/aanmelden-kopopouders/"
+    },
+    {
+      "naam": "Brussencursus van MEE",
+      "soort": "overig",
+      "omschrijving": "Gratis groep voor kinderen met een broer of zus met een beperking of chronische ziekte. Ze delen ervaringen met leeftijdsgenoten. Een groep start bij genoeg aanmeldingen uit een gemeente.",
+      "themas": ["beperking", "ziekte", "gezin"],
+      "url": "https://www.cjg043.nl/de-brussencursus-voor-als-je-broer-of-zus-een-beperking-heeft/",
+      "contact": {
+        "naam": "MEE Zuid-Limburg",
+        "telefoon": "088 010 2222",
+        "email": "servicepunt@meezuidlimburg.nl"
+      },
+      "situaties": ["mantelzorg", "verstandelijke-beperking", "langdurig-ziek"]
+    },
+    {
+      "naam": "Ouders in Beeld",
+      "soort": "oudergroep",
+      "omschrijving": "Online ontmoetingsmoment voor ouders die zich niet lekker voelen en toch een kind opvoeden. Een professional van Mondriaan Preventie begeleidt het gesprek met andere ouders; instromen kan op elk moment, een verwijzing is niet nodig.",
+      "themas": ["psychisch", "opvoeden"],
+      "url": "https://www.cjg043.nl/ouders-in-beeld/"
+    },
+    {
+      "naam": "Buddy van Villa Pinedo",
+      "soort": "overig",
+      "omschrijving": "Online buddyproject voor kinderen en jongeren van 10 tot 23 jaar van wie de ouders zijn gescheiden. Ze chatten met een buddy van 18 tot 26 jaar die zelf een scheiding meemaakte.",
+      "themas": ["scheiding"],
+      "url": "https://www.cjg043.nl/een-buddy-van-villa-pinedo-voor-kinderen-in-echtscheidingssituaties/",
+      "situaties": ["scheiding"]
+    },
+    {
+      "naam": "Stichting Ouders voor Ouders",
+      "soort": "belangenorganisatie",
+      "omschrijving": "Contactgroep voor en door ouders met een zorgenkind, zonder professionals. U wisselt tips en ervaringen uit met andere ouders; de bijeenkomsten zijn in Maastricht.",
+      "themas": ["gezin", "opvoeden"],
+      "url": "https://www.cjg043.nl/in-gesprek-met-suzy-van-stichting-ouders-voor-ouders/"
+    },
+    {
+      "naam": "Jonge mantelzorgers van Steunpunt Mantelzorg Zuid",
+      "soort": "informatiepunt",
+      "omschrijving": "Steun en advies voor kinderen en jongeren die zorgen voor een ouder, broer of zus of ander gezinslid, van het Steunpunt Mantelzorg Zuid. Het steunpunt is actief in Valkenburg aan de Geul. Op de pagina staat ook uitleg voor ouders.",
+      "themas": ["mantelzorg", "gezin"],
+      "url": "https://www.mantelzorgzuid.nl/nl/jonge-mantelzorgers",
+      "situaties": ["mantelzorg"]
+    },
+    {
+      "naam": "Jongerengroep voor jongeren vanaf 16 jaar",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van Mondriaan Preventie voor jongeren vanaf 16 jaar die opgroeien met een ouder met psychische problemen of een verslaving.",
+      "themas": ["jongeren", "gezin", "psychische problemen", "verslaving"],
+      "url": "https://www.mondriaan.eu/activiteiten/jongerengroep-voor-jongeren-vanaf-16-jaar"
     }
   ],
   "directRegelen": [
@@ -450,13 +616,11 @@
         ]
       }
     ],
-    "nietGevonden": [
-      "meerkosten"
-    ],
+    "nietGevonden": ["meerkosten"],
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Valkenburg aan de Geul: Jeugdhulp",
@@ -637,6 +801,31 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "CJG043: Cursussen en aanbod (Maastricht-Heuvelland, gemeentekeuze met Valkenburg a/d Geul)",
+        "url": "https://www.cjg043.nl/cursussen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Trajekt: Trainingen en cursussen",
+        "url": "https://www.trajekt.nl/trainingen-en-cursussen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Steunpunt Mantelzorg Zuid: info voor ouders/verzorgers jonge mantelzorgers (actief in Valkenburg aan de Geul)",
+        "url": "https://www.mantelzorgzuid.nl/nl/jonge-mantelzorgers",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen: Valkenburg aan de Geul",
+        "url": "https://www.buurtgezinnen.nl/waar/limburg/valkenburg-aan-de-geul/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Jongerengroep voor jongeren vanaf 16 jaar",
+        "url": "https://www.mondriaan.eu/activiteiten/jongerengroep-voor-jongeren-vanaf-16-jaar",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Programmabegroting 2027 nog niet verschenen (raad behandelt 10 november 2026). Doorlooptijden toegang niet gevonden; cliëntervaringsonderzoek Jeugd alleen van 2018 gevonden (Wmo-onderzoek 2025 telt niet). Klachtregeling jeugdteam en regionale journalistiek niet verder doorzocht."

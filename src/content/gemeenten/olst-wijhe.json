@@ -198,9 +198,9 @@
   },
   "lokaleInitiatieven": [
     {
-      "naam": "Inloopspreekuur CJG Olst",
+      "naam": "Inloopspreekuur in Olst",
       "soort": "informatiepunt",
-      "omschrijving": "Elke donderdag van 8.30 tot 9.00 uur zonder afspraak met vragen over opvoeden, ontwikkeling en voeding.",
+      "omschrijving": "Elke donderdag van 8.30 tot 9.00 uur kunt u zonder afspraak binnenlopen bij het CJG met vragen over opvoeden, ontwikkeling en voeding.",
       "themas": [
         "opvoeden",
         "gezin"
@@ -211,11 +211,12 @@
     {
       "naam": "Tienerclub (ut Huus)",
       "soort": "overig",
-      "omschrijving": "Elke woensdagmiddag activiteiten voor kinderen uit groep 7 en 8 in Olst. De chillmiddag elke eerste woensdag van de maand is gratis.",
+      "omschrijving": "Elke woensdagmiddag activiteiten voor kinderen uit groep 7 en 8 en de eerste klas van het voortgezet onderwijs, in Olst. Het jongerenwerk van ut Huus organiseert ze; kost het te veel, dan zijn er gratis strippenkaarten.",
       "themas": [
         "jongeren"
       ],
-      "url": "https://www.olst-wijhe.nl/agenda-en-activiteiten/2026/10/14/tienerclub-ut-huus"
+      "url": "https://www.olst-wijhe.nl/kind-4-12/tienerclub",
+      "verbergen": true
     },
     {
       "naam": "Bijspringers",
@@ -227,6 +228,118 @@
       ],
       "url": "https://cjg.olst-wijhe.nl/ouderschap/bijspringers",
       "voorIedereen": true
+    },
+    {
+      "naam": "Gezinsvrijwilligers van Evenmens in Olst-Wijhe",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vrijwilliger helpt een gezin of jongere met veel zorgen en stress: luistert, denkt mee en gaat bijvoorbeeld mee naar het consultatiebureau of er met de kinderen op uit. Het is vrijwillig en zonder tijdsdruk.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://evenmens.nl/dienst/hulp-aan-gezinnen/gezinvrijwilligers/",
+      "contact": {
+        "naam": "Evenmens Olst-Wijhe",
+        "telefoon": "0570 820 993",
+        "url": "https://evenmens.nl/werkgebied/olst-wijhe/",
+        "openingstijden": "Werkdagen 8.30-17.00 uur"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Pluisje in de wind (jonge mantelzorgers 5 tot en met 8 jaar)",
+      "soort": "overig",
+      "omschrijving": "Club van Evenmens voor kinderen van 5 tot en met 8 jaar die opgroeien met ziekte of zorg in het gezin, bijvoorbeeld bij een ouder, broertje of zusje met autisme, kanker of depressie. Zes bijeenkomsten, gratis, met twee ouderavonden.",
+      "themas": [
+        "jonge mantelzorger",
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.olst-wijhe.nl/kind-4-12/pluisje-in-de-wind",
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek"
+      ]
+    },
+    {
+      "naam": "KOPP/KOV-groep voor kinderen van 8 tot 12 jaar",
+      "soort": "overig",
+      "omschrijving": "Groep van Impluz (met Tactus) voor kinderen van wie een ouder psychische problemen of een verslaving heeft. De kinderen praten en spelen samen; er is ook een ouderavond. Gratis voor inwoners van Olst-Wijhe.",
+      "themas": [
+        "kopp",
+        "ggz",
+        "verslaving"
+      ],
+      "url": "https://www.olst-wijhe.nl/kind-4-12/kopp-voor-jou-8-12-jr"
+    },
+    {
+      "naam": "Peuteravonden",
+      "soort": "oudergroep",
+      "omschrijving": "Een paar keer per jaar een avond van het CJG voor ouders van peuters, om met andere ouders en professionals te praten over driftbuien, slapen, eten, zindelijkheid en grenzen stellen.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://www.olst-wijhe.nl/kind-0-4/peuteravonden"
+    },
+    {
+      "naam": "Ouders Inc., gratis online cursus",
+      "soort": "oudergroep",
+      "omschrijving": "Online cursus voor ouders met 11 korte video's over opvoeden en samenwerken als ouders, thuis te volgen. Via het CJG, gratis.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.olst-wijhe.nl/kind-0-4/ouders-inc-een-gratis-online-cursus",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Rots en Water training (ut Huus)",
+      "soort": "overig",
+      "omschrijving": "Weerbaarheidstraining voor kinderen en jongeren van de basisschool en het voortgezet onderwijs: sterker in je schoenen staan, nee zeggen en omgaan met pesten. Een paar keer per jaar, gegeven door jongerenwerk en maatschappelijk werk van ut Huus.",
+      "themas": [
+        "pesten",
+        "school"
+      ],
+      "url": "https://uthuus.nl/project/weerbaarheidstrainingen/",
+      "situaties": [
+        "gepest"
+      ]
+    },
+    {
+      "naam": "Scheidingsinformatie spreekuur (ut Huus)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis en vrijblijvend adviesgesprek voor inwoners die gaan scheiden, samen met een advocaat gespecialiseerd in familierecht. Het gaat over geld, regels, praktische zaken en wat het voor de kinderen betekent. Aanmelden via het maatschappelijk werk van ut Huus.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://uthuus.nl/project/scheidingsinformatie-spreekuur/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Parentshouse Olst-Wijhe/Raalte",
+      "soort": "overig",
+      "omschrijving": "Tijdelijke, betaalbare woonplek in Raalte voor één van de ouders tijdens een scheiding of relatie-time-out, waar de kinderen ook regelmatig mogen verblijven. Aanmelden via het maatschappelijk werk van ut Huus.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://uthuus.nl/project/parentshouse-olst-wijhe-raalte/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Inloopspreekuur Capellenborg in Wijhe",
+      "soort": "informatiepunt",
+      "omschrijving": "Elke tweede dinsdag van de maand een inloopspreekuur op school voor leerlingen, ouders en docenten, met jeugdverpleegkundigen van de GGD. Over opvoeding, ontwikkeling, pesten, slapen of schoolverzuim.",
+      "themas": [
+        "opvoeden",
+        "school"
+      ],
+      "url": "https://www.olst-wijhe.nl/jongere-12-23/inloopspreekuur-capellenborg"
     }
   ],
   "directRegelen": [
@@ -375,7 +488,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Olst-Wijhe: Centrum voor Jeugd en Gezin en Toegangsteam Jeugd",
@@ -506,6 +619,66 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Evenmens Olst-Wijhe",
+        "url": "https://evenmens.nl/werkgebied/olst-wijhe/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Evenmens: gezinsvrijwilligers",
+        "url": "https://evenmens.nl/dienst/hulp-aan-gezinnen/gezinvrijwilligers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Evenmens: ondersteuning jonge mantelzorgers",
+        "url": "https://evenmens.nl/dienst/ondersteuning-jonge-mantelzorgers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Olst-Wijhe: Pluisje in de wind",
+        "url": "https://www.olst-wijhe.nl/kind-4-12/pluisje-in-de-wind",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Olst-Wijhe: KOPP voor jou 8-12 jr",
+        "url": "https://www.olst-wijhe.nl/kind-4-12/kopp-voor-jou-8-12-jr",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Olst-Wijhe: Peuteravonden",
+        "url": "https://www.olst-wijhe.nl/kind-0-4/peuteravonden",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Olst-Wijhe: Ouders Inc.",
+        "url": "https://www.olst-wijhe.nl/kind-0-4/ouders-inc-een-gratis-online-cursus",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Olst-Wijhe: Inloopspreekuur Capellenborg",
+        "url": "https://www.olst-wijhe.nl/jongere-12-23/inloopspreekuur-capellenborg",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Olst-Wijhe: Tienerclub",
+        "url": "https://www.olst-wijhe.nl/kind-4-12/tienerclub",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "ut Huus: weerbaarheidstrainingen",
+        "url": "https://uthuus.nl/project/weerbaarheidstrainingen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "ut Huus: scheidingsinformatie spreekuur",
+        "url": "https://uthuus.nl/project/scheidingsinformatie-spreekuur/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "ut Huus: Parentshouse",
+        "url": "https://uthuus.nl/project/parentshouse-olst-wijhe-raalte/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Tekst van de Klachtenregeling gemeente Olst-Wijhe en een klachtenpagina op de gemeentesite niet gevonden. Cliëntervaring jeugd en doorlooptijden niet gevonden; regionale journalistiek beperkt doorzocht. Pgb-tarieven (bedragen) bewust niet overgenomen."

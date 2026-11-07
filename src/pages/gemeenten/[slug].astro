@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import AfdrukKnop from '../../components/AfdrukKnop.astro';
 import AfdrukKop from '../../components/AfdrukKop.astro';
 import Contact from '../../components/Contact.astro';
+import LokaalInitiatief from '../../components/LokaalInitiatief.astro';
 import SpoedNummers from '../../components/SpoedNummers.astro';
 import Sources from '../../components/Sources.astro';
 import Icon from '../../components/Icon.astro';
@@ -25,6 +26,19 @@ const postadres = registerVan(d.cbsCode)?.postadres;
 // Defensief: na een schemawijziging kan een draaiende dev-server nog oude data serveren.
 const directRegelen = d.directRegelen ?? [];
 const lokaleInitiatieven = d.lokaleInitiatieven ?? [];
+/* Lokale steun: bij meer dan zes initiatieven (eigen vuistregel, 06-11: daaronder blijft de sectie kort) staat wat voor elk gezin is
+   open als kaart, en de rest per situatie ingeklapt; een initiatief bij meer situaties staat in elke groep. Wat bij geen situatie hoort,
+   staat onder "Overige steun". Op papier staan alle groepen open, met hun titel (afdrukken.css). */
+const LOKAAL_INKLAPPEN_VANAF = 6;
+const situatieTitel = new Map((await getCollection('situaties')).map((s) => [s.id, s.data.titel]));
+const lokaalIngeklapt = lokaleInitiatieven.length > LOKAAL_INKLAPPEN_VANAF;
+const lokaalIedereen = lokaleInitiatieven.filter((i) => i.voorIedereen);
+const bijSituatie = (i: (typeof lokaleInitiatieven)[number]) => (i.situaties ?? []).filter((s) => situatieTitel.has(s));
+const lokaalGroepen = [...new Set(lokaleInitiatieven.flatMap(bijSituatie))]
+  .map((s) => ({ titel: situatieTitel.get(s)!, lijst: lokaleInitiatieven.filter((i) => bijSituatie(i).includes(s)) }))
+  .sort((a, b) => a.titel.localeCompare(b.titel, 'nl'));
+const lokaalOverig = lokaleInitiatieven.filter((i) => !i.voorIedereen && bijSituatie(i).length === 0);
+if (lokaalOverig.length) lokaalGroepen.push({ titel: 'Overige steun', lijst: lokaalOverig });
 const categorieen = d.aanbod.categorieen ?? [];
 const secties = [
   { id: 'toegang', n: 1, t: 'Hoe krijg ik hulp?' },
@@ -365,23 +379,39 @@ const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
         </h2>
         {lokaleInitiatieven.length === 0 ? (
           <p class="empty">Nog geen lokale initiatieven opgenomen.</p>
-        ) : (
+        ) : !lokaalIngeklapt ? (
           <div class="grid">
             {lokaleInitiatieven.map((i) => (
-              <div class="card">
-                <span class="badge">{i.soort}</span>
-                <h3 style="margin-top:.6rem">{i.naam}</h3>
-                <p>{i.omschrijving}</p>
-                {(i.url || i.contact) && (
-                  <Contact
-                    contact={{ ...i.contact, naam: i.contact?.naam ?? i.naam, url: i.contact?.url ?? i.url }}
-                    zonder={!i.contact?.naam || i.contact.naam === i.naam ? ['naam'] : []}
-                    class="kaal org-voet"
-                  />
-                )}
-              </div>
+              <LokaalInitiatief i={i} vorm="kaart" />
             ))}
           </div>
+        ) : (
+          <>
+            {lokaalIedereen.length > 0 && (
+              <div data-lokaal-iedereen>
+                <h3>Voor elk gezin</h3>
+                <div class="grid">
+                  {lokaalIedereen.map((i) => (
+                    <LokaalInitiatief i={i} vorm="kaart" kop="h4" />
+                  ))}
+                </div>
+              </div>
+            )}
+            <h3 class="lokaal-situaties-kop">Bij een bepaalde situatie</h3>
+            <p class="meta">Groepen, trainingen en lotgenoten.</p>
+            {lokaalGroepen.map((g) => (
+              <details class="inklapper lokaal-groep" data-op-papier-open>
+                <summary>
+                  {g.titel} ({g.lijst.length})
+                </summary>
+                <ul class="lokale-steun">
+                  {g.lijst.map((i) => (
+                    <LokaalInitiatief i={i} vorm="regel" />
+                  ))}
+                </ul>
+              </details>
+            ))}
+          </>
         )}
         <p class="meta" style="margin-top:1.25rem">
           Zie ook de <a href={`${base}/organisaties/`}>landelijke organisaties</a>.

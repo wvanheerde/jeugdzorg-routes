@@ -269,6 +269,95 @@
       ],
       "url": "https://www.passenderwijs.nl/ouder-en-jeugdsteunpunt/",
       "verbergen": true
+    },
+    {
+      "naam": "Handjehelpen",
+      "soort": "vrijwilligers",
+      "omschrijving": "Vrijwilligers van Handjehelpen worden maatje van kinderen en jongeren met een beperking, chronische ziekte of gedrag dat extra aandacht vraagt. Ze zijn er ook voor ouders die veel zorgen. Gratis, zonder indicatie; aanmelden via de website.",
+      "themas": [
+        "beperking",
+        "langdurig ziek",
+        "gedragsproblemen",
+        "gezin",
+        "verlichting",
+        "respijtzorg"
+      ],
+      "url": "https://www.handjehelpen.nl/hulp-nodig",
+      "contact": {
+        "naam": "Handjehelpen",
+        "telefoon": "030 263 2950",
+        "email": "info@handjehelpen.nl"
+      },
+      "situaties": [
+        "langdurig-ziek",
+        "verstandelijke-beperking",
+        "gedragsproblemen",
+        "mantelzorg"
+      ]
+    },
+    {
+      "naam": "Webinars voor ouders van GGD regio Utrecht",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinars over opvoeden, bijvoorbeeld over positief opvoeden, pubers, angst, slapen, zindelijkheid en schermgebruik. Veel webinars kunt u ook terugkijken. De jeugdgezondheidszorg geeft ze, ook voor ouders in Woerden.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggdru.nl/mijnkind/webinars/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Ouder Gespreksgroep van Autisme Woerden",
+      "soort": "oudergroep",
+      "omschrijving": "Gespreksgroep voor ouders van een kind met autisme, of met een vermoeden daarvan. U wisselt ervaringen en tips uit met andere ouders. Gratis; aanmelden via het contactformulier van Autisme Woerden.",
+      "themas": [
+        "autisme",
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://autismewoerden.nl/volwassenen/ontmoeting/ouder-gespreksgroep/",
+      "situaties": [
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Brusjesgroep van Autisme Woerden",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 9 tot en met 12 jaar met een broer of zus met autisme. Ze praten, spelen en ontmoeten andere brusjes. Gratis; Autisme Woerden organiseert de groep samen met Kempie.",
+      "themas": [
+        "autisme",
+        "brusjes",
+        "mantelzorg"
+      ],
+      "url": "https://autismewoerden.nl/jongeren/activiteiten/brusjesgroep/",
+      "situaties": [
+        "mantelzorg",
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Soosjaal, jongerensoos van Autisme Woerden",
+      "soort": "overig",
+      "omschrijving": "Maandelijkse soos voor jongeren van 13 tot en met 24 jaar met autisme. Ze ontmoeten elkaar, doen spelletjes en maken muziek in een veilige omgeving.",
+      "themas": [
+        "autisme",
+        "jongeren"
+      ],
+      "url": "https://autismewoerden.nl/jongeren/ontmoeting/soosjaal/",
+      "situaties": [
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Rots en Water-training voor kinderen (groep 5 t/m 8)",
+      "soort": "overig",
+      "omschrijving": "Training van Kwadraad in Woerden voor kinderen uit groep 5 tot en met 8 om meer zelfvertrouwen te krijgen en voor zichzelf op te komen. De training wordt een paar keer per jaar gegeven; kijk in de activiteitenkalender.",
+      "themas": [
+        "weerbaarheid",
+        "zelfvertrouwen",
+        "kinderen"
+      ],
+      "url": "https://www.kwadraad.nl/kalender/"
     }
   ],
   "directRegelen": [
@@ -479,7 +568,7 @@
     "laatstBijgewerkt": "2026-10-11"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "WoerdenWijzer: Jeugd en gezin",
@@ -620,6 +709,41 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Handjehelpen - Hulp nodig",
+        "url": "https://www.handjehelpen.nl/hulp-nodig",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD regio Utrecht - Webinars voor ouders",
+        "url": "https://ggdru.nl/mijnkind/webinars/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Autisme Woerden - Ouder Gespreksgroep",
+        "url": "https://autismewoerden.nl/volwassenen/ontmoeting/ouder-gespreksgroep/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Autisme Woerden - Brusjesgroep",
+        "url": "https://autismewoerden.nl/jongeren/activiteiten/brusjesgroep/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Autisme Woerden - Soosjaal",
+        "url": "https://autismewoerden.nl/jongeren/ontmoeting/soosjaal/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "WoerdenWijzer - Autisme Woerden",
+        "url": "https://www.woerdenwijzer.nl/Organisaties/Autisme_Woerden",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kwadraad - Activiteitenkalender",
+        "url": "https://www.kwadraad.nl/kalender/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Raadsinformatie (gemeenteraad.woerden.nl) zit achter bot-controle; raadsbrieven, monitor sociaal domein en cliëntervaringsonderzoek daardoor niet doorzocht. Regionale journalistiek, inspectie en rekenkamer niet gevonden of niet doorzocht. Publicatiedatum jaarstukken en begroting staat niet op de site; maanden in de signalen zijn bij benadering."

@@ -275,7 +275,7 @@
     },
     {
       "naam": "Brussengroep (MEE de Meent Groep)",
-      "soort": "oudergroep",
+      "soort": "overig",
       "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met een broer of zus met een beperking, aangeboden in Helmond.",
       "themas": [
         "brusjes",
@@ -314,6 +314,147 @@
         "telefoon": "0492 550 115",
         "email": "info@gehandicaptenoverleghelmond.nl"
       }
+    },
+    {
+      "naam": "Workshops Positief opvoeden Helmond",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis workshops van de GGD voor ouders in Helmond met kinderen van 1 tot 12 jaar, over alledaagse opvoedsituaties zoals slapen, luisteren en ruzie. U kiest zelf welke onderwerpen bij uw gezin passen.",
+      "themas": [
+        "opvoeden",
+        "gedrag"
+      ],
+      "url": "https://www.ggdbzo.nl/cursus/positief-opvoeden-workshops-helmond/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Triple P groep Positief opvoeden",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis training van de Sociale Teams Helmond voor ouders van kinderen van 0 tot en met 12 jaar die vastlopen in de opvoeding, bijvoorbeeld bij slapen, driftbuien of niet naar school willen. U leert samen met andere ouders positief opvoeden.",
+      "themas": [
+        "opvoeden",
+        "gedrag"
+      ],
+      "url": "https://www.socialeteamshelmond.nl/voor-inwoners/groepen-en-trainingen",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Cursus Ouders van NU!",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD in Helmond voor aanstaande en prille ouders over uw nieuwe rol als ouder, uw eigen opvoeding en de rolverdeling in het gezin.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.ggdbzo.nl/cursus/ouders-van-nu/"
+    },
+    {
+      "naam": "Webinar Pesten (terugkijken)",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD voor ouders van kinderen vanaf de bovenbouw over hoe pesten werkt en wat u als ouder kunt doen. U kunt het terugkijken.",
+      "themas": [
+        "pesten"
+      ],
+      "url": "https://www.ggdbzo.nl/cursus/webinar-pesten/",
+      "situaties": [
+        "gepest"
+      ]
+    },
+    {
+      "naam": "ScheidingsATLAS",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis training van de Sociale Teams Helmond voor gescheiden ouders in Helmond, ook als de scheiding ingewikkeld is. U leert hoe u ouderschap vormgeeft, praat met de andere ouder en uw kinderen helpt.",
+      "themas": [
+        "scheiding"
+      ],
+      "url": "https://www.socialeteamshelmond.nl/evenementen/events/scheidingsatlas",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Begeleide omgangsregeling en scheidingsbuddy (Humanitas Helmond)",
+      "soort": "vrijwilligers",
+      "omschrijving": "Vrijwilligers helpen ouders na een scheiding bij afspraken over omgang met hun kind. Een scheidingsbuddy steunt één ouder tijdens en na de scheiding.",
+      "themas": [
+        "scheiding"
+      ],
+      "url": "https://www.humanitas.nl/afdeling/helmond/activiteiten/humanitas-bor-helmond/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Vingers uit je oren",
+      "soort": "overig",
+      "omschrijving": "Gratis training voor kinderen van groep 4 tot en met 8 die thuis veel ruzie meemaken. Zij leren met creatieve werkvormen hun gevoelens te uiten en weerbaar te zijn. Van de Sociale Teams Helmond en LEVgroep.",
+      "themas": [
+        "onveilig",
+        "kinderen"
+      ],
+      "url": "https://www.socialeteamshelmond.nl/voor-inwoners/groepen-en-trainingen",
+      "situaties": [
+        "onveilig-thuis"
+      ]
+    },
+    {
+      "naam": "Piep zei de muis",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van de Sociale Teams Helmond voor kinderen van 5 tot en met 8 jaar van ouders met psychische problemen of een verslaving. De ouders volgen ook een eigen groep.",
+      "themas": [
+        "psychisch",
+        "verslaving"
+      ],
+      "url": "https://www.socialeteamshelmond.nl/evenementen/events/piep-zei-de-muis"
+    },
+    {
+      "naam": "Oudercursus autisme (MEE de Meent Groep)",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus voor ouders van kinderen van 4 tot 18 jaar met autisme, samen met andere ouders. U leert hoe autisme werkt en hoe u uw kind kunt begrijpen. Er is nog geen nieuwe startdatum bekend.",
+      "themas": [
+        "autisme"
+      ],
+      "url": "https://www.meedemeentgroep.nl/clienten/cursussen-en-groepen/cursus-oudercursus-autisme/in-gemeente-helmond",
+      "situaties": [
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Woensdagclub",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van de Sociale Teams Helmond voor kinderen van 6 tot en met 12 jaar met autisme die sociaal contact lastig vinden. Er is op dit moment een wachtlijst.",
+      "themas": [
+        "autisme",
+        "kinderen"
+      ],
+      "url": "https://www.socialeteamshelmond.nl/evenementen/events/woensdagclub",
+      "situaties": [
+        "autisme"
+      ]
+    },
+    {
+      "naam": "CRA Familietraining (CRAFT)",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis training van Novadic-Kentron en de Sociale Teams Helmond voor ouders, partners en familie van iemand met een verslaving. U leert grenzen stellen, beter communiceren en voor uzelf zorgen.",
+      "themas": [
+        "verslaving"
+      ],
+      "url": "https://www.socialeteamshelmond.nl/evenementen/events/cra-familietraining",
+      "situaties": [
+        "verslaving-en-gamen"
+      ]
+    },
+    {
+      "naam": "Oudercursus Help, mijn kind kan niet zonder",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis online cursus van Novadic-Kentron voor ouders van een kind van 12 tot 23 jaar dat te veel drinkt, gokt, gamet of drugs gebruikt. Vijf bijeenkomsten met andere ouders, met een aparte cursus over gamen.",
+      "themas": [
+        "verslaving",
+        "gamen"
+      ],
+      "url": "https://www.novadic-kentron.nl/voor-naasten/ik-wil-hulp/oudercursus-help-mijn-kind-kan-niet-zonder/",
+      "situaties": [
+        "verslaving-en-gamen"
+      ]
     }
   ],
   "directRegelen": [
@@ -565,7 +706,7 @@
     }
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Helmond - Zorg en ondersteuning",
@@ -796,6 +937,71 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "GGD Brabant-Zuidoost: Workshops Positief Opvoeden Helmond",
+        "url": "https://www.ggdbzo.nl/cursus/positief-opvoeden-workshops-helmond/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Brabant-Zuidoost: Ouders van NU!",
+        "url": "https://www.ggdbzo.nl/cursus/ouders-van-nu/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Brabant-Zuidoost: Webinar Pesten",
+        "url": "https://www.ggdbzo.nl/cursus/webinar-pesten/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociale Teams Helmond: Groepen en trainingen",
+        "url": "https://www.socialeteamshelmond.nl/voor-inwoners/groepen-en-trainingen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociale Teams Helmond: Triple P groep",
+        "url": "https://www.socialeteamshelmond.nl/evenementen/events/triple-p-groep-positief-opvoeden",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociale Teams Helmond: ScheidingsATLAS",
+        "url": "https://www.socialeteamshelmond.nl/evenementen/events/scheidingsatlas",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociale Teams Helmond: Vingers uit je oren",
+        "url": "https://www.socialeteamshelmond.nl/evenementen/events/vingers-uit-je-oren",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociale Teams Helmond: Piep zei de muis",
+        "url": "https://www.socialeteamshelmond.nl/evenementen/events/piep-zei-de-muis",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociale Teams Helmond: Woensdagclub",
+        "url": "https://www.socialeteamshelmond.nl/evenementen/events/woensdagclub",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociale Teams Helmond: CRA Familietraining",
+        "url": "https://www.socialeteamshelmond.nl/evenementen/events/cra-familietraining",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "MEE de Meent Groep: Oudercursus autisme Helmond",
+        "url": "https://www.meedemeentgroep.nl/clienten/cursussen-en-groepen/cursus-oudercursus-autisme/in-gemeente-helmond",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Humanitas Helmond: Begeleide omgangsregeling",
+        "url": "https://www.humanitas.nl/afdeling/helmond/activiteiten/humanitas-bor-helmond/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Novadic-Kentron: Oudercursus Help, mijn kind kan niet zonder",
+        "url": "https://www.novadic-kentron.nl/voor-naasten/ik-wil-hulp/oudercursus-help-mijn-kind-kan-niet-zonder/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Jaarverantwoording 2025 van de gemeente bevat geen wachttijden of cliëntervaring jeugd; de STH-verantwoording over 2025 (na het zomerreces 2026) is nog niet gevonden. Geen gemeentelijk cliëntervaringsonderzoek Jeugd gevonden; de cijfers komen uit de Ervaringswijzer van STH. Klachtenregeling-pdf van STH en een pgb-aanvraagformulier niet gevonden."

@@ -229,6 +229,80 @@
       ],
       "url": "https://www.swvbrabantsewal.nl/ouder-en-jeugdsteunpunt/",
       "verbergen": true
+    },
+    {
+      "naam": "Ontspannen opvoeden: training voor ouder en kind",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis training van Team Jeugd voor ouders met kinderen van 6 tot en met 12 jaar. Ouders en kinderen volgen de training apart van elkaar, om de balans en verbinding in het gezin te versterken. De gemeente betaalt.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.woensdrecht.nl/opvoeden-en-opgroeien",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Peuters opvoeden: gratis peutercursus",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus van de jeugdgezondheidszorg (TWB) voor ouders van peuters van 2 tot 4 jaar, over driftbuien, eten, luisteren en grenzen. Gratis, in een kleine groep.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://twb.nl/kind-tussen-1-en-4-jaar/peuters-opvoeden/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Online training voor gescheiden ouders (Villa Pinedo)",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis online training voor ouders die gaan scheiden of net gescheiden zijn, over hoe uw kind de scheiding beleeft. De gemeente betaalt, via onze partner Villa Pinedo.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://www.woensdrecht.nl/relatieproblemenscheiding",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Online buddy voor jongeren met gescheiden ouders (Villa Pinedo)",
+      "soort": "overig",
+      "omschrijving": "Jongeren met gescheiden ouders helpen andere jongeren, online. Onderdeel van het gratis aanbod bij scheiding dat de gemeente biedt.",
+      "themas": [
+        "scheiding"
+      ],
+      "url": "https://www.villapinedo.nl/ik-wil-een-buddy",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Rouwgroepen voor kinderen en jongeren (WijZijn)",
+      "soort": "overig",
+      "omschrijving": "Gespreksgroepen voor kinderen en jongeren die een familielid verloren hebben, van Rouwbegeleiding West-Brabant & Tholen (WijZijn). De groepen komen samen in Roosendaal en Bergen op Zoom; ook voor inwoners van Woensdrecht.",
+      "themas": [
+        "rouw"
+      ],
+      "url": "https://www.wijzijn.nl/diensten/rouwbegeleiding",
+      "situaties": [
+        "rouw"
+      ]
+    },
+    {
+      "naam": "KOPP/KOV-groep: jongeren met een ouder met psychische of verslavingsproblemen (GGZ Westelijk Noord-Brabant)",
+      "soort": "overig",
+      "omschrijving": "Gratis groep voor kinderen en jongeren van 8 tot 18 jaar met een ouder die psychische problemen of een verslaving heeft. Zonder verwijzing van de huisarts; u kunt uw kind zelf aanmelden.",
+      "themas": [
+        "psychisch",
+        "verslaving"
+      ],
+      "url": "https://www.ggzwnb.nl/ons-zorgaanbod/jeugdpreventie",
+      "contact": {
+        "naam": "Jeugdpreventie GGZ Westelijk Noord-Brabant",
+        "telefoon": "0164 28 97 25",
+        "email": "jeugdpreventie@ggzwnb.nl"
+      }
     }
   ],
   "directRegelen": [
@@ -499,7 +573,7 @@
     "laatstBijgewerkt": "2026-10-13"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Woensdrecht: Jeugdhulp",
@@ -670,6 +744,46 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Gemeente Woensdrecht: Gratis trainingen (Opvoeden en opgroeien, flyer Ontspannen opvoeden)",
+        "url": "https://www.woensdrecht.nl/opvoeden-en-opgroeien",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Woensdrecht: Relatieproblemen/scheiding",
+        "url": "https://www.woensdrecht.nl/relatieproblemenscheiding",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Woensdrecht: Sociale kaart Hoogerheide (opvoeden en je goed voelen)",
+        "url": "https://www.woensdrecht.nl/sociale-kaart-hoogerheide-dagelijks-leven",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "TWB: Peuters opvoeden",
+        "url": "https://twb.nl/kind-tussen-1-en-4-jaar/peuters-opvoeden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "WijZijn: Rouwbegeleiding",
+        "url": "https://www.wijzijn.nl/diensten/rouwbegeleiding",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGZ WNB: Jeugdpreventie",
+        "url": "https://www.ggzwnb.nl/ons-zorgaanbod/jeugdpreventie",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Villa Pinedo: ouders",
+        "url": "https://www.villapinedo.nl/ouders/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "BWI Woensdrecht: Jeugd & Jongeren",
+        "url": "https://bwiwoensdrecht.nl/dienst/jeugd-jongeren/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Doorlooptijden toegang en cliëntervaringsonderzoek jeugd niet gevonden (alleen Wmo-onderzoek 2025). Rekenkamerbrief klachtbehandeling 2024 en jaarverslag Klachtencommissie Jeugd 2023 niet gelezen. Regionale journalistiek beperkt doorzocht (WebSearch-limiet)."

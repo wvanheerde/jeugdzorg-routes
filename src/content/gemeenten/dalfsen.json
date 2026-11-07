@@ -25,7 +25,7 @@
           },
           {
             "naam": "Informatiepunt Dalfsen",
-            "telefoon": "0529 79 30 13",
+            "telefoon": "0529 48 21 21",
             "email": "info@informatiepuntdalfsen.nl",
             "url": "https://www.informatiepuntdalfsen.nl/contact",
             "openingstijden": "Telefonisch werkdagen 10.00–12.00 uur"
@@ -206,6 +206,112 @@
       ],
       "url": "https://www.informatiepuntdalfsen.nl/",
       "verbergen": true
+    },
+    {
+      "naam": "Home-Start Dalfsen",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een getrainde vrijwilliger met opvoedervaring komt een dagdeel per week bij u thuis voor een luisterend oor en praktische hulp. Voor gezinnen met kinderen van 0 tot 18 jaar, ook tijdens de zwangerschap. Gratis, zonder verwijzing; georganiseerd door Stichting De Kern.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.home-start.nl/dalfsen/home",
+      "voorIedereen": true,
+      "contact": {
+        "naam": "Stichting De Kern (receptie, vraag naar Home-Start)",
+        "telefoon": "038 456 97 00"
+      }
+    },
+    {
+      "naam": "Steunouder Dalfsen",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een steunouder is een vrijwilliger die één of twee dagdelen per week een kind opvangt, zodat ouders even tijd voor zichzelf hebben. Voor gezinnen die steun kunnen gebruiken en niet altijd op hun eigen netwerk kunnen terugvallen. Actief in Dalfsen, Nieuwleusen, Lemelerveld, Hoonhorst, Oudleusen en Ankum, via De Kern en Saam Welzijn.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://steunouder.nl/dalfsen/",
+      "voorIedereen": true,
+      "contact": {
+        "naam": "Steunouder Dalfsen",
+        "email": "dalfsen@steunouder.nl"
+      }
+    },
+    {
+      "naam": "KIES-groep Dalfsen",
+      "soort": "overig",
+      "omschrijving": "Spel- en praatgroep voor kinderen van 7 tot en met 12 jaar van wie de ouders gaan scheiden of gescheiden zijn. Acht bijeenkomsten met andere kinderen, en bijeenkomsten voor ouders. Gratis, van De Kern en Saam Welzijn.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.stdekern.nl/groepswerk/kies-kind-een-scheiding-1",
+      "situaties": [
+        "scheiding"
+      ],
+      "contact": {
+        "naam": "De Kern",
+        "telefoon": "088 478 06 00"
+      }
+    },
+    {
+      "naam": "Begeleiding voor kinderen bij een scheiding (1-op-1)",
+      "soort": "overig",
+      "omschrijving": "Begeleiding op maat voor een kind dat te maken heeft met de scheiding van de ouders, als een groep niet past. Aanmelden kan bij Saam Welzijn.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.informatiepuntdalfsen.nl/kinderen-van-gescheiden-ouders",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Step Up! weerbaarheidstraining",
+      "soort": "overig",
+      "omschrijving": "Training voor kinderen uit groep 7 en 8 die verlegen zijn, moeite hebben met vriendjes maken, snel boos worden of gepest worden. Acht bijeenkomsten in een kleine groep, met veel oefenen. Van De Kern.",
+      "themas": [
+        "pesten",
+        "sociale vaardigheden"
+      ],
+      "url": "https://www.stdekern.nl/groepswerk/step-0",
+      "situaties": [
+        "gepest"
+      ],
+      "contact": {
+        "naam": "De Kern",
+        "telefoon": "088 478 06 00"
+      }
+    },
+    {
+      "naam": "Weerbaarheidstraining van Saam Welzijn",
+      "soort": "overig",
+      "omschrijving": "Training voor kinderen die moeilijk voor zichzelf opkomen of hun grenzen aangeven. Kleine groepjes, onder schooltijd, gegeven door jongerenwerkers van Saam Welzijn in Dalfsen en Nieuwleusen.",
+      "themas": [
+        "pesten",
+        "sociale vaardigheden"
+      ],
+      "url": "https://saamwelzijn.nl/dienstenaanbod/weerbaarheidstraining/",
+      "situaties": [
+        "gepest"
+      ],
+      "contact": {
+        "naam": "Saam Welzijn",
+        "telefoon": "0529 79 30 13",
+        "openingstijden": "Maandag tot en met vrijdag 9.00 tot 12.00 uur"
+      }
+    },
+    {
+      "naam": "Webinars voor ouders over opvoeden",
+      "soort": "informatiepunt",
+      "omschrijving": "Online avonden van de jeugdgezondheidszorg (GGD IJsselland) over opvoeden, bijvoorbeeld over pubers en positief opvoeden. Eerdere webinars kunt u terugkijken.",
+      "themas": [
+        "opvoeden",
+        "puber"
+      ],
+      "url": "https://www.ggdijsselland.nl/home/mijn-kind/webinars/",
+      "voorIedereen": true
     }
   ],
   "directRegelen": [
@@ -384,7 +490,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Dalfsen: Jeugdhulp",
@@ -530,6 +636,56 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Home-Start Dalfsen",
+        "url": "https://www.home-start.nl/dalfsen/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Steunouder Dalfsen",
+        "url": "https://steunouder.nl/dalfsen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Informatiepunt Dalfsen: Kinderen van gescheiden ouders",
+        "url": "https://www.informatiepuntdalfsen.nl/kinderen-van-gescheiden-ouders",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Informatiepunt Dalfsen: Meer zelfvertrouwen voor mijn kind",
+        "url": "https://www.informatiepuntdalfsen.nl/meer-zelfvertrouwen-voor-mijn-kind",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "De Kern: KIES kind in een scheiding",
+        "url": "https://www.stdekern.nl/groepswerk/kies-kind-een-scheiding-1",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "De Kern: Step Up!",
+        "url": "https://www.stdekern.nl/groepswerk/step-0",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "De Kern in Dalfsen",
+        "url": "https://www.stdekern.nl/gemeentes/dalfsen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Saam Welzijn: Weerbaarheidstraining",
+        "url": "https://saamwelzijn.nl/dienstenaanbod/weerbaarheidstraining/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Evenmens: werkgebied Dalfsen",
+        "url": "https://evenmens.nl/werkgebied/evenmens-dalfsen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD IJsselland: Webinars",
+        "url": "https://www.ggdijsselland.nl/home/mijn-kind/webinars/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Jaarstukken 2025 en begroting 2027 niet gelezen (certificaatfout; ris.dalfsen.nl achter Anubis), cijfers uit het cliëntervaringsonderzoek over 2024 dus niet bekend. Beschikbaarheidswijzer: gemeentelijst in de serverrespons leeg, dekking van Dalfsen niet vastgesteld. E-mailadres steunpunt basisonderwijs en regionale journalistiek niet gevonden."

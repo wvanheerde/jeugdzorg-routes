@@ -196,12 +196,205 @@
     {
       "naam": "Regionaal trainingscentrum",
       "soort": "overig",
-      "omschrijving": "Gratis trainingen, spel- en praatgroepen en lotgenotencontact voor kinderen, jongeren en ouders. Soms is een verwijzing van school of Wegwijs+ nodig.",
+      "omschrijving": "Gratis trainingen, spel- en praatgroepen en lotgenotencontact voor kinderen, jongeren en ouders. Voor inwoners van Vught geldt nu tijdelijk een deelnamestop; vraag bij het trainingscentrum of u kunt meedoen.",
       "themas": [
         "opvoeden",
         "gezin"
       ],
       "url": "https://www.regionaaltrainingscentrum.nl/"
+    },
+    {
+      "naam": "Home-Start 's-Hertogenbosch",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vrijwilliger komt bij u thuis en helpt als u het even zwaar hebt met uw gezin. Gratis, voor gezinnen met kinderen. Home-Start 's-Hertogenbosch werkt ook in Vught.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.home-start.nl/s-hertogenbosch/home",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Buurtgezinnen Vught",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een gezin uit de buurt biedt extra steun, aandacht en afleiding voor kinderen en ontlast ouders. Voor gezinnen in Vught die steun kunnen gebruiken.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/brabant/vught/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Brussengroep 8-12 (Ypse)",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met een broer of zus met een lichamelijke beperking of psychische problemen. In zes bijeenkomsten delen kinderen ervaringen en leren ze omgaan met het gedrag van hun broer of zus. Gratis, met een informatiebijeenkomst voor ouders.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.ypse.nl/trainingen/brussengroep-8-12/",
+      "situaties": [
+        "mantelzorg"
+      ]
+    },
+    {
+      "naam": "Webinarreeks: Hoe overleeft mijn kind de puberteit? En ik?",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinarreeks van de GGD en andere organisaties over het puberbrein, alcohol en drugs en andere thema's. Terug te kijken wanneer het u uitkomt.",
+      "themas": [
+        "opvoeden",
+        "jeugd"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/hoe-overleeft-mijn-kind-de-puberteit-en-ik/"
+    },
+    {
+      "naam": "Webinar: Mijn puber heeft (g)een ruggengraat, wat nu?",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD over hoe u uw puber helpt om sterk te staan tegenover stress, prestatiedruk en tegenslag. Online terug te kijken.",
+      "themas": [
+        "opvoeden",
+        "jeugd"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/mijn-puber-heeft-geen-ruggengraat-wat-nu/"
+    },
+    {
+      "naam": "Webinar: Stress en prestatiedruk bij je kind",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD over wat stress is en hoe u uw kind helpt er gezond mee om te gaan. Online terug te kijken.",
+      "themas": [
+        "opvoeden",
+        "jeugd"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/stress-en-prestatiedruk-bij-je-kind-hoe-ondersteun-je-als-ouder-2/"
+    },
+    {
+      "naam": "Webinar: Drugs en pubers",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD met een medewerker van de verslavingszorg over drugs, snus en alcohol bij pubers en hoe u het gesprek erover aangaat. Online terug te kijken.",
+      "themas": [
+        "opvoeden",
+        "jeugd"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/drugs-en-pubers-wat-kan-je-ermee/"
+    },
+    {
+      "naam": "Webinar: Zindelijk worden, hoe doe je dat?",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD over de stappen naar zindelijkheid en tips om uw kind te helpen. Online terug te kijken.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/zindelijk-worden-hoe-doe-je-dat/",
+      "situaties": [
+        "zindelijkheid"
+      ]
+    },
+    {
+      "naam": "Minibrussen 6-8",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 6 tot 8 jaar met een broer of zus met een lichamelijke beperking of psychische problemen. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/minibrussen-6-8/",
+      "situaties": [
+        "mantelzorg"
+      ]
+    },
+    {
+      "naam": "Piep zei de Muis (KOPP/KOV, 5 tot 8 jaar)",
+      "soort": "overig",
+      "omschrijving": "Praatgroep voor kinderen van 5 tot 8 jaar met een ouder met psychische problemen of een verslaving. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/piep-zei-de-muis/"
+    },
+    {
+      "naam": "KOPP/KOV praatgroep 8-12",
+      "soort": "overig",
+      "omschrijving": "Praatgroep voor kinderen van 8 tot 12 jaar met een ouder met psychische problemen of een verslaving. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/kopp-doe-praatgroep-8-12/"
+    },
+    {
+      "naam": "KOPP/KOV jongerengroep 12-16 jaar",
+      "soort": "overig",
+      "omschrijving": "Groep voor jongeren van 12 tot 16 jaar met een ouder met psychische problemen of een verslaving. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/kopp-kov-jongerengroep-12-16-jaar/"
+    },
+    {
+      "naam": "Ik ben Ik - autisme",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met kenmerken van autisme. Ze leren zichzelf en autisme beter begrijpen. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/ik-ben-ik-autisme/",
+      "situaties": [
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Ik ben Ik - ADHD",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met ADHD of kenmerken ervan. Ze leren wat ADHD is en hoe ze er positief mee omgaan. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/ik-ben-ik-adhd/",
+      "situaties": [
+        "adhd"
+      ]
+    },
+    {
+      "naam": "ADHD: voorlichting voor opvoeders",
+      "soort": "oudergroep",
+      "omschrijving": "Bijeenkomsten voor ouders van een kind met ADHD of kenmerken ervan, met uitleg en tips voor thuis. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/psycho-educatie-ad-h-d-voor-opvoeder-s/",
+      "situaties": [
+        "adhd"
+      ]
+    },
+    {
+      "naam": "Alles kidzzz",
+      "soort": "overig",
+      "omschrijving": "Training voor kinderen van 9 tot 12 jaar met opstandig, impulsief of driftig gedrag, met ouders erbij. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/alles-kidzzz/",
+      "situaties": [
+        "gedragsproblemen"
+      ]
+    },
+    {
+      "naam": "Power Kidzzz",
+      "soort": "overig",
+      "omschrijving": "Training voor kinderen in de bovenbouw van de basisschool: omgaan met gevoelens, voor jezelf opkomen en samenwerken. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/power-kidzzz/"
+    },
+    {
+      "naam": "Rots en Water voor kinderen",
+      "soort": "overig",
+      "omschrijving": "Groepstraining voor kinderen van 6 tot 12 jaar met weinig controle over hun gedrag, met oefeningen voor weerbaarheid en sociale vaardigheden. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/rots-en-water/"
+    },
+    {
+      "naam": "Rots en Water voor gezinnen",
+      "soort": "overig",
+      "omschrijving": "Training voor gezinnen met kinderen van 8 tot 14 jaar die het lastig vinden met elkaar om te gaan: grenzen aangeven, onderhandelen en omgaan met boosheid. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/rots-en-water-voor-gezinnen/"
+    },
+    {
+      "naam": "Faalangstreductietraining",
+      "soort": "overig",
+      "omschrijving": "Training voor kinderen van 5 tot 12 jaar die spanning hebben voor toetsen, spreekbeurten of huiswerk. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/faalangstreductie-training/"
+    },
+    {
+      "naam": "Plezier op school",
+      "soort": "overig",
+      "omschrijving": "Training voor kinderen uit groep 7 en 8 die gepest worden of moeite hebben met vrienden maken, als voorbereiding op de middelbare school. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/plezier-op-school/",
+      "situaties": [
+        "gepest"
+      ]
+    },
+    {
+      "naam": "STARR",
+      "soort": "overig",
+      "omschrijving": "Training voor jongeren van 12 tot 16 jaar die veel piekeren of zich down voelen. Ze leren hoe gedachten hun gevoel beïnvloeden. Van Ypse, gratis.",
+      "url": "https://www.ypse.nl/trainingen/starr/",
+      "situaties": [
+        "angst-of-somberheid"
+      ]
     }
   ],
   "directRegelen": [
@@ -355,7 +548,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Vught: Wegwijs+ (jeugd en onderwijs)",
@@ -496,6 +689,46 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Home-Start 's-Hertogenbosch (werkgebied o.a. Vught)",
+        "url": "https://www.home-start.nl/s-hertogenbosch/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen Vught",
+        "url": "https://www.buurtgezinnen.nl/waar/brabant/vught/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ypse: Brussengroep 8-12",
+        "url": "https://www.ypse.nl/trainingen/brussengroep-8-12/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Regionaal Trainingscentrum: Over ons (Vught tijdelijke deelnamestop)",
+        "url": "https://www.regionaaltrainingscentrum.nl/over-ons",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Hoe overleeft mijn kind de puberteit?",
+        "url": "https://www.ggdhvb.nl/cursus/hoe-overleeft-mijn-kind-de-puberteit-en-ik/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Zindelijk worden",
+        "url": "https://www.ggdhvb.nl/cursus/zindelijk-worden-hoe-doe-je-dat/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Welzijn Vught: Jongeren en Mantelzorgers",
+        "url": "https://welzijnvught.nl/doelgroepen/mantelzorgers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ypse: trainingen (werkgebied noemt Vught)",
+        "url": "https://www.ypse.nl/trainingen/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Cliëntervaringsonderzoek jeugd en gemeten doorlooptijden toegang niet gevonden (alleen CEO Wmo 2025). Klachtenregeling van Wegwijs+ en ombudsman-aansluiting niet online gevonden. Datum van het overdrachtsdocument bij benadering; regionale journalistiek nauwelijks doorzocht."

@@ -228,6 +228,83 @@
       ],
       "url": "https://swv-go.nl/leerlingen-ouders/ouder-en-jeugdsteunpunt/",
       "verbergen": true
+    },
+    {
+      "naam": "Buurtgezinnen Veendam",
+      "soort": "vrijwilligers",
+      "omschrijving": "Vrijwilligers uit de buurt helpen gezinnen die steun kunnen gebruiken, bijvoorbeeld door een kind een paar uur per week op te vangen. U kunt zich aanmelden voor hulp, of zelf steungezin worden.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/groningen/veendam/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Kikkergroep (kinderen van 4 tot 7 jaar)",
+      "soort": "overig",
+      "omschrijving": "Training van Sociaal Werk Oldambt voor kinderen die ruzie of spanningen tussen hun ouders hebben meegemaakt. De training is ook voor kinderen uit Veendam. De groep komt 6 tot 7 keer bij elkaar. Ouders krijgen een eigen bijeenkomst.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.sociaalwerkoldambt.nl/kinderen/kindhulpverlening/",
+      "contact": {
+        "naam": "Sociaal Werk Oldambt",
+        "telefoon": "0597 421 833",
+        "email": "info@sociaalwerkoldambt.nl",
+        "openingstijden": "Telefonisch werkdagen 9.00–10.30 uur"
+      }
+    },
+    {
+      "naam": "Vingers in je oren (kinderen van 8 tot 12 jaar)",
+      "soort": "overig",
+      "omschrijving": "Training van Sociaal Werk Oldambt voor kinderen die ruzie of spanningen tussen hun ouders hebben meegemaakt. De training is ook voor kinderen uit Veendam. De groep komt 6 tot 7 keer bij elkaar. Ouders krijgen een eigen bijeenkomst.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.sociaalwerkoldambt.nl/kinderen/kindhulpverlening/",
+      "contact": {
+        "naam": "Sociaal Werk Oldambt",
+        "telefoon": "0597 421 833",
+        "email": "info@sociaalwerkoldambt.nl",
+        "openingstijden": "Telefonisch werkdagen 9.00–10.30 uur"
+      }
+    },
+    {
+      "naam": "Moedergroep (deBasis Veendam)",
+      "soort": "oudergroep",
+      "omschrijving": "Groep van deBasis Veendam voor moeders die hulp kunnen gebruiken, bijvoorbeeld omdat ze er alleen voor staan of een klein netwerk hebben. U deelt ervaringen en tips over opvoeding, relaties en regelingen met andere moeders.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.debasisveendam.nl/sociale-contacten/moedergroep/",
+      "contact": {
+        "naam": "deBasis Veendam",
+        "telefoon": "0598 698 114",
+        "email": "info@debasisveendam.nl"
+      }
+    },
+    {
+      "naam": "Jonge mantelzorgers (deBasis Veendam)",
+      "soort": "overig",
+      "omschrijving": "Voor jongeren die zorgen voor een gezinslid dat chronisch ziek is, een beperking of psychische problemen heeft. deBasis denkt mee over hoe ze de zorg kunnen volhouden en brengt ze in contact met lotgenoten.",
+      "themas": [
+        "mantelzorg",
+        "jongeren"
+      ],
+      "url": "https://www.debasisveendam.nl/jonge-mantelzorgers/",
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek"
+      ],
+      "contact": {
+        "naam": "deBasis Veendam",
+        "telefoon": "0598 698 114",
+        "email": "info@debasisveendam.nl"
+      }
     }
   ],
   "directRegelen": [
@@ -353,7 +430,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Veendam: Team jeugd",
@@ -524,6 +601,31 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Buurtgezinnen: Veendam",
+        "url": "https://www.buurtgezinnen.nl/waar/groningen/veendam/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Oldambt: Kindhulpverlening",
+        "url": "https://www.sociaalwerkoldambt.nl/kinderen/kindhulpverlening/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "deBasis Veendam: Moedergroep",
+        "url": "https://www.debasisveendam.nl/sociale-contacten/moedergroep/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "deBasis Veendam: Jonge mantelzorgers",
+        "url": "https://www.debasisveendam.nl/jonge-mantelzorgers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "deBasis Veendam: Trainingen",
+        "url": "https://www.debasisveendam.nl/trainingen/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Programmabegroting 2027 nog niet verschenen. Geen cliëntervaringsonderzoek jeugd (alleen Wmo) en geen gemeten doorlooptijden gevonden. E-mail en website van JEP (jepveendam.nl geeft bots een 403) en e-mailadres PO-steunpunt niet vastgesteld; regionale journalistiek niet doorzocht. Dyslexieroute uit de sites van OCRN (contract met alle Groningse gemeenten; aanmelding met formulier van school en ouders, OCRN screent het dossier) en Molendrift (provincie Groningen, 7 t/m 12 jaar, start voor 13e); geen gemeentelijke of RIGG-bron die de route beschrijft. Een oudere OCRN-tekst noemde een melding van school aan CJG/WIJ/sociaal team een week vooraf; niet meer op de site. Veendam: gemeentepagina JEP zegt dat u voor ernstige dyslexie (valt buiten JEP) contact opneemt met de bureaudienst van Team Jeugd; of Team Jeugd ook een besluit geeft, staat er niet."

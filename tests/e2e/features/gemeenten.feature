@@ -64,3 +64,18 @@ Functionaliteit: Gemeenten
     Gegeven ik open het overzicht voor "Ik wil hulp aanvragen" in "Utrecht" met de situatie "School loopt vast of kind zit thuis"
     Dan zie ik "Bel de gemeente op 14 030"
     En zie ik een link om "14030" te bellen
+
+  Scenario: Bij veel lokale steun staat wat voor elk gezin is open, de rest per situatie ingeklapt
+    Met tientallen groepen en trainingen werd de pagina te lang (Den Haag, 06-11). Een ouder zoekt op de eigen situatie; algemene steun
+    (Home-Start, Buurtgezinnen, een opvoedcafé) past bij bijna elk gezin en blijft in beeld.
+    Gegeven ik open de pagina van een gemeente met meer dan zes lokale initiatieven
+    Dan staan de initiatieven voor elk gezin als kaart onder "Voor elk gezin"
+    En staat elk ander initiatief in een ingeklapte groep onder "Bij een bepaalde situatie"
+    En noemt elke groep het aantal initiatieven erin
+    Als ik de eerste groep met lokale steun open
+    Dan zie ik de initiatieven in die groep
+
+  Scenario: Bij weinig lokale steun staan alle initiatieven als kaart
+    Gegeven ik open de pagina van een gemeente met hooguit zes lokale initiatieven
+    Dan staan alle lokale initiatieven als kaart
+    En zie ik de kop "Bij een bepaalde situatie" niet

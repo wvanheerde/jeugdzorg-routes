@@ -182,9 +182,9 @@
   },
   "lokaleInitiatieven": [
     {
-      "naam": "Centrum voor Jeugd en Gezin (CJG) Meierijstad",
+      "naam": "Opvoedadvies en cursussen in Meierijstad",
       "soort": "informatiepunt",
-      "omschrijving": "Advies, cursussen en trainingen over opvoeden en opgroeien, voor 0 tot 23 jaar. Ook op school en op het consultatiebureau. Gratis en op verzoek anoniem.",
+      "omschrijving": "Advies, cursussen en trainingen over opvoeden en opgroeien, voor 0 tot 23 jaar, van het CJG. Ook op school en op het consultatiebureau. Gratis en op verzoek anoniem.",
       "themas": [
         "opvoeden",
         "gezin"
@@ -216,6 +216,205 @@
       ],
       "url": "https://www.cjgmeierijstad.nl/hulp-advies/steunouder",
       "voorIedereen": true
+    },
+    {
+      "naam": "Home-Start 's-Hertogenbosch (ook voor Meierijstad)",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vrijwilliger komt bij u thuis en helpt een gezin met kinderen dat steun kan gebruiken, bijvoorbeeld als het even te veel wordt. Gratis. Voor Meierijstad is toestemming van de gemeente nodig; de coördinator legt uit hoe.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.home-start.nl/s-hertogenbosch/home",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Omgaan met je puber",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus van 4 bijeenkomsten voor ouders van een (beginnende) puber, met praktische handvatten. Van het CJG, gratis. Aanmelden via het CJG.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://sociaalwerkmeierijstad.nl/omgaan-met-je-puber/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Peuter in zicht",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus van twee avonden voor ouders van peuters, met tips voor lastig gedrag zoals driftbuien. Van het CJG en de GGD, gratis.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.cjgmeierijstad.nl/evenementen/cursus/cursus-groepen-oudersverzorgers",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Training KIES gescheiden opvoeden voor ouders",
+      "soort": "oudergroep",
+      "omschrijving": "Training van 4 bijeenkomsten voor ouders over opvoeden na een scheiding, samen met andere ouders. Van het CJG, gratis.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://sociaalwerkmeierijstad.nl/training-kies-gescheiden-opvoeden-voor-ouders/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Oudergroep autisme",
+      "soort": "oudergroep",
+      "omschrijving": "Groep voor ouders van een kind met autisme, na een informatiebijeenkomst over autisme. Van het CJG. Aanmelden via het CJG.",
+      "themas": [
+        "autisme",
+        "opvoeden"
+      ],
+      "url": "https://www.cjgmeierijstad.nl/evenementen/cursus/cursus-groepen-oudersverzorgers",
+      "situaties": [
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Oudergroep ADHD",
+      "soort": "oudergroep",
+      "omschrijving": "Groep voor ouders van een kind met ADHD, na een informatiebijeenkomst over ADHD. Van het CJG. Aanmelden via het CJG.",
+      "themas": [
+        "adhd",
+        "opvoeden"
+      ],
+      "url": "https://www.cjgmeierijstad.nl/evenementen/cursus/cursus-groepen-oudersverzorgers",
+      "situaties": [
+        "adhd"
+      ]
+    },
+    {
+      "naam": "Autismecafé Meierijstad",
+      "soort": "oudergroep",
+      "omschrijving": "Ontmoetingsavond in Veghel voor iedereen die met autisme te maken heeft, ook familie. Elke laatste maandagavond van de maand, gratis. Van Sociaal Werk Meierijstad en MEE.",
+      "themas": [
+        "autisme"
+      ],
+      "url": "https://sociaalwerkmeierijstad.nl/autismecafe/",
+      "situaties": [
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Brussengroep",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met een broer of zus met een beperking, psychische problemen of ziekte. Er zijn ook twee ouderavonden. Van het CJG met Ypse.",
+      "themas": [
+        "brusjes",
+        "mantelzorg"
+      ],
+      "url": "https://www.cjgmeierijstad.nl/evenementen/training/groepstrainingen-jeugd",
+      "situaties": [
+        "mantelzorg"
+      ]
+    },
+    {
+      "naam": "Piep zei de muis",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 5 tot 8 jaar die thuis spanning of stress meemaken, bijvoorbeeld door een ouder met psychische problemen of een ernstig ziek broertje of zusje. Van het CJG met Ypse.",
+      "themas": [
+        "gezin",
+        "ernstigziek"
+      ],
+      "url": "https://www.cjgmeierijstad.nl/evenementen/training/groepstrainingen-jeugd"
+    },
+    {
+      "naam": "Rots en Water",
+      "soort": "overig",
+      "omschrijving": "Training voor kinderen en jongeren om weerbaarder te worden en sociaal sterker te staan. Gratis, van het CJG. Aanmelden via het CJG.",
+      "themas": [
+        "gedragsproblemen",
+        "pesten"
+      ],
+      "url": "https://sociaalwerkmeierijstad.nl/rots-en-water-weerbaarheidstraining/"
+    },
+    {
+      "naam": "PowerKidzzz",
+      "soort": "overig",
+      "omschrijving": "Training voor kinderen van 9 tot 12 jaar over vrienden maken, weerbaar worden, omgaan met pesten en minder verlegen zijn. Gratis, van het CJG.",
+      "themas": [
+        "pesten",
+        "zelfbeeld"
+      ],
+      "url": "https://sociaalwerkmeierijstad.nl/powerkidzzz/"
+    },
+    {
+      "naam": "Tim en Flapoor",
+      "soort": "overig",
+      "omschrijving": "Training sociale vaardigheden voor kinderen van 7 tot 9 jaar. Gratis, van het CJG.",
+      "themas": [
+        "school",
+        "zelfbeeld"
+      ],
+      "url": "https://sociaalwerkmeierijstad.nl/tim-en-flapoor/"
+    },
+    {
+      "naam": "Mindfulness voor kinderen",
+      "soort": "overig",
+      "omschrijving": "Acht bijeenkomsten voor kinderen van 7 tot 10 jaar om mindfulness te leren en meer rust te vinden. Gratis, van het CJG.",
+      "themas": [
+        "gezin",
+        "angst"
+      ],
+      "url": "https://sociaalwerkmeierijstad.nl/mindfulness-voor-kinderen/"
+    },
+    {
+      "naam": "Take Care voor jonge mantelzorgers",
+      "soort": "overig",
+      "omschrijving": "Maandelijkse avond in Veghel voor kinderen en jongeren vanaf groep 7 die zorgen voor een familielid. Met eten en een activiteit. Gratis, van Sociaal Werk Meierijstad.",
+      "themas": [
+        "jongemantelzorger",
+        "mantelzorg"
+      ],
+      "url": "https://sociaalwerkmeierijstad.nl/take-care-voor-jonge-mantelzorgers/",
+      "situaties": [
+        "mantelzorg"
+      ]
+    },
+    {
+      "naam": "Effe Niet voor jonge mantelzorgers",
+      "soort": "overig",
+      "omschrijving": "Maandelijkse avond in Sint-Oedenrode voor kinderen en jongeren vanaf groep 7 die zorgen voor een familielid. Met eten en een activiteit. Gratis, van Sociaal Werk Meierijstad.",
+      "themas": [
+        "jongemantelzorger",
+        "mantelzorg"
+      ],
+      "url": "https://sociaalwerkmeierijstad.nl/effe-niet-voor-jonge-mantelzorgers/",
+      "situaties": [
+        "mantelzorg"
+      ]
+    },
+    {
+      "naam": "Inside Out voor LHBTI+ jongeren",
+      "soort": "overig",
+      "omschrijving": "Maandelijkse bijeenkomst voor jongeren van 12 tot 23 jaar die bij de LHBTI+ gemeenschap horen, in een veilige ruimte. Gratis, van Sociaal Werk Meierijstad.",
+      "themas": [
+        "identiteit",
+        "gender"
+      ],
+      "url": "https://sociaalwerkmeierijstad.nl/inside-out/"
+    },
+    {
+      "naam": "Mama Vita Veghel",
+      "soort": "oudergroep",
+      "omschrijving": "Ontmoetingsgroep voor moeders van een kind met autisme, georganiseerd door een ervaringsdeskundige moeder (regiomoeder). Ongeveer eens per maand een bijeenkomst, in Veghel. U mag eerst vrijblijvend een keer langskomen. Wilt u blijven, dan wordt u 'vriendin' van Mama Vita (donatie vanaf 30 euro per jaar). Data staan in de agenda, aanmelden gaat per mail.",
+      "themas": [
+        "autisme"
+      ],
+      "url": "https://www.mamavita.nl/agenda",
+      "contact": {
+        "naam": "Mama Vita Veghel",
+        "email": "veghel@mamavita.nl"
+      },
+      "situaties": [
+        "autisme"
+      ]
     }
   ],
   "directRegelen": [
@@ -490,7 +689,7 @@
     }
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Meierijstad - Jeugdhulp",
@@ -686,6 +885,96 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "CJG Meierijstad - Activiteiten, trainingen en cursussen",
+        "url": "https://www.cjgmeierijstad.nl/activiteiten",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Meierijstad - Cursus & Groepen ouders/verzorgers",
+        "url": "https://www.cjgmeierijstad.nl/evenementen/cursus/cursus-groepen-oudersverzorgers",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Meierijstad - Groepstrainingen Jeugd",
+        "url": "https://www.cjgmeierijstad.nl/evenementen/training/groepstrainingen-jeugd",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Meierijstad - De Brussengroep",
+        "url": "https://www.cjgmeierijstad.nl/evenementen/activiteit/de-brussengroep-start-bij-voldoende-aanmeldingen-in-november-2026",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Meierijstad - Peuter in zicht",
+        "url": "https://www.cjgmeierijstad.nl/evenementen/activiteit/peuter-in-zicht-start-bij-voldoende-belangstelling-op-11-januari-2027",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Home-Start 's-Hertogenbosch",
+        "url": "https://www.home-start.nl/s-hertogenbosch/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Meierijstad - Autismecafé",
+        "url": "https://sociaalwerkmeierijstad.nl/autismecafe/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Meierijstad - Take Care",
+        "url": "https://sociaalwerkmeierijstad.nl/take-care-voor-jonge-mantelzorgers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Meierijstad - Effe Niet",
+        "url": "https://sociaalwerkmeierijstad.nl/effe-niet-voor-jonge-mantelzorgers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Meierijstad - Inside Out",
+        "url": "https://sociaalwerkmeierijstad.nl/inside-out/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Meierijstad - Omgaan met je puber",
+        "url": "https://sociaalwerkmeierijstad.nl/omgaan-met-je-puber/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Meierijstad - KIES gescheiden opvoeden voor ouders",
+        "url": "https://sociaalwerkmeierijstad.nl/training-kies-gescheiden-opvoeden-voor-ouders/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Meierijstad - PowerKidzzz",
+        "url": "https://sociaalwerkmeierijstad.nl/powerkidzzz/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Meierijstad - Rots en Water",
+        "url": "https://sociaalwerkmeierijstad.nl/rots-en-water-weerbaarheidstraining/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Meierijstad - Tim en Flapoor",
+        "url": "https://sociaalwerkmeierijstad.nl/tim-en-flapoor/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sociaal Werk Meierijstad - Mindfulness voor kinderen",
+        "url": "https://sociaalwerkmeierijstad.nl/mindfulness-voor-kinderen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: agenda van de regiobijeenkomsten",
+        "url": "https://www.mamavita.nl/agenda",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: word vriendin",
+        "url": "https://www.mamavita.nl/word-vriendin",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Cliëntervaringsonderzoek Jeugd (nieuwste gevonden: regio 2019) en gemeten doorlooptijden niet gevonden; IGJ-, rekenkamer- en ombudsmanrapporten over de Toegang niet gevonden. Klachtenregeling van het CJG niet online; Sint-Oedenrode-cliëntondersteuner niet overgenomen. Regionale journalistiek beperkt doorzocht."

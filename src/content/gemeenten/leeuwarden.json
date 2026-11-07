@@ -295,6 +295,88 @@
       ],
       "url": "https://www.leeuwarden.nl/politiek-en-bestuur/adviesraad-voor-het-sociaal-domein/",
       "verbergen": true
+    },
+    {
+      "naam": "Home-Start Leeuwarden",
+      "soort": "vrijwilligers",
+      "omschrijving": "Opgeleide vrijwilligers komen thuis bij gezinnen die steun kunnen gebruiken, bijvoorbeeld bij opvoeden of als het even te veel wordt. Gratis. U neemt contact op met de coördinator van Home-Start Leeuwarden.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.home-start.nl/leeuwarden/home",
+      "voorIedereen": true
+    },
+    {
+      "naam": "KIES training",
+      "soort": "overig",
+      "omschrijving": "Groep van acht bijeenkomsten voor kinderen van 7 tot 12 jaar van wie de ouders uit elkaar gaan. Met spellen en creatieve opdrachten leren kinderen omgaan met de scheiding. Gratis, van Amaryllis; aanmelden voor de wachtlijst kan.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.amaryllisleeuwarden.nl/agenda/kies-training",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Korte training ScheidingsAtlas",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis groepstraining van Amaryllis voor ouders die gaan scheiden of gescheiden zijn. U wisselt ervaringen uit en krijgt tips over ouderschap na een scheiding.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://www.amaryllisleeuwarden.nl/agenda/korte-training-scheidingsatlas",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Ouder en kind café Kinderboerderij",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis ontmoeting van Amaryllis voor ouders met een kind. U praat met andere ouders over opvoeden terwijl de kinderen spelen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.amaryllisleeuwarden.nl/agenda/ouder-en-kind-cafe",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Ouder en Kind Café Skiphus",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis ontmoeting van Amaryllis voor ouders met een kind, om de week op donderdagmiddag. Ouders kletsen, de kinderen spelen. Nu tijdelijk in wijkcentrum 't Knooppunt.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.amaryllisleeuwarden.nl/agenda/ouder-en-kind-cafe-2",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Jonge oudergroep bij OJO",
+      "soort": "oudergroep",
+      "omschrijving": "Wekelijkse groepen van Amaryllis Jongerenwerk voor jonge ouders (zwanger of kind voor hun 24e, tot 28 jaar). Met oppas, en informatie over opvoeden, wonen, werken en geldzaken. Gratis.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.amaryllisleeuwarden.nl/agenda/jonge-oudergroep-bij-ojo"
+    },
+    {
+      "naam": "Scheiden in Friesland",
+      "soort": "informatiepunt",
+      "omschrijving": "Website voor Friese gemeenten met informatie over scheiden voor ouders, kinderen en jongeren, en verwijzingen naar hulp in Friesland. Online te gebruiken.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.scheideninfriesland.nl",
+      "situaties": [
+        "scheiding"
+      ]
     }
   ],
   "directRegelen": [
@@ -523,7 +605,7 @@
     }
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Leeuwarden – Jeugdhulp",
@@ -734,6 +816,56 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Home-Start Leeuwarden",
+        "url": "https://www.home-start.nl/leeuwarden/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Opvoedpunt Leeuwarden: Inloopspreekuur",
+        "url": "https://opvoedpunt.nl/inloopspreekuur/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Amaryllis: Jeugd (0-12 jaar)",
+        "url": "https://www.amaryllisleeuwarden.nl/onderwerp/jeugd/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Amaryllis: Agenda",
+        "url": "https://www.amaryllisleeuwarden.nl/agenda-amaryllis/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "KIES training (Amaryllis)",
+        "url": "https://www.amaryllisleeuwarden.nl/agenda/kies-training",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Korte training ScheidingsAtlas (Amaryllis)",
+        "url": "https://www.amaryllisleeuwarden.nl/agenda/korte-training-scheidingsatlas",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ouder en kind café Kinderboerderij (Amaryllis)",
+        "url": "https://www.amaryllisleeuwarden.nl/agenda/ouder-en-kind-cafe",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ouder en Kind Café Skiphus (Amaryllis)",
+        "url": "https://www.amaryllisleeuwarden.nl/agenda/ouder-en-kind-cafe-2",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Jonge oudergroep bij OJO (Amaryllis)",
+        "url": "https://www.amaryllisleeuwarden.nl/agenda/jonge-oudergroep-bij-ojo",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Scheiden in Friesland",
+        "url": "https://www.scheideninfriesland.nl",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Nog open: begroting 2027 is nog niet gepubliceerd in het raadsinformatiesysteem (raadsdebat 28 oktober 2026); uit de jaarstukken is alleen een tabel per taakveld, geen totaaljeugdresultaat of wachttijd gehaald. Uitkomsten cliëntervaringsonderzoek Jeugd voor meetjaar 2024 en 2025 en wachttijden Jeugdexpertteam na september 2024 zijn niet openbaar gevonden. Klachtformulier en bezwaarloket (loket.leeuwarden.nl) gaven 401 en zijn niet gelinkt. Contactgegevens samenwerkingsverband VO niet gevonden."

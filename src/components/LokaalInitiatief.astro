@@ -1,0 +1,38 @@
+---
+/**
+ * Eén lokaal initiatief: als kaart (met soort en kop) of als regel (naam – omschrijving, zoals in Mijn overzicht), op de
+ * gemeentepagina en in het blok voor de situatiepagina (gemeente-blokken). kop: h3 als de kaarten direct onder de sectiekop staan,
+ * h4 onder "Voor elk gezin". Een regel draagt de situaties mee (data-li-sits), zodat de situatiepagina kan kiezen.
+ */
+import Contact from './Contact.astro';
+
+interface Props {
+  i: {
+    naam: string;
+    soort: string;
+    omschrijving: string;
+    url?: string;
+    contact?: { naam?: string; telefoon?: string; email?: string; url?: string; adres?: string; openingstijden?: string };
+    situaties?: string[];
+  };
+  vorm: 'kaart' | 'regel';
+  kop?: 'h3' | 'h4';
+}
+const { i, vorm, kop: Kop = 'h3' } = Astro.props;
+const contact = i.url || i.contact ? { ...i.contact, naam: i.contact?.naam ?? i.naam, url: i.contact?.url ?? i.url } : undefined;
+const zonder: 'naam'[] = !i.contact?.naam || i.contact.naam === i.naam ? ['naam'] : [];
+---
+
+{vorm === 'kaart' ? (
+  <div class="card">
+    <span class="badge">{i.soort}</span>
+    <Kop style="margin-top:.6rem">{i.naam}</Kop>
+    <p>{i.omschrijving}</p>
+    {contact && <Contact contact={contact} zonder={zonder} class="kaal org-voet" />}
+  </div>
+) : (
+  <li data-li-sits={(i.situaties ?? []).join(' ')}>
+    <strong>{i.naam}</strong> – {i.omschrijving}
+    {contact && <Contact contact={contact} zonder={zonder} class="kaal" />}
+  </li>
+)}

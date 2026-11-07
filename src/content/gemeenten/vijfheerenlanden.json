@@ -217,9 +217,9 @@
   },
   "lokaleInitiatieven": [
     {
-      "naam": "Opvoedspreekuur jeugdgezondheidszorg",
+      "naam": "Opvoedspreekuur",
       "soort": "informatiepunt",
-      "omschrijving": "Jeugdverpleegkundigen beantwoorden vragen over opvoeden en opgroeien, bijvoorbeeld over driftbuien, schermgebruik of slapen. Voor ouders van kinderen van 0 tot 18 jaar, in Hoef en Haag en in Leerdam. Maak een afspraak via 033 460 0046.",
+      "omschrijving": "Jeugdverpleegkundigen van de jeugdgezondheidszorg (GGD regio Utrecht) beantwoorden vragen over opvoeden en opgroeien, bijvoorbeeld over driftbuien, schermgebruik of slapen. Voor ouders van kinderen van 0 tot 18 jaar, in Hoef en Haag en in Leerdam. Maak een afspraak via 033 460 0046.",
       "themas": [
         "opvoeden",
         "gezin"
@@ -228,14 +228,14 @@
       "voorIedereen": true
     },
     {
-      "naam": "Home-Start",
+      "naam": "Home-Start Gorinchem Vijfheerenlanden",
       "soort": "vrijwilligers",
       "omschrijving": "Getrainde vrijwilligers komen gratis bij gezinnen thuis voor praktische steun en een luisterend oor.",
       "themas": [
         "gezin",
         "opvoeden"
       ],
-      "url": "https://www.home-start.nl/",
+      "url": "https://www.home-start.nl/gorinchem-alblasserwaard-vijfheerenlanden/home",
       "voorIedereen": true
     },
     {
@@ -258,6 +258,96 @@
         "gezin"
       ],
       "url": "https://www.vijfheerenlanden.nl/zorg4vijfheerenlanden"
+    },
+    {
+      "naam": "Webinars voor ouders van GGD regio Utrecht",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinars over opvoeden, bijvoorbeeld over positief opvoeden, angst, slapen, zindelijkheid, pubers en schermgebruik. Veel webinars kunt u ook terugkijken. De jeugdgezondheidszorg geeft ze, ook voor ouders in Vijfheerenlanden.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggdru.nl/mijnkind/webinars/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Mamacafé Leerdam",
+      "soort": "oudergroep",
+      "omschrijving": "Plek voor (aanstaande) ouders, opa's, oma's en andere verzorgers om elkaar te ontmoeten en ervaringen te delen. Elke maand is er een ander thema.",
+      "themas": [
+        "opvoeden",
+        "gezin",
+        "baby"
+      ],
+      "url": "https://www.vijfheerenlanden.nl/hulp-bij-opvoeden-en-opgroeien",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Inloopspreekuur relaties en scheiding",
+      "soort": "informatiepunt",
+      "omschrijving": "Wekelijks inloopspreekuur in Vianen en Leerdam voor vragen over uw relatie, een samengesteld gezin, het ouderschapsplan, wettelijke zaken en geld. Een professional van het Sociaal Team en een jurist staan u te woord. Anoniem en gratis.",
+      "themas": [
+        "scheiding",
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.vijfheerenlanden.nl/gratis-steun-bij-relaties-en-scheiding",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Training ScheidingsAtlas",
+      "soort": "oudergroep",
+      "omschrijving": "Korte groepstraining van drie avonden over ouderschap na een scheiding, met praktische tips en uitwisseling met andere ouders. Wordt een paar keer per jaar op wisselende plekken in de regio gegeven.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://www.vijfheerenlanden.nl/gratis-steun-bij-relaties-en-scheiding",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Ouders voor Elkaar",
+      "soort": "vrijwilligers",
+      "omschrijving": "Maatjesproject bij scheiding: een ouder die zelf gescheiden is, steunt u een periode en luistert. Voor inwoners van Vijfheerenlanden zijn er geen kosten.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.oudersvoorelkaar.nl/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Cursus Meer balans in je samengestelde gezin",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus van Stiefacademie Nederland voor (stief)ouders in een samengesteld gezin, in de regio. Ook is er contact met ervaren (stief)ouders.",
+      "themas": [
+        "scheiding",
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://stiefacademienederland.nl/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Jonge mantelzorgers BindkrachtVHL",
+      "soort": "overig",
+      "omschrijving": "Steun voor kinderen en jongeren van 6 tot 24 jaar die zorgen voor of veel te maken hebben met een zieke of gehandicapte ouder, broer of zus. Ze praten met een jongerenwerker en komen in contact met andere jonge mantelzorgers. Ouders kunnen ook terecht bij het Mantelzorgpunt.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://mantelzorg.bindkrachtvhl.nl/over-mantelzorg/ben-ik-een-jonge-mantelzorger/",
+      "situaties": [
+        "mantelzorg"
+      ]
     }
   ],
   "directRegelen": [
@@ -521,7 +611,7 @@
     "laatstBijgewerkt": "2026-10-11"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Vijfheerenlanden - Hulp voor kinderen en jongeren (jeugdhulp)",
@@ -677,6 +767,41 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Gemeente Vijfheerenlanden - Gratis steun bij relaties en scheiding",
+        "url": "https://www.vijfheerenlanden.nl/gratis-steun-bij-relaties-en-scheiding",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD regio Utrecht - Webinars voor ouders",
+        "url": "https://ggdru.nl/mijnkind/webinars/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Ouders voor Elkaar - maatjesproject bij echtscheiding",
+        "url": "https://www.oudersvoorelkaar.nl/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "BindkrachtVHL Mantelzorgpunt - Jonge mantelzorgers",
+        "url": "https://mantelzorg.bindkrachtvhl.nl/over-mantelzorg/ben-ik-een-jonge-mantelzorger/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Home-Start Gorinchem, Alblasserwaard en Vijfheerenlanden",
+        "url": "https://www.home-start.nl/gorinchem-alblasserwaard-vijfheerenlanden/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Stiefacademie Nederland",
+        "url": "https://stiefacademienederland.nl/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Vijfheerenlanden - Jongerenwerk",
+        "url": "https://www.vijfheerenlanden.nl/jongerenwerk",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Doorlooptijden jeugd, aantal reacties cliëntervaringsonderzoek en het rekenkamerrapport zelf niet gevonden. Klachtencijfers jeugd niet in het jaarverslag dienstverlening 2024. Raadsbesluit over programma Opgroeien (24 september 2026) niet nagezocht. JGZ-nummer uit stap (033 460 0046) vervangen door het nummer op de contactpagina van GGDrU."

@@ -198,6 +198,76 @@
         "opvoeden"
       ],
       "url": "https://www.brummen.nl/opvoeding-en-onderwijs/jongerenwerk"
+    },
+    {
+      "naam": "#Opladers Brummen",
+      "soort": "oudergroep",
+      "omschrijving": "Beweging om ouders in Brummen met elkaar te verbinden: opvoedvragen delen, hulp vragen en hulp aanbieden. Er is een aanjager voor de gemeente Brummen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://mijnopladers.nl/gemeente-brummen/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Opvoedondersteuning van Stichting Welzijn Brummen",
+      "soort": "informatiepunt",
+      "omschrijving": "Heeft u vragen over het gedrag of de ontwikkeling van uw kind? Stichting Welzijn Brummen denkt met u mee en geeft praktische tips. U heeft hiervoor geen verwijzing of diagnose nodig.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.welzijnbrummen.org/jeugd-en-gezin",
+      "contact": {
+        "naam": "Stichting Welzijn Brummen",
+        "telefoon": "0575 561988",
+        "url": "https://www.welzijnbrummen.org/jeugd-en-gezin"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Brusjesgroep Brummen",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 8 tot en met 12 jaar die thuis een broer, zus, ouder of ander gezinslid hebben dat extra zorg nodig heeft. Ze ontmoeten andere kinderen, doen spelletjes en delen ervaringen als ze dat willen. Van het Knooppunt Mantelzorg van Stichting Welzijn Brummen.",
+      "themas": [
+        "mantelzorg",
+        "jongeren",
+        "gezin"
+      ],
+      "url": "https://www.welzijnbrummen.org/activiteiten-mantelzorg",
+      "contact": {
+        "naam": "Knooppunt Mantelzorg Brummen",
+        "telefoon": "0575 561988",
+        "email": "mantelzorg@welzijnbrummen.nl",
+        "url": "https://www.welzijnbrummen.org/activiteiten-mantelzorg"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Steun voor jonge mantelzorgers",
+      "soort": "overig",
+      "omschrijving": "Kinderen en jongeren onder de 25 die meezorgen voor een ouder, broer of zus die ziek is of een beperking heeft, kunnen gratis terecht met hun verhaal en vragen. Van het Knooppunt Mantelzorg van Stichting Welzijn Brummen.",
+      "themas": [
+        "mantelzorg",
+        "jongeren",
+        "gezin"
+      ],
+      "url": "https://www.welzijnbrummen.org/jong-en-mantelzorg",
+      "contact": {
+        "naam": "Knooppunt Mantelzorg Brummen",
+        "telefoon": "0575 561988",
+        "email": "mantelzorg@welzijnbrummen.nl",
+        "url": "https://www.welzijnbrummen.org/jong-en-mantelzorg"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek"
+      ]
     }
   ],
   "directRegelen": [
@@ -380,7 +450,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Brummen: Team Voor Elkaar",
@@ -506,6 +576,31 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Opladers: Gemeente Brummen",
+        "url": "https://mijnopladers.nl/gemeente-brummen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Stichting Welzijn Brummen: Jeugd & Gezin",
+        "url": "https://www.welzijnbrummen.org/jeugd-en-gezin",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Stichting Welzijn Brummen: Activiteiten Knooppunt Mantelzorg (Brusjesgroep)",
+        "url": "https://www.welzijnbrummen.org/activiteiten-mantelzorg",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Stichting Welzijn Brummen: Jonge mantelzorgers",
+        "url": "https://www.welzijnbrummen.org/jong-en-mantelzorg",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Yunio: Locaties (Brummen niet genoemd)",
+        "url": "https://www.yunio.nl/consultatiebureau/locaties/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Doorlooptijden toegang en cliëntervaringsonderzoek Jeugd niet gevonden; ook niets over de klachtregeling van Team Voor Elkaar zelf. Steunpunt van het samenwerkingsverband voortgezet onderwijs niet vastgesteld (geen middelbare school in Brummen). Regionale journalistiek beperkt doorzocht (WebSearch-limiet). Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers (jeugdarts en/of specialist) geheim."

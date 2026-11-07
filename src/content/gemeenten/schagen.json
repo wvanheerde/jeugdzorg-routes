@@ -195,14 +195,14 @@
   },
   "lokaleInitiatieven": [
     {
-      "naam": "Buurtgezinnen",
+      "naam": "Buurtgezinnen Schagen",
       "soort": "vrijwilligers",
       "omschrijving": "Een gezin dat het zwaar heeft, krijgt hulp van een steungezin uit de buurt.",
       "themas": [
         "opvoeden",
         "gezin"
       ],
-      "url": "https://www.buurtgezinnen.nl",
+      "url": "https://www.buurtgezinnen.nl/waar/noord-holland/schagen/",
       "voorIedereen": true
     },
     {
@@ -213,6 +213,104 @@
         "gezin"
       ],
       "url": "https://www.linkjongerenwerk.nl"
+    },
+    {
+      "naam": "Home-Start Hollands Kroon & Schagen",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een ervaren vrijwilliger geeft gratis steun aan gezinnen met kinderen, bijvoorbeeld als opvoeden even veel is of u weinig steun heeft van familie of vrienden. Home-Start hier wordt uitgevoerd door de GGD Hollands Noorden.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.home-start.nl/hollands-kroon-schagen/home",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Ouderschap & opvoeden van Sylta",
+      "soort": "informatiepunt",
+      "omschrijving": "Sylta (welzijnsorganisatie) denkt gratis met u mee bij vragen of zorgen over opvoeden en opgroeien, bijvoorbeeld over de puberteit, een kind met een beperking of een kind dat 18 wordt. U hebt geen verwijzing nodig.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.sylta.nl/thema/ouderschap-opvoeden/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Mantelzorg van Sylta",
+      "soort": "informatiepunt",
+      "omschrijving": "Sylta (welzijnsorganisatie) helpt mantelzorgers, ook ouders die voor een kind met een ziekte of beperking zorgen. U kunt praten over wat u zwaar valt en hulp krijgen bij regelen.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.sylta.nl/thema/mantelzorg-zorg-bieden-aan-anderen/",
+      "situaties": [
+        "mantelzorg"
+      ]
+    },
+    {
+      "naam": "Opvoedspreekuur van de GGD",
+      "soort": "informatiepunt",
+      "omschrijving": "Opvoedondersteuning en spreekuur dicht bij huis, van de jeugdgezondheidszorg van de GGD Hollands Noorden. U maakt zelf een afspraak.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.schagen.nl/opvoedinformatie",
+      "contact": {
+        "naam": "GGD Hollands Noorden",
+        "telefoon": "088 010 0550"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Cursus Opvoeden & Zo",
+      "soort": "oudergroep",
+      "omschrijving": "Praktische cursus voor ouders met een kind van 4 tot 12 jaar over alledaagse opvoedsituaties. U wisselt tips uit met andere ouders. Cursus van de GGD Hollands Noorden, op wisselende plekken in de regio.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-opvoeden-zo",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Cursus Omgaan met pubers",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus voor ouders van een puber van 12 tot 16 jaar over het puberbrein, contact houden en ruzie voorkomen. Cursus van de GGD Hollands Noorden, op wisselende plekken in de regio.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-omgaan-met-pubers",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Cursus Peuter in Zicht!",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus voor ouders van een kind van 1,5 tot 4 jaar over de ontwikkeling van uw peuter, luisteren en positief grenzen stellen. Cursus van de GGD Hollands Noorden, op wisselende plekken in de regio.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/cursus-peuter-in-zicht",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Mama Vita Schagen",
+      "soort": "oudergroep",
+      "omschrijving": "Ontmoetingsgroep voor moeders van een kind met autisme, georganiseerd door een ervaringsdeskundige moeder (regiomoeder). Ongeveer eens per maand een bijeenkomst; waar, hoort u na aanmelding. U mag eerst vrijblijvend een keer langskomen. Wilt u blijven, dan wordt u 'vriendin' van Mama Vita (donatie vanaf 30 euro per jaar). Data staan in de agenda, aanmelden gaat per mail.",
+      "themas": [
+        "autisme"
+      ],
+      "url": "https://www.mamavita.nl/agenda",
+      "contact": {
+        "naam": "Mama Vita Schagen",
+        "email": "schagen@mamavita.nl"
+      },
+      "situaties": [
+        "autisme"
+      ]
     }
   ],
   "directRegelen": [
@@ -332,7 +430,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Schagen: Jeugdhulp",
@@ -377,7 +475,7 @@
       {
         "titel": "Gemeente Schagen: Opvoedinformatie",
         "url": "https://www.schagen.nl/opvoedinformatie",
-        "geraadpleegd": "2026-10-11"
+        "geraadpleegd": "2026-11-07"
       },
       {
         "titel": "Gemeente Schagen: Klachten",
@@ -478,6 +576,46 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Home-Start Hollands Kroon & Schagen",
+        "url": "https://www.home-start.nl/hollands-kroon-schagen/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sylta: Ouderschap & opvoeden",
+        "url": "https://www.sylta.nl/thema/ouderschap-opvoeden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Sylta: Mantelzorg & zorg bieden aan anderen",
+        "url": "https://www.sylta.nl/thema/mantelzorg-zorg-bieden-aan-anderen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hollands Noorden: opleidingsportaal (opvoedcursussen)",
+        "url": "https://ggd-hollandsnoorden.opleidingsportaal.nl/aanbod/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen Schagen",
+        "url": "https://www.buurtgezinnen.nl/waar/noord-holland/schagen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Schagen: Jeugd- en jongerenwerk",
+        "url": "https://www.schagen.nl/jeugd-en-jongerenwerk",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: agenda van de regiobijeenkomsten",
+        "url": "https://www.mamavita.nl/agenda",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: word vriendin",
+        "url": "https://www.mamavita.nl/word-vriendin",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Doorlooptijden toegang en het rapport van het cliëntervaringsonderzoek zelf niet gevonden (ook niet in Notubiz). Klachtregeling van de GGD, naam en gegevens van het schoolmaatschappelijk werk en het VO-steunpunt niet vastgesteld. Regionale journalistiek niet doorzocht. Crisisdienst (16-10-2026): volgens GGZ NHN voert vanaf 1 januari 2026 het CIT van Veilig Thuis NHN (088-0100502, dag en nacht) de crisisdienst jeugd uit. Dijk en Waard en zorginregiowestfriesland.nl noemen nog \"Crisisdienst Jeugd Noord-Holland Noord\" met 088 777 8887 (de vroegere ICD van GGZ NHN, Parlan en J&G); vermoedelijk verouderd. GI afgeleid uit werkgebied van de GI (provincie/regio), niet uit een gemeentebron."

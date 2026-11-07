@@ -332,6 +332,78 @@
       ],
       "url": "https://www.deventer.nl/adviesraden/adviesraad-sociaal-domein-deventer-asdd",
       "verbergen": true
+    },
+    {
+      "naam": "Peuter in Zicht Deventer",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus van de jeugdgezondheidszorg (GGD IJsselland) voor ouders van peuters van 1,5 tot 4 jaar. In vier avonden praat u met een jeugdverpleegkundige en andere ouders over driftbuien, angst en zelf willen doen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.ggdijsselland.nl/home/mijn-kind/voorlichting/peuter-in-zicht/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Kind naar Gezonder Gewicht Deventer",
+      "soort": "overig",
+      "omschrijving": "Aanpak van de GGD voor kinderen en jongeren van 2 tot 18 jaar met overgewicht, samen met hun gezin. Een vaste gezondheidscoach maakt met u een plan en schakelt zo nodig een diëtist of fysiotherapeut in.",
+      "themas": [
+        "overgewicht",
+        "gezin"
+      ],
+      "url": "https://www.ggdijsselland.nl/home/mijn-kind/voorlichting/kind-naar-gezonder-gewicht/",
+      "situaties": [
+        "overgewicht"
+      ]
+    },
+    {
+      "naam": "Inloopspreekuren voor ouders in Deventer",
+      "soort": "informatiepunt",
+      "omschrijving": "Zonder afspraak binnenlopen bij de jeugdgezondheidszorg (GGD IJsselland) met vragen over groei, ontwikkeling, opvoeding of vaccinaties van een kind van 0 tot 18 jaar. De spreekuren zijn op meerdere plekken in Deventer.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.ggdijsselland.nl/home/mijn-kind/contact/inloopspreekuren-consultatiebureau/"
+    },
+    {
+      "naam": "Webinars voor ouders over opvoeden",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinars van de jeugdgezondheidszorg (GGD IJsselland) over opvoeden, bijvoorbeeld over pubers, positief opvoeden en een kind dat bang is. Eerdere webinars kunt u terugkijken.",
+      "themas": [
+        "opvoeden",
+        "puber"
+      ],
+      "url": "https://www.ggdijsselland.nl/home/mijn-kind/webinars/"
+    },
+    {
+      "naam": "Cursus voor ouders van een kind met autisme of ADHD",
+      "soort": "oudergroep",
+      "omschrijving": "Cursus in vijf avonden van het Steunpunt Mantelzorg (Carinova) voor ouders in Deventer van een kind met autisme of ADHD. U leert uw kind beter kennen en wisselt ervaringen uit met andere ouders.",
+      "themas": [
+        "autisme",
+        "adhd",
+        "mantelzorg"
+      ],
+      "url": "https://www.carinova.nl/agenda/cmo-sm-cursus-voor-ouders-van-kinderen-enof-partners-van-iemand-met-autismeadhd-1/",
+      "situaties": [
+        "autisme",
+        "adhd"
+      ]
+    },
+    {
+      "naam": "Ontmoetingsgroep Mantelouders Deventer",
+      "soort": "oudergroep",
+      "omschrijving": "Groep van het Steunpunt Mantelzorg (Carinova) voor ouders van een kind met een intensieve zorgvraag. U ontmoet andere ouders bij een kop koffie en deelt ervaringen en vragen.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.carinova.nl/agenda/cmo-sm-ontmoetingsgroep-mantelouders/",
+      "situaties": [
+        "mantelzorg"
+      ]
     }
   ],
   "directRegelen": [
@@ -585,7 +657,7 @@
     }
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Deventer – Jeugdhulp",
@@ -821,6 +893,46 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "GGD IJsselland: Voorlichting en cursussen",
+        "url": "https://www.ggdijsselland.nl/home/mijn-kind/voorlichting/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD IJsselland: Peuter in Zicht",
+        "url": "https://www.ggdijsselland.nl/home/mijn-kind/voorlichting/peuter-in-zicht/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD IJsselland: Kind naar Gezonder Gewicht",
+        "url": "https://www.ggdijsselland.nl/home/mijn-kind/voorlichting/kind-naar-gezonder-gewicht/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD IJsselland: Inloopspreekuren",
+        "url": "https://www.ggdijsselland.nl/home/mijn-kind/contact/inloopspreekuren-consultatiebureau/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD IJsselland: Webinars",
+        "url": "https://www.ggdijsselland.nl/home/mijn-kind/webinars/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Carinova: cursus ouders autisme/ADHD",
+        "url": "https://www.carinova.nl/agenda/cmo-sm-cursus-voor-ouders-van-kinderen-enof-partners-van-iemand-met-autismeadhd-1/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Carinova: Ontmoetingsgroep Mantelouders",
+        "url": "https://www.carinova.nl/agenda/cmo-sm-ontmoetingsgroep-mantelouders/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Raster Sociaal Werk: kinderen en ouders",
+        "url": "https://www.rastergroep.nl/sociaal-werk/kinderen-en-hun-ouders-verzorgers/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Nog open: geen cliëntervaringsonderzoek Jeugd (MCJO) gevonden, alleen de Wmo-versie en de jeugdmonitor Jeugd in Beeld; geen IGJ-rapport over Team Uitvoering Jeugd. Onduidelijk of er een apart pgb-budgetplan voor jeugd bestaat (gemeentelijke pgb-pagina gaat alleen over de Wmo). De ontwerpbegroting 2027 wordt pas op 4 november 2026 door de raad behandeld; daarna bijwerken. Contactgegevens van Samenwerkingsverband VO Deventer en het Ouder- en Jeugdsteunpunt Deventer (schoolroute) nog niet gevonden."

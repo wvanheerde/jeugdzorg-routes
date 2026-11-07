@@ -212,6 +212,118 @@
       ],
       "url": "https://www.adviesraadarnhem.nl/jeugdenwmo/",
       "verbergen": true
+    },
+    {
+      "naam": "Home-Start Arnhem",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een getrainde vrijwilliger, zelf ouder, komt elke week bij u thuis voor een luisterend oor en hulp bij het opvoeden. Voor gezinnen met kinderen tot 12 jaar. Gratis; Rijnstad voert het uit.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.home-start.nl/arnhem/home",
+      "contact": {
+        "naam": "Home-Start Arnhem (Rijnstad)",
+        "email": "homestart@rijnstad.nl"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Steunouder Arnhem",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een steunouder helpt een gezin dat het even zwaar heeft, bijvoorbeeld door een kind regelmatig op te vangen. Een coördinator koppelt de gezinnen en blijft meekijken. In Arnhem via MEE Gelderse Poort.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://steunouder.nl/arnhem/",
+      "contact": {
+        "naam": "Steunouder Arnhem",
+        "email": "arnhem@steunouder.nl"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "De Speelmorgen Arnhem",
+      "soort": "oudergroep",
+      "omschrijving": "Wekelijkse ochtend van Rijnstad voor ouders met een kind van 10 maanden tot 2 jaar: samen spelen en andere ouders ontmoeten. Op verschillende plekken in Arnhem; u mag binnenlopen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://rijnstad.nl/dienst/speelmorgen/"
+    },
+    {
+      "naam": "Spel aan Huis",
+      "soort": "overig",
+      "omschrijving": "Een getrainde begeleider van Rijnstad komt elke week thuis en speelt samen met u en uw kind van 1 tot en met 6 jaar. U leert welk spel past bij de ontwikkeling van uw kind.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://rijnstad.nl/dienst/spel-aan-huis/",
+      "contact": {
+        "naam": "Rijnstad",
+        "telefoon": "026 312 7700",
+        "email": "spelaanhuis@rijnstad.nl"
+      }
+    },
+    {
+      "naam": "MVT Arnhem: jonge mantelzorgers",
+      "soort": "informatiepunt",
+      "omschrijving": "Advies en steun voor kinderen en jongeren tot 25 jaar die opgroeien met een broer, zus of ouder die ziek is of een beperking heeft. Ook ouders vinden hier informatie over de zorgen van hun andere kinderen.",
+      "themas": [
+        "mantelzorg",
+        "beperking",
+        "gezin"
+      ],
+      "url": "https://www.mvtarnhem.nl/ik-ben-een-jonge-mantelzorger",
+      "contact": {
+        "naam": "Mantelzorg en Vrijwillige Thuiszorg Arnhem",
+        "telefoon": "026 370 3540"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Omgaan met pubers",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD Gelderland-Midden voor ouders van kinderen van 12 tot en met 16 jaar met vragen over de opvoeding van hun puber. Zes avonden, gegeven in de regio.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggdgm.nl/kind-opvoeding/jongeren-12-18-jaar/cursussen-en-bijeenkomsten-12-tot-18-jaar/omgaan-met-pubers",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Opvoeden van een meerling",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD Gelderland-Midden voor ouders van een meerling van 1,5 tot 3,5 jaar. In drie avonden deelt u ervaringen en krijgt u tips over opvoeden. Gegeven in Arnhem.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggdgm.nl/kind-opvoeding/kinderen-0-4-jaar/cursussen-en-bijeenkomsten-0-tot-4-jaar/opvoeden-van-een-meerling"
+    },
+    {
+      "naam": "Mama Vita Arnhem",
+      "soort": "oudergroep",
+      "omschrijving": "Ontmoetingsgroep voor moeders van een kind met autisme, georganiseerd door een ervaringsdeskundige moeder (regiomoeder). Ongeveer eens per maand een bijeenkomst, in Arnhem. U mag eerst vrijblijvend een keer langskomen. Wilt u blijven, dan wordt u 'vriendin' van Mama Vita (donatie vanaf 30 euro per jaar). Data staan in de agenda, aanmelden gaat per mail.",
+      "themas": [
+        "autisme"
+      ],
+      "url": "https://www.mamavita.nl/agenda",
+      "contact": {
+        "naam": "Mama Vita Arnhem",
+        "email": "arnhem@mamavita.nl"
+      },
+      "situaties": [
+        "autisme"
+      ]
     }
   ],
   "directRegelen": [
@@ -431,7 +543,7 @@
     }
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Arnhem – Wijkteams Arnhem",
@@ -552,6 +664,66 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Home-Start Arnhem",
+        "url": "https://www.home-start.nl/arnhem/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Steunouder Arnhem",
+        "url": "https://steunouder.nl/arnhem/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Rijnstad: Gezin & opvoeding",
+        "url": "https://rijnstad.nl/thema/opvoeden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Rijnstad: Home-Start",
+        "url": "https://rijnstad.nl/dienst/homestart/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Rijnstad: De Speelmorgen",
+        "url": "https://rijnstad.nl/dienst/speelmorgen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Rijnstad: Spel aan Huis",
+        "url": "https://rijnstad.nl/dienst/spel-aan-huis/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "MVT Arnhem: Ik ben een jonge mantelzorger",
+        "url": "https://www.mvtarnhem.nl/ik-ben-een-jonge-mantelzorger",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Wijkteams Arnhem: Opvoeden",
+        "url": "https://www.wijkteamsarnhem.nl/mijn-vraag/opvoeden-en-opgroeien/opvoeden/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Gelderland-Midden: Omgaan met pubers",
+        "url": "https://ggdgm.nl/kind-opvoeding/jongeren-12-18-jaar/cursussen-en-bijeenkomsten-12-tot-18-jaar/omgaan-met-pubers",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Gelderland-Midden: Opvoeden van een meerling",
+        "url": "https://ggdgm.nl/kind-opvoeding/kinderen-0-4-jaar/cursussen-en-bijeenkomsten-0-tot-4-jaar/opvoeden-van-een-meerling",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: agenda van de regiobijeenkomsten",
+        "url": "https://www.mamavita.nl/agenda",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mama Vita: word vriendin",
+        "url": "https://www.mamavita.nl/word-vriendin",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Toegang, klacht- en bezwaarprocedure, pgb en cliëntondersteuning geverifieerd op de sites van Wijkteams Arnhem en de gemeente. Regio Centraal Gelderland staat op 2026-10-11 niet in de regiolijst van de Beschikbaarheidswijzer; de zoektool van Inkoop SDCG is gebruikt (publiek bereikbaar, maar niet gecontroleerd of alle functies zonder inloggen werken). de contactpagina van jbgld.nl kon niet worden gelezen. Telefoonnummer van Adviespunt Zorgbelang voor Arnhem niet gevonden; alleen het webadres is opgenomen. Publicatiedatum van het jaarverslag 2025 van de wijkteams is niet exact bekend (geschat juni 2026). Het online klachtformulier van de gemeente (eloket.arnhem.nl/f/387) gaf bij controle een foutmelding; daarom is de productpagina gelinkt. Spoedroute verwijst naar Wijkteams Arnhem: Veiligheid (huiselijk geweld en zorgen om een kind)."

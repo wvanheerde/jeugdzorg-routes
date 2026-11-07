@@ -161,6 +161,42 @@ export const woorden: {
     uitleg:
       'Een aanpak voor kinderen van gescheiden ouders. Een getrainde begeleider helpt het kind de scheiding te begrijpen en erover te praten, vaak in een groep met andere kinderen. Via school, het wijkteam of de gemeente.',
   },
+  {
+    vormen: ['JES'],
+    hoofdletters: true,
+    titel: 'JES (Jij en Scheiden)',
+    uitleg: 'Groep voor kinderen van gescheiden ouders, waarin ze met andere kinderen praten over de scheiding en wat die voor hen betekent.',
+  },
+  {
+    vormen: ['SOS'],
+    hoofdletters: true,
+    uitleg:
+      'Naam van een korte cursus of workshop voor ouders over de emoties van hun kind, zoals driftbuien, boosheid of angst. Er zijn versies voor ouders van peuters, kinderen en pubers.',
+  },
+  {
+    vormen: ['BRAM'],
+    hoofdletters: true,
+    uitleg:
+      'Gratis gesprekken in Twente voor ouders die gaan scheiden of gescheiden zijn, zodat het goed blijft gaan met de kinderen. De kinderen praten ook met een hulpverlener.',
+  },
+  {
+    vormen: ['STARR'],
+    hoofdletters: true,
+    uitleg: 'Naam van een gratis groepstraining voor jongeren die veel piekeren of zich somber voelen. Ze leren hoe gedachten hun gevoel beïnvloeden.',
+  },
+  {
+    vormen: ['BOOST'],
+    hoofdletters: true,
+    uitleg:
+      'Naam die verschillende organisaties gebruiken voor groepen voor kinderen of jongeren, bijvoorbeeld voor jonge mantelzorgers of voor jongeren met stress of spanningen thuis. Wat het precies is, staat bij het aanbod.',
+  },
+  {
+    vormen: ['TOP'],
+    hoofdletters: true,
+    titel: 'Ik ben TOP',
+    uitleg:
+      'Naam van een gratis training voor kinderen van 9 tot en met 12 jaar die onzeker zijn over zichzelf. Kinderen en ouders werken samen aan zelfvertrouwen.',
+  },
   { vormen: ['vertrouwenspersoon'], uitleg: 'Iemand van Jeugdstem die u gratis en onafhankelijk helpt als u vastloopt met de hulp.' },
   { vormen: ['warme overdracht'], uitleg: 'De oude en de nieuwe hulpverlener of gemeente dragen samen over, met u erbij, zodat er niets verloren gaat.' },
   { vormen: ['ambulante begeleiding', 'ambulante hulp', 'ambulant'], uitleg: 'Hulp bij u thuis of op afspraak, zonder dat uw kind ergens blijft slapen.' },

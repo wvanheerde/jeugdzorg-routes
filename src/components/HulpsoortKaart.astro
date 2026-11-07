@@ -7,6 +7,7 @@ import { base } from '../site';
 // net als bij TherapieKaart.
 // naarTherapie: op een situatiepagina linkt de kaart naar de therapievormen op dezelfde pagina (#therapie) in plaats van naar
 // de algemene hulpsoortpagina, zodat de ouder de vormen voor deze situatie ziet (bv. Behandeling).
+// De slot staat vóór de voet: op een situatiepagina een regel die naar de lokale steun erboven wijst (geen link: de kaart is er al een).
 interface Props {
   h: CollectionEntry<'hulpsoorten'>;
   voorWie?: boolean;
@@ -36,6 +37,7 @@ const Tag = pagina ? 'a' : 'div';
       ))}
     </ul>
   )}
+  <slot />
   <div class="kaart-voet">
     <Toegang waarde={h.data.beschikkingNodig} />
     {pagina && <span class="arrow">{naarTherapie ? `Welke behandelingen passen bij ${naarTherapie} ↓` : 'Wat is het en hoe vraag ik het aan →'}</span>}

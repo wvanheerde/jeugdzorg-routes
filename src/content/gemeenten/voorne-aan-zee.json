@@ -212,14 +212,13 @@
     },
     {
       "naam": "Stichting PUSH",
-      "soort": "vrijwilligers",
-      "omschrijving": "Welzijnsorganisatie die onder meer jongeren en ouders helpt bij opvoeding. PUSH organiseert ook bijeenkomsten en trainingen.",
+      "soort": "informatiepunt",
+      "omschrijving": "Welzijnsorganisatie in Voorne aan Zee met onder meer jongerenwerk, het Kindteam en steun aan ouders bij de opvoeding. Op de website staan de activiteiten, trainingen en bijeenkomsten. Telefoon: 0181 31 66 88.",
       "themas": [
         "opvoeden",
         "gezin"
       ],
-      "url": "https://www.voorneaanzee.nl/fijn-je-te-zien",
-      "voorIedereen": true
+      "url": "https://www.stichting-push.nl/"
     },
     {
       "naam": "CJG Rijnmond",
@@ -233,9 +232,9 @@
       "verbergen": true
     },
     {
-      "naam": "Webinars Slaap lekker (CJG Rijnmond)",
+      "naam": "Webinars Slaap lekker",
       "soort": "informatiepunt",
-      "omschrijving": "Gratis online bijeenkomst van een uur over hoe uw kind slaapt, met antwoord op veelgestelde vragen. Er is een webinar voor ouders van baby's tot 1,5 jaar en een voor ouders van peuters van 1,5 tot 4 jaar.",
+      "omschrijving": "Online bijeenkomst van het CJG van een uur over hoe uw kind slaapt, met antwoord op veelgestelde vragen. Er is een webinar voor ouders van baby's tot 1,5 jaar en een voor ouders van peuters van 1,5 tot 4 jaar.",
       "themas": [
         "slaap",
         "opvoeden"
@@ -243,6 +242,277 @@
       "url": "https://cjgrijnmond.nl/cursus/webinar-slaap-lekker-baby",
       "situaties": [
         "slaapproblemen"
+      ]
+    },
+    {
+      "naam": "Steunouder Voorne aan Zee",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een steunouder helpt een gezin dat het even zwaar heeft, bijvoorbeeld door een kind af en toe een dag of weekend op te vangen. Steunouder Voorne aan Zee wordt uitgevoerd door Kwadraad en is er voor Hellevoetsluis, Brielle en Westvoorne.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://steunouder.nl/voorneaanzee/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Relatie- en scheidingsspreekuur Hellevoetsluis",
+      "soort": "informatiepunt",
+      "omschrijving": "Spreekuur van Kwadraad voor ouders die denken over scheiden of al gescheiden zijn, ook over hoe u het de kinderen vertelt en ze steunt. Aanmelden gaat via het Sociaal Gebiedsteam.",
+      "themas": [
+        "scheiding"
+      ],
+      "url": "https://www.kwadraad.nl/kalender/relatie-en-scheidingsspreekuur-voorne-aan-zee/",
+      "situaties": [
+        "scheiding"
+      ],
+      "contact": {
+        "naam": "Sociaal Gebiedsteam",
+        "telefoon": "14 0181",
+        "email": "info@sociaalgebiedsteam.nl",
+        "openingstijden": "Telefonisch maandag tot en met vrijdag 9.00 tot 12.00 uur"
+      }
+    },
+    {
+      "naam": "Hoera, ik durf! (6 tot 8 jaar)",
+      "soort": "overig",
+      "omschrijving": "Gratis groepstraining van het CJG voor kinderen van 6 tot 8 jaar die weinig durven of verlegen zijn. Ze leren in groepjes spelenderwijs omgaan met spannende situaties en voor zichzelf opkomen. De training wordt gegeven door een externe aanbieder.",
+      "themas": [
+        "angst",
+        "zelfvertrouwen"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/hoera-ik-durf",
+      "situaties": [
+        "angst-of-somberheid"
+      ]
+    },
+    {
+      "naam": "Kindteam van Stichting PUSH",
+      "soort": "overig",
+      "omschrijving": "Het Kindteam ondersteunt gezinnen met kinderen van 9 maanden tot 8 jaar, met thuisbezoeken, spelmateriaal en ouderbijeenkomsten. Zo stimuleert u thuis de ontwikkeling en taal van uw kind.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://www.stichting-push.nl/kindteam-voorne-aan-zee1"
+    },
+    {
+      "naam": "Webinar Positief opvoeden",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over wat u kunt doen als uw kind niet luistert, brutaal is of driftbuien heeft. Online, voor ouders in de regio Rijnmond.",
+      "themas": [
+        "opvoeden",
+        "grenzen"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-positief-opvoeden",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Webinar Pittige emoties",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van het CJG over omgaan met de heftige emoties van uw kind, met praktische tips.",
+      "themas": [
+        "opvoeden",
+        "emoties"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-pittige-emoties"
+    },
+    {
+      "naam": "Webinar Pittige peuters",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG voor ouders van peuters, om de peuterfase met zo min mogelijk strijd door te komen.",
+      "themas": [
+        "opvoeden",
+        "grenzen"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-pittige-peuters"
+    },
+    {
+      "naam": "Webinar Praten met je kind",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG met handvatten om het praten met uw kind makkelijker en leuker te maken. Online, voor ouders in de regio Rijnmond.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-praten-met-je-kind",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Webinar De eerste emoties",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over de emoties van heel jonge kinderen.",
+      "themas": [
+        "opvoeden",
+        "emoties"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-de-eerste-emoties"
+    },
+    {
+      "naam": "Webinar Emotionele ontwikkeling in de basisschooltijd",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over hoe kinderen op de basisschool met hun emoties leren omgaan en hoe u daarbij helpt.",
+      "themas": [
+        "opvoeden",
+        "emoties"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-emotionele-ontwikkeling-in-de-basisschooltijd"
+    },
+    {
+      "naam": "Webinar Mediaopvoeding (4 tot 12 jaar)",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over schermen, games en sociale media bij kinderen op de basisschool.",
+      "themas": [
+        "online",
+        "opvoeden"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-mediaopvoeding-4-12-jaar"
+    },
+    {
+      "naam": "Webinar Mediaopvoeding (12 jaar en ouder)",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over schermen, games en sociale media bij pubers en jongeren.",
+      "themas": [
+        "online",
+        "opvoeden"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-mediaopvoeding-12"
+    },
+    {
+      "naam": "Webinar Puberbrein: je puber in ontwikkeling",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over de veranderingen in de puberteit, hoe de hersenen zich ontwikkelen en hoe u uw kind daarbij steunt.",
+      "themas": [
+        "opvoeden",
+        "puberteit"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/puberbrein-je-puber-in-ontwikkeling"
+    },
+    {
+      "naam": "Webinar Puberbrein: je puber en alle uitdagingen",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over de uitdagingen en verleidingen die pubers tegenkomen, met tips om erover te praten.",
+      "themas": [
+        "opvoeden",
+        "puberteit"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/puberbrein-je-puber-en-alle-uitdagingen"
+    },
+    {
+      "naam": "Webinar Puberbrein: in contact blijven met je puber",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over hoe u in verbinding blijft met uw puber.",
+      "themas": [
+        "opvoeden",
+        "puberteit"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/puberbrein-in-contact-blijven-met-je-puber"
+    },
+    {
+      "naam": "Webinar Je puber is niet lui",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over waarom pubers laat wakker blijven en moeilijk uit bed komen, en wat schermen, daglicht en beweging daarmee te maken hebben.",
+      "themas": [
+        "slaap",
+        "opvoeden"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-je-puber-is-niet-lui",
+      "situaties": [
+        "slaapproblemen"
+      ]
+    },
+    {
+      "naam": "Webinar Dag luier!",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG voor ouders van peuters over zindelijk worden en potjestraining.",
+      "themas": [
+        "zindelijkheid",
+        "opvoeden"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-dag-luier",
+      "situaties": [
+        "zindelijkheid"
+      ]
+    },
+    {
+      "naam": "Webinar Met je puber in een achtbaan van emoties",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over omgaan met de wisselende emoties van uw puber.",
+      "themas": [
+        "opvoeden",
+        "puberteit"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-met-je-puber-in-een-achtbaan-van-emoties"
+    },
+    {
+      "naam": "Webinar Van prepuber naar brugklasser",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over hoe u uw kind helpt bij de overstap naar de middelbare school.",
+      "themas": [
+        "opvoeden",
+        "onderwijs"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-van-prepuber-naar-brugklasser"
+    },
+    {
+      "naam": "Puberchallenge",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis online cursus van het CJG van vijf lessen voor ouders van pubers en toekomstige pubers. U ontvangt elke week een les per e-mail en kunt direct beginnen.",
+      "themas": [
+        "opvoeden",
+        "puberteit"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/online-puberchallenge-2"
+    },
+    {
+      "naam": "Webinar Rust, reinheid en regelmaat",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG voor ouders van baby's van 0 tot 4 maanden over onder andere slapen, huilen en ritme.",
+      "themas": [
+        "huilen",
+        "slaap"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/rust-reinheid-en-regelmaat",
+      "situaties": [
+        "veel-huilen"
+      ]
+    },
+    {
+      "naam": "Webinar Mediaopvoeding (0 tot 4 jaar)",
+      "soort": "informatiepunt",
+      "omschrijving": "Webinar van het CJG over schermtijd bij jonge kinderen: wat zijn de voor- en nadelen?",
+      "themas": [
+        "online",
+        "opvoeden"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-mediaopvoeding-0-4-jaar"
+    },
+    {
+      "naam": "Webinar Mijn lijf, jouw lijf",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van het CJG over de seksuele en sociale ontwikkeling van kinderen van 0 tot 12 jaar: wat is gewoon en hoe reageert u als ouder?",
+      "themas": [
+        "opvoeden",
+        "seksualiteit"
+      ],
+      "url": "https://cjgrijnmond.nl/cursus/webinar-mijn-lijf-jouw-lijf"
+    },
+    {
+      "naam": "Jonge mantelzorgers (Kenniscentrum Mantelzorg)",
+      "soort": "overig",
+      "omschrijving": "Voor kinderen en jongeren tot 24 jaar die thuis zorgen voor een ziek of beperkt gezinslid. Gratis uitjes met andere jonge mantelzorgers en een gesprek voor jezelf. Van Kenniscentrum Mantelzorg (Zuid-Hollandse Eilanden).",
+      "themas": [
+        "jonge mantelzorger",
+        "mantelzorg",
+        "jongeren"
+      ],
+      "url": "https://kenniscentrummantelzorg.nl/mantelzorgers/herken-jonge-mantelzorgers-2/",
+      "contact": {
+        "naam": "Kenniscentrum Mantelzorg",
+        "telefoon": "0181 33 35 07"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek"
       ]
     }
   ],
@@ -446,7 +716,7 @@
     }
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Voorne aan Zee - Jeugdhulp",
@@ -592,6 +862,41 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Steunouder Voorne aan Zee",
+        "url": "https://steunouder.nl/voorneaanzee/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kwadraad - Relatie- en scheidingsspreekuur Voorne aan Zee",
+        "url": "https://www.kwadraad.nl/kalender/relatie-en-scheidingsspreekuur-voorne-aan-zee/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kwadraad - Maatschappelijk werk Voorne aan Zee",
+        "url": "https://www.kwadraad.nl/waar-vind-ik-kwadraad/voorne-aan-zee/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Stichting PUSH - Kindteam Voorne aan Zee",
+        "url": "https://www.stichting-push.nl/kindteam-voorne-aan-zee1",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Rijnmond - Cursussen en webinars",
+        "url": "https://cjgrijnmond.nl/cursus/hoera-ik-durf",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "CJG Rijnmond: cursussen en webinars",
+        "url": "https://cjgrijnmond.nl/cursus",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kenniscentrum Mantelzorg: jonge mantelzorgers",
+        "url": "https://kenniscentrummantelzorg.nl/mantelzorgers/herken-jonge-mantelzorgers-2/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Klachtenregeling van het Sociaal Gebiedsteam zelf (los van de gemeentelijke klachtregeling) niet online gevonden. Cliëntervaringsonderzoek jeugd en gemeten doorlooptijden niet gevonden. Regionale journalistiek beperkt doorzocht."

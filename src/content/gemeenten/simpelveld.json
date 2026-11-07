@@ -239,6 +239,119 @@
       ],
       "url": "https://opgroeieninparkstad.nl",
       "voorIedereen": true
+    },
+    {
+      "naam": "KIES-training Simpelveld (Impuls)",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 7 tot en met 12 jaar van wie de ouders gaan scheiden of gescheiden zijn. Ze leren praten over hun gevoelens en omgaan met de veranderingen. Gegeven door Impuls; aanmelden kan het hele jaar door.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://impulssimpelveld.nl/diensten/kies-training/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Rots & Water training (Impuls)",
+      "soort": "overig",
+      "omschrijving": "Training voor kinderen van 6 tot en met 12 jaar om steviger in hun schoenen te staan, beter samen te werken en met pesten en groepsdruk om te gaan. Gegeven door Impuls, 10 bijeenkomsten.",
+      "themas": [
+        "pesten",
+        "gezin"
+      ],
+      "url": "https://impulssimpelveld.nl/diensten/rots-water-training/",
+      "situaties": [
+        "gepest"
+      ]
+    },
+    {
+      "naam": "Speelkamer (Impuls)",
+      "soort": "overig",
+      "omschrijving": "Wekelijkse spelgroep voor kinderen van 5 tot en met 8 jaar die het lastig vinden om samen te spelen of contact te maken. Ouders krijgen praktische opvoedtips. Gegeven door Impuls.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://impulssimpelveld.nl/diensten/speelkamer/"
+    },
+    {
+      "naam": "Doe-praatgroep voor kinderen van 8 tot 12 jaar",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van Mondriaan voor kinderen van 8 tot 12 jaar met een ouder met psychische problemen of een verslaving. Kinderen ontmoeten anderen die hetzelfde meemaken en leren dat de problemen niet hun schuld zijn. Aanmelden kan het hele jaar en zonder verwijzing.",
+      "themas": [
+        "psychisch",
+        "verslaving"
+      ],
+      "url": "https://www.mondriaan.eu/activiteiten/doe-praatgroep-voor-kinderen-van-8-tot-12-jaar",
+      "contact": {
+        "naam": "Mondriaan preventie",
+        "telefoon": "088 506 72 00",
+        "email": "preventie@mondriaan.eu"
+      }
+    },
+    {
+      "naam": "Tienergroep voor tieners van 12 tot 16 jaar",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van Mondriaan voor tieners van 12 tot 16 jaar met een ouder met psychische problemen of een verslaving. Ze leren omgaan met hun gevoelens en horen dat het niet hun schuld is. Aanmelden kan het hele jaar en zonder verwijzing.",
+      "themas": [
+        "psychisch",
+        "verslaving"
+      ],
+      "url": "https://www.mondriaan.eu/activiteiten/tienergroep-voor-tieners-van-12-tot-16-jaar",
+      "contact": {
+        "naam": "Mondriaan preventie",
+        "telefoon": "088 506 72 00",
+        "email": "preventie@mondriaan.eu"
+      }
+    },
+    {
+      "naam": "Ouderondersteuningsgroep",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis groep van Mondriaan voor ouders met psychische problemen of een verslaving, en hun partner. U deelt ervaringen en leert wat u uw kind kunt vertellen en hoe u het opvoeden aanpakt als het zelf moeilijk is. Aanmelden kan zonder verwijzing.",
+      "themas": [
+        "psychisch",
+        "verslaving",
+        "opvoeden"
+      ],
+      "url": "https://www.mondriaan.eu/activiteiten/ouderondersteuningsgroep",
+      "contact": {
+        "naam": "Mondriaan preventie",
+        "telefoon": "088 506 72 00",
+        "email": "preventie@mondriaan.eu"
+      }
+    },
+    {
+      "naam": "Oudercursus ‘Laat je niks wijsmaken’",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van Mondriaan met drie bijeenkomsten voor ouders van een puber, over alcohol, drugs, vapen, gamen en gokken. U leert hoe u het gesprek aangaat en afspraken maakt.",
+      "themas": [
+        "verslaving",
+        "gamen",
+        "puberteit"
+      ],
+      "url": "https://www.mondriaan.eu/activiteiten/oudercursus-laat-je-niks-wijsmaken-over-puberteit-alcohol-andere-drugs-en-gamen",
+      "contact": {
+        "naam": "Mondriaan preventie",
+        "telefoon": "088 506 72 00",
+        "email": "preventie@mondriaan.eu"
+      },
+      "situaties": [
+        "verslaving-en-gamen"
+      ]
+    },
+    {
+      "naam": "Jongerengroep voor jongeren vanaf 16 jaar",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van Mondriaan Preventie voor jongeren vanaf 16 jaar die opgroeien met een ouder met psychische problemen of een verslaving.",
+      "themas": [
+        "jongeren",
+        "gezin",
+        "psychische problemen",
+        "verslaving"
+      ],
+      "url": "https://www.mondriaan.eu/activiteiten/jongerengroep-voor-jongeren-vanaf-16-jaar"
     }
   ],
   "directRegelen": [
@@ -527,7 +640,7 @@
     "laatstBijgewerkt": "2026-10-13"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Register van Overheidsorganisaties – gemeenten",
@@ -708,6 +821,61 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Impuls Simpelveld: Aanbod Jeugd",
+        "url": "https://impulssimpelveld.nl/jeugd/aanbod-jeugd/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Impuls Simpelveld: KIES-training",
+        "url": "https://impulssimpelveld.nl/diensten/kies-training/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Impuls Simpelveld: Rots & Water training",
+        "url": "https://impulssimpelveld.nl/diensten/rots-water-training/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Impuls Simpelveld: Speelkamer",
+        "url": "https://impulssimpelveld.nl/diensten/speelkamer/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Impuls Simpelveld: Kids & Koffie",
+        "url": "https://impulssimpelveld.nl/diensten/kids-en-koffie/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Impuls Simpelveld: Jongerenwerk",
+        "url": "https://impulssimpelveld.nl/jeugd/jongerenwerk/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Doe-praatgroep voor kinderen van 8 tot 12 jaar",
+        "url": "https://www.mondriaan.eu/activiteiten/doe-praatgroep-voor-kinderen-van-8-tot-12-jaar",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Tienergroep voor tieners van 12 tot 16 jaar",
+        "url": "https://www.mondriaan.eu/activiteiten/tienergroep-voor-tieners-van-12-tot-16-jaar",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Ouderondersteuningsgroep",
+        "url": "https://www.mondriaan.eu/activiteiten/ouderondersteuningsgroep",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Oudercursus Laat je niks wijsmaken",
+        "url": "https://www.mondriaan.eu/activiteiten/oudercursus-laat-je-niks-wijsmaken-over-puberteit-alcohol-andere-drugs-en-gamen",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mondriaan: Jongerengroep voor jongeren vanaf 16 jaar",
+        "url": "https://www.mondriaan.eu/activiteiten/jongerengroep-voor-jongeren-vanaf-16-jaar",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Telefoonnummer Team Jeugd voor eerste aanmelding is een 06-nummer (niet opgenomen); geen gemeten doorlooptijden gevonden. Dekking van SWV VO Parkstad voor Simpelveld niet op eigen site bevestigd; regionale journalistiek niet doorzocht. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers geheim."

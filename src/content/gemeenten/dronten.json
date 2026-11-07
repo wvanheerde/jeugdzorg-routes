@@ -225,6 +225,84 @@
       ],
       "url": "https://www.pold.nl/voor-ouders/ouder-en-jeugdsteunpunt/",
       "verbergen": true
+    },
+    {
+      "naam": "Home-Start Dronten",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een getrainde vrijwilliger komt bij u thuis om te luisteren, mee te denken en praktisch te helpen. Gratis, voor gezinnen met kinderen en voor aanstaande ouders. De coördinator bespreekt eerst uw vraag met u.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.home-start.nl/dronten/home",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Opvoeden & zo",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van MDF (Maatschappelijke Dienstverlening Flevoland) voor ouders en verzorgers van kinderen van 3 tot 11 jaar, in zes bijeenkomsten met andere ouders. U leert positiever reageren en duidelijk grenzen stellen.",
+      "themas": [
+        "opvoeden",
+        "gedragsproblemen"
+      ],
+      "url": "https://www.mdflevoland.nl/trainingen-en-workshops/opvoeden-en-zo/",
+      "contact": {
+        "naam": "MDF",
+        "telefoon": "(0320) 21 17 00",
+        "email": "mdf@mdflevoland.nl"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Twee huizen (8 tot 12 jaar)",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van MDF voor kinderen van 8 tot 12 jaar van wie de ouders gescheiden zijn of gaan scheiden. Ze praten met leeftijdsgenoten over gevoelens en veranderingen en doen spelletjes en creatieve activiteiten. Er is ook een bijeenkomst voor ouders.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.mdflevoland.nl/trainingen-en-workshops/twee-huizen/",
+      "contact": {
+        "naam": "MDF",
+        "telefoon": "(0320) 21 17 00",
+        "email": "mdf@mdflevoland.nl"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Twee huizen 12+",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van MDF voor jongeren van wie de ouders gescheiden zijn of gaan scheiden. In zeven bijeenkomsten praten ze met anderen die hetzelfde meemaken en krijgen ze tips voor lastige situaties.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.mdflevoland.nl/trainingen-en-workshops/twee-huizen-12plus/",
+      "contact": {
+        "naam": "MDF",
+        "telefoon": "(0320) 21 17 00",
+        "email": "mdf@mdflevoland.nl"
+      },
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Piep zei de muis",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van MDF voor kinderen van 4 tot 8 jaar die spanningen thuis meemaken, bijvoorbeeld door ruzie of een ernstige ziekte van een familielid. Met verhalen, spel en creatieve activiteiten leren ze dat hun gevoelens er mogen zijn. Ouders krijgen twee eigen bijeenkomsten.",
+      "themas": [
+        "gezin",
+        "opvoeden"
+      ],
+      "url": "https://www.mdflevoland.nl/trainingen-en-workshops/piep-zei-de-muis/",
+      "contact": {
+        "naam": "MDF",
+        "telefoon": "(0320) 21 17 00",
+        "email": "mdf@mdflevoland.nl"
+      }
     }
   ],
   "directRegelen": [
@@ -350,7 +428,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Dronten: Jeugdhulp",
@@ -501,6 +579,41 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "MDF: Trainingen en workshops",
+        "url": "https://www.mdflevoland.nl/trainingen-en-workshops/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "MDF: Opvoeden & zo",
+        "url": "https://www.mdflevoland.nl/trainingen-en-workshops/opvoeden-en-zo/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "MDF: Twee huizen",
+        "url": "https://www.mdflevoland.nl/trainingen-en-workshops/twee-huizen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "MDF: Twee huizen 12+",
+        "url": "https://www.mdflevoland.nl/trainingen-en-workshops/twee-huizen-12plus/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "MDF: Piep zei de muis",
+        "url": "https://www.mdflevoland.nl/trainingen-en-workshops/piep-zei-de-muis/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Home-Start Dronten",
+        "url": "https://www.home-start.nl/dronten/home",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Icare Jeugdgezondheidszorg: Opvoedondersteuning",
+        "url": "https://www.icarejgz.nl/gezond-opgroeien/opvoeden/opvoedondersteuning/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Raadsinformatie zit achter een bot-controle; begroting 2027 nog niet verschenen. Geen aparte crisispagina (spoedlink gaat naar Huiselijk geweld). Doorlooptijden en cliëntervaring jeugd niet gevonden. Plan regio: vanaf 2027 meer hulp bij complexe problemen gezamenlijk inkopen (jaarstukken 2025)."

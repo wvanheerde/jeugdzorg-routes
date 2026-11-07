@@ -227,6 +227,90 @@
         "autisme",
         "verstandelijke-beperking"
       ]
+    },
+    {
+      "naam": "Buurtgezinnen Dongen",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een steungezin uit de buurt helpt gezinnen die steun kunnen gebruiken, bijvoorbeeld met extra aandacht voor de kinderen of ontlasting van de ouders. Een coördinator koppelt u.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/brabant/dongen/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Opvoeden in 2 huizen",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD Hart voor Brabant (jeugdgezondheidszorg) voor ouders die uit elkaar zijn. U denkt na over wat uw kind nodig heeft en hoe u het ouderschap vormgeeft vanuit twee huizen. De cursus is er in Midden-Brabant, waar Dongen onder valt.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/opvoeden-in-2-huizen/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Opvoeden & zo",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD Hart voor Brabant (jeugdgezondheidszorg) voor ouders van een kind op de basisschool. U krijgt praktische tips over grenzen stellen en lastig gedrag en wisselt ervaringen uit met andere ouders.",
+      "themas": [
+        "opvoeden"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/oudercursus-opvoeden-en-zo/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Peuter in zicht",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD Hart voor Brabant (jeugdgezondheidszorg) voor ouders van een peuter. U krijgt tips over de ontwikkeling en over driftbuien en 'nee'-fases en wisselt ervaringen uit met andere ouders.",
+      "themas": [
+        "opvoeden",
+        "peuter"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/oudercursus-peuter-in-zicht-middenbrabant/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Omgaan met pubers",
+      "soort": "oudergroep",
+      "omschrijving": "Gratis cursus van de GGD Hart voor Brabant (jeugdgezondheidszorg) voor ouders van een puber. U praat over de puberteit, in gesprek blijven, afspraken maken en grenzen stellen, met andere ouders.",
+      "themas": [
+        "opvoeden",
+        "puber"
+      ],
+      "url": "https://www.ggdhvb.nl/cursus/omgaan-met-pubers-midden-brabant/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Brussengroep",
+      "soort": "overig",
+      "omschrijving": "Groep voor kinderen van 8 tot 12 jaar met een broer of zus met een beperking, chronische ziekte, ADHD, autisme of psychische problemen. Zes bijeenkomsten, gratis, georganiseerd door MEE De Meent Groep en genoemd door het Dorpsteam Dongen. De groep komt bij elkaar in Tilburg.",
+      "themas": [
+        "broers en zussen",
+        "zelfbeeld"
+      ],
+      "url": "https://dorpsteamdongen.nl/alle-diensten/brussengroep",
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Ondersteuning bij uit elkaar gaan",
+      "soort": "informatiepunt",
+      "omschrijving": "Het Dorpsteam helpt ouders die uit elkaar gaan of al uit elkaar zijn met vragen over opvoeden, praten met de ander en het scheidingsproces. Er zijn ook een training voor gescheiden ouders en gesprekken voor kinderen.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://dorpsteamdongen.nl/alle-diensten/ondersteuning-bij-uit-elkaar-gaan",
+      "situaties": [
+        "scheiding"
+      ]
     }
   ],
   "directRegelen": [
@@ -386,7 +470,7 @@
     "laatstBijgewerkt": "2026-10-13"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Dongen: Jeugdhulp",
@@ -547,6 +631,46 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Opvoeden in 2 huizen",
+        "url": "https://www.ggdhvb.nl/cursus/opvoeden-in-2-huizen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Opvoeden & zo",
+        "url": "https://www.ggdhvb.nl/cursus/oudercursus-opvoeden-en-zo/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Peuter in zicht",
+        "url": "https://www.ggdhvb.nl/cursus/oudercursus-peuter-in-zicht-middenbrabant/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD Hart voor Brabant: Omgaan met pubers",
+        "url": "https://www.ggdhvb.nl/cursus/omgaan-met-pubers-midden-brabant/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Buurtgezinnen: Dongen",
+        "url": "https://www.buurtgezinnen.nl/waar/brabant/dongen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Dorpsteam Dongen: Brussengroep",
+        "url": "https://dorpsteamdongen.nl/alle-diensten/brussengroep",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Dorpsteam Dongen: Ondersteuning bij uit elkaar gaan",
+        "url": "https://dorpsteamdongen.nl/alle-diensten/ondersteuning-bij-uit-elkaar-gaan",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Dorpsteam Dongen: Hier ben IK!",
+        "url": "https://dorpsteamdongen.nl/alle-diensten/hier-ben-ik",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Doorlooptijden toegang niet gevonden in jaarstukken en raadsinformatie; regionale journalistiek en IGJ niet doorzocht. Dekking van Portvolio en Ouderlicht voor Dongen volgt uit de steunpuntenkaart, niet uit hun eigen site. De pgb-pagina van de gemeente noemt ook de Wmo; voor jeugd geldt de Verordening jeugdhulp."

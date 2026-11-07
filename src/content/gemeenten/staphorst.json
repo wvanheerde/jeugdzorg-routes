@@ -210,6 +210,118 @@
       ],
       "url": "https://ouder-jeugdsteunpunt.nl/",
       "verbergen": true
+    },
+    {
+      "naam": "Gezinsvrijwilligers van Evenmens in Staphorst",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vrijwilliger helpt een gezin of jongere met veel zorgen en stress, als coach of maatje op een informele manier. Het is vrijwillig. Staphorst staat bij Evenmens als werkgebied.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://evenmens.nl/dienst/hulp-aan-gezinnen/gezinvrijwilligers/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Koffie & koters",
+      "soort": "oudergroep",
+      "omschrijving": "Koffieochtend in de bibliotheek van Staphorst voor ouders van jonge kinderen, met een thema of gastspreker. Gratis; kinderen mogen mee. Georganiseerd met de jeugdgezondheidszorg van GGD IJsselland.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jonggezondstaphorst.nl/activiteiten/koffie-en-koters/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "De Opvoedlijn van Stichting Schuilplaats",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis advies bij opvoedvragen voor ouders en opvoeders in Staphorst, van peuter tot puber, vanuit een Bijbels perspectief. U kunt op vaste tijden bellen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jonggezondstaphorst.nl/activiteiten/de-opvoedlijn-van-stichting-schuilplaats/",
+      "contact": {
+        "naam": "De Opvoedlijn, Stichting Schuilplaats",
+        "telefoon": "0318 79 30 31",
+        "openingstijden": "Woensdagochtend, behalve in schoolvakanties"
+      },
+      "voorIedereen": true
+    },
+    {
+      "naam": "Boekenbas voor ouders van een eerste kind",
+      "soort": "oudergroep",
+      "omschrijving": "Groep voor ouders van een eerste kind, die in drie jaar zes avonden samenkomt over hechting, taal, voorlezen en opvoeddilemma's. Van de jeugdgezondheidszorg van GGD IJsselland met de bibliotheek. Gratis.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.jonggezondstaphorst.nl/activiteiten/boekenbas/"
+    },
+    {
+      "naam": "KIES: kind in een scheiding (De Kern)",
+      "soort": "overig",
+      "omschrijving": "Spel- en praatgroep van maatschappelijk werk De Kern voor kinderen van 7 tot en met 12 jaar van wie de ouders gaan scheiden of gescheiden zijn. Acht bijeenkomsten, gratis, met een kennismakingsgesprek vooraf.",
+      "themas": [
+        "scheiding",
+        "gezin"
+      ],
+      "url": "https://www.stdekern.nl/groepswerk/kies-kind-een-scheiding-1",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Sociale vaardigheidstraining voor kinderen (De Kern)",
+      "soort": "overig",
+      "omschrijving": "Gratis groep van De Kern voor kinderen in groep 5 tot en met 8 die verlegen zijn, snel boos worden of moeilijk vriendjes maken. Kinderen oefenen samen hoe ze hiermee omgaan.",
+      "themas": [
+        "opvoeden",
+        "school"
+      ],
+      "url": "https://www.stdekern.nl/groepswerk/sociale-vaardigheidstraining-2"
+    },
+    {
+      "naam": "Weerbaarheidstraining voor kinderen groep 5 tot en met 8",
+      "soort": "overig",
+      "omschrijving": "Training in een klein groepje, twee keer per jaar, van De Kern met het jongerenwerk van Saam. Kinderen werken aan zelfvertrouwen, grenzen aangeven en omgaan met pesten. Gratis.",
+      "themas": [
+        "pesten",
+        "school"
+      ],
+      "url": "https://www.jonggezondstaphorst.nl/activiteiten/weerbaarheidstraining-groep-5-t-m-8/",
+      "situaties": [
+        "gepest"
+      ]
+    },
+    {
+      "naam": "Steun voor jonge mantelzorgers van 6 tot 23 jaar (Carinova)",
+      "soort": "overig",
+      "omschrijving": "Individuele steun en activiteiten voor kinderen en jongeren die zorgen voor of zich zorgen maken om een ziek of beperkt gezinslid. Er zijn groepen per leeftijd. Gratis, van het Steunpunt Mantelzorg van Carinova.",
+      "themas": [
+        "mantelzorg",
+        "gezin"
+      ],
+      "url": "https://www.jonggezondstaphorst.nl/activiteiten/voor-jonge-mantelzorgers-tussen-de-6-en-23-jaar/",
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
+    },
+    {
+      "naam": "Ondersteuning bij rouw en verlies voor kind en ouder",
+      "soort": "informatiepunt",
+      "omschrijving": "Jeugdverpleegkundigen van de jeugdgezondheidszorg (GGD IJsselland) denken mee als uw kind te maken heeft met rouw. U krijgt praktische adviezen om uw kind te steunen. U kunt mailen of bellen.",
+      "themas": [
+        "rouw",
+        "opvoeden"
+      ],
+      "url": "https://www.jonggezondstaphorst.nl/activiteiten/ondersteuning-bij-rouw-en-verlies/",
+      "situaties": [
+        "rouw"
+      ]
     }
   ],
   "directRegelen": [
@@ -372,7 +484,7 @@
     "laatstGecontroleerd": "2026-10-23"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Staphorst: Jeugdhulp",
@@ -538,6 +650,36 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Stichting De Kern: Staphorst",
+        "url": "https://stdekern.nl/gemeentes/staphorst",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Stichting De Kern: groepswerk Staphorst",
+        "url": "https://www.stdekern.nl/groepswerk?f%5B0%5D=gemeente%3AStaphorst",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Evenmens: gezinsvrijwilligers",
+        "url": "https://evenmens.nl/dienst/hulp-aan-gezinnen/gezinvrijwilligers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Jong Gezond Staphorst: activiteiten",
+        "url": "https://www.jonggezondstaphorst.nl/activiteiten/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Staphorst: Welzijnsaanbod en welzijnsorganisaties",
+        "url": "https://www.staphorst.nl/welzijnsaanbod-en-welzijnsorganisaties",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Staphorst: Opvoeden",
+        "url": "https://www.staphorst.nl/opvoeden",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Doorlooptijden toegang niet gevonden, regionale journalistiek niet doorzocht; rekenkamerrapport jeugdzorg 2022 is ouder dan drie jaar en niet gebruikt. Samenwerkingsverband VO voor Staphorst niet vastgesteld (VO 22.03 noemt Staphorst niet); pgb-regels komen uit de verordening 2027. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers geheim."

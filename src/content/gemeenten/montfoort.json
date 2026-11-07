@@ -210,6 +210,114 @@
       ],
       "url": "https://jeugdteammontfoort.nl/jongerenwerk/",
       "verbergen": true
+    },
+    {
+      "naam": "Handjehelpen (maatjes voor gezinnen)",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een vrijwilliger als maatje voor gezinnen met een kind met een beperking of chronische ziekte, bijvoorbeeld om te spelen, voor te lezen of praktisch te helpen.",
+      "themas": [
+        "gezin",
+        "mantelzorg"
+      ],
+      "url": "https://www.handjehelpen.nl/hulp-nodig",
+      "situaties": [
+        "langdurig-ziek"
+      ]
+    },
+    {
+      "naam": "Webinar Sterk en positief ouderschap",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD regio Utrecht over positief opvoeden bij lastige momenten. Terug te kijken.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggdru.nl/mijnkind/webinars/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "Webinar Even geen superouder: positief opvoeden met minder stress",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD regio Utrecht over stress als ouder en hoe u dan toch positief opvoedt. Terug te kijken.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://ggdru.nl/mijnkind/webinars/"
+    },
+    {
+      "naam": "Webinar Als kinderen bang zijn",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD regio Utrecht voor ouders: wanneer hoort angst bij opgroeien en wanneer is extra aandacht nodig. Terug te kijken.",
+      "themas": [
+        "angst",
+        "opvoeden"
+      ],
+      "url": "https://ggdru.nl/mijnkind/webinars/",
+      "situaties": [
+        "angst-of-somberheid"
+      ]
+    },
+    {
+      "naam": "Webinar Pubers, als je ze begrijpt zijn ze best leuk",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD regio Utrecht over het opvoeden van pubers. Terug te kijken.",
+      "themas": [
+        "puber",
+        "opvoeden"
+      ],
+      "url": "https://ggdru.nl/mijnkind/webinars/"
+    },
+    {
+      "naam": "Webinar Zindelijkheid: een luier maakt luier",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD regio Utrecht over hoe u uw kind (1,5 tot 5 jaar) helpt zindelijk te worden. Terug te kijken.",
+      "themas": [
+        "peuter",
+        "zindelijkheid"
+      ],
+      "url": "https://ggdru.nl/mijnkind/webinars/",
+      "situaties": [
+        "zindelijkheid"
+      ]
+    },
+    {
+      "naam": "Webinar Slapen in het eerste jaar",
+      "soort": "informatiepunt",
+      "omschrijving": "Gratis webinar van de GGD regio Utrecht voor ouders van een baby die moeite heeft met slapen. Terug te kijken.",
+      "themas": [
+        "slaap",
+        "baby"
+      ],
+      "url": "https://ggdru.nl/mijnkind/webinars/",
+      "situaties": [
+        "slaapproblemen"
+      ]
+    },
+    {
+      "naam": "Online training Villa Pinedo voor gescheiden ouders",
+      "soort": "oudergroep",
+      "omschrijving": "Online training van zes onderdelen voor ouders die uit elkaar zijn of gaan, over hoe u pijn voor uw kind beperkt. Gratis voor inwoners van Montfoort, de gemeente betaalt.",
+      "themas": [
+        "scheiding",
+        "opvoeden"
+      ],
+      "url": "https://training.villapinedo.nl/",
+      "situaties": [
+        "scheiding"
+      ]
+    },
+    {
+      "naam": "Jonge mantelzorgers (SWOM)",
+      "soort": "overig",
+      "omschrijving": "Ondersteuning van de welzijnsorganisatie SWOM voor kinderen en jongeren tot en met 24 jaar met thuis iemand die langdurig ziek is, een beperking heeft of verslaafd is.",
+      "themas": [
+        "mantelzorg"
+      ],
+      "url": "https://www.swomontfoort.nl/jonge-mantelzorgers",
+      "situaties": [
+        "mantelzorg"
+      ]
     }
   ],
   "directRegelen": [
@@ -466,7 +574,7 @@
     "laatstBijgewerkt": "2026-10-13"
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Montfoort: Jeugdhulp en jongerenwerk",
@@ -602,6 +710,36 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Handjehelpen: hulp nodig",
+        "url": "https://www.handjehelpen.nl/hulp-nodig",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "GGD regio Utrecht: webinars voor ouders",
+        "url": "https://ggdru.nl/mijnkind/webinars/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Villa Pinedo: online training voor gescheiden ouders",
+        "url": "https://training.villapinedo.nl/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Gemeente Montfoort: Jeugdhulp en jongerenwerk (Villa Pinedo gratis)",
+        "url": "https://www.montfoort.nl/Alle_onderwerpen/Zorg_en_hulp/Jeugdhulp_en_jongerenwerk",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "SWOM: Jonge mantelzorgers",
+        "url": "https://www.swomontfoort.nl/jonge-mantelzorgers",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Mucha groepswerk (alleen IJsselstein, Lopik, Nieuwegein)",
+        "url": "https://www.muchacoaching.nl/groepswerk/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Programmabegroting 2027 nog niet verschenen; geen cliëntervaringsonderzoek jeugd na 2017, geen doorlooptijden en geen klachtencommissie Jeugdteam gevonden. Telefoonnummer Jeugdteam komt van de gemeentesite (0348); de eigen site noemt een 06-nummer. Aandeel via huisarts niet opgenomen: CBS houdt voor 2025 een deel van de verwijzercijfers geheim."

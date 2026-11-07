@@ -34,9 +34,12 @@ Lokale steun bij slaapproblemen, zelfde werkwijze:
 
 ## Na 1 januari 2027
 
+- **Breda, lokale initiatieven:** CJG Breda is opgegaan in WIJS! Breda. Kijk of de groepstrainingen van WIJS! nog per wijk gelden en pas de omschrijvingen aan (zie twijfels-initiatieven, 11).
+
 - brieven/ingebrekestelling (tip over de rechter): griffierecht € 200 is het tarief van 2026 voor een natuurlijk persoon (Jeugdwet staat niet in de Regeling verlaagd griffierecht, Awb bijlage 3). Nieuw tarief invullen. (https://www.rechtspraak.nl/naar-de-rechter/kosten-rechtszaak/griffierecht/griffierecht-bestuursrecht)
 
 - wijdemeren: gaat op in de gemeente Hilversum. Hele pagina herzien of samenvoegen met hilversum.
+- lokale initiatieven (CJG-cursuslijsten, `showcourses.asp`): de opnames van webinars lopen volgens het CJG tot 31 december 2026. Kijk in Nieuwkoop, Kaag en Braassem en Alphen aan den Rijn of de cursuspagina's nog bestaan (`npm run validate` controleert geen links; `scripts/check-links.mjs` wel).
 - stichtse-vecht: toegang gaat van TIM SV naar de gemeente. Naam, contact en routes van het nieuwe team invullen; TIM SV-route weghalen.
 - oosterhout: het Stevig Lokaal Team wordt het startpunt voor hulpvragen. Aanmelding en contactgegevens nakijken. (https://regiowbo.nl/veranderopgaven/stevige-lokale-teams/)
 - drimmelen: idem, Stevig Lokaal Team. (https://regiowbo.nl/veranderopgaven/stevige-lokale-teams/)
@@ -234,3 +237,39 @@ Bij een volgende ronde nakijken of er een nieuwer cijfer is (staan in `doorloopt
 - Awb art. 9:8 lid 1 nalezen: na hoeveel tijd hoeft een bestuursorgaan een klacht niet te behandelen (een jaar?). Op 24-10 lukte dat niet (wettekst afgekapt, samenvatting onbetrouwbaar). Als het vaststaat: eventueel "bij de gemeente: over iets van meer dan … geleden (Awb 9:8)" toevoegen bij de zin over de termijn (optie C), in `07-klacht-of-bezwaar.md`, `vastgelopen.md`, `wachten.md`, `klacht.md`, brief `klacht-toegangsteam` en `03-rechten.md`.
 - Roermond, Duiven en Maastricht zeiden in hun eigen gegevens "geen termijn"; op 24-10 gelijkgetrokken met de rest van de site (besluit gebruiker), zonder hun klachtenregeling na te lezen. Bij de volgende onderzoeksronde nakijken wat die regelingen zeggen.
 
+
+## Initiatieven (07-11-2026)
+- Horst aan de Maas: Buurtgezinnen start daar per 1 januari 2027 (buurtgezinnen.nl, locatiepagina). Na januari 2027 opnemen in `lokaleInitiatieven` (netwerken.py meldt hem als ONTBREEKT).
+- Sliedrecht (augustus 2027): de kindertrainingen van het Bonkelaarhuis en Sterk in Opvoeden linken naar nieuwsberichten voor 2026(-2027); bij een nieuw schooljaar het nieuwe bericht zoeken. De gratis cursus Omgaan met pubers (reeks november 2026 tot januari 2027) dan opnieuw bekijken.
+- West Maas en Waal (januari 2027): Sociom stopt op 31-12-2026 als welzijnsorganisatie; nagaan wie jongerenwerk, Steunpunt Mantelzorg, jonge mantelzorgers en Steunouder overneemt en `lokaleInitiatieven` aanvullen.
+- Gennep: Buurtgezinnen start na 1 januari 2027 (aanmelden kan al). Daarna opnemen in `lokaleInitiatieven` (netwerken.py meldt hem als ONTBREEKT).
+- Waalre: Buurtgezinnen start per 1 januari 2027. Daarna opnemen in `lokaleInitiatieven`.
+- Scherpenzeel (voorjaar 2027): CJG Scherpenzeel gaf in 2026 een groepstraining scheiding voor kinderen 8-12 (cjg.scherpenzeel.nl/groepstraining) en een puberbrein-cursus (november 2026); beide als nieuwsbericht, niet opgenomen. Nagaan of ze terugkomen.
+- Renswoude (2027): Stichting Malkander (Ede) neemt het welzijnswerk over van Stichting SWO; nagaan of er aanbod voor ouders of kinderen komt (stichtingmalkander.nl gaf 403).
+- Wageningen: baby- en peutercafé bij Markt 17 (bron: Welsaam-nieuwsbericht mei 2024) op 2026-11-07 weggehaald omdat niet bevestigd was dat het nog loopt. Nagaan of het er nog is (Markt 17, Solidez); zo ja, terugzetten.
+- Deurne: Werkgroep Opvoeden en Opgroeien (Kei Goed Gezond Gelukkig Deurne) op 2026-11-07 weggehaald (deurne.nl/nieuws/samenopvoeden gaf 404). Nagaan of de werkgroep nog bestaat en een vaste pagina heeft.
+- Vaals, Eijsden-Margraten, Gulpen-Wittem, Valkenburg aan de Geul: navragen bij Home-Start 043 of zij ook buiten Maastricht en Meerssen werken (cjg043.nl noemt deze gemeenten, home-start.nl niet). Pas opnemen als home-start.nl ze noemt.
+- Oostzaan en Wormerland (voorjaar 2027): jeugdteamoostzaanwormerland.nl bestaat niet meer; nagaan of info@jeugdteamoostzaanwormerland.nl nog op de gemeentesites staat, anders het e-mailadres in de wijkteamroute vervangen.
+
+## Mama Vita (07-11-2026)
+Alleen groepen met een volgende bijeenkomst in de agenda staan op de gemeentepagina's (`netwerken.py ophalen` meldt de rest). Voorjaar 2027 (april) opnieuw `python3 scripts/onderzoek/netwerken.py ophalen` draaien en per groep nagaan of er weer bijeenkomsten in de agenda staan; zo ja, opnemen.
+- Mama Vita Zaanstad (zaanstad): laatste bijeenkomst 13-10-2026, geen volgende in de agenda. Voorjaar 2027 nakijken.
+- Mama Vita Twente (14 Twentse gemeenten): laatste bijeenkomst 28-09-2026, geen volgende. Voorjaar 2027 nakijken.
+- Mama Vita Deventer (deventer): laatste bijeenkomst 19-06-2026. Voorjaar 2027 nakijken.
+- Mama Vita IJmond (beverwijk, heemskerk, velsen, uitgeest; kwam samen in Uitgeest): laatste bijeenkomst 17-06-2026. Voorjaar 2027 nakijken.
+- Mama Vita Zeewolde-Harderwijk (zeewolde, harderwijk): laatste bijeenkomst 18-03-2026. Voorjaar 2027 nakijken.
+- Mama Vita ZHW Den Haag (den-haag): laatste bijeenkomst 24-02-2026. Voorjaar 2027 nakijken.
+- Mama Vita Rivierenland Culemborg (culemborg): laatste bijeenkomst 12-11-2025; lijkt gestopt. Voorjaar 2027 nakijken.
+- Vught: Regionaal trainingscentrum (Triple P, KIES e.a.) meldt een tijdelijke deelnamestop voor Vught (nog op 2026-11-07). Na opheffing de trainingen per stuk bij Vught opnemen (zoals bij 's-Hertogenbosch).
+- Breda (januari 2027): CJG gaat op in WIJS! Breda; de WIJS!-trainingen (Ouders onder Elkaar, WIJStaansterker!, Geweldloos Verzet, Rust en Regie) zijn dan voor de hele gemeente. De wijkbeperking uit de omschrijvingen halen.
+- Voerendaal en Heerlen: ADHD-oudertraining van JENS geldt nu alleen in Landgraaf (jens_diensten-data); kijken of hij later ook in Heerlen of Voerendaal komt.
+- Initiatieven, open navraag (gesloten 2026-11-07, voorjaar 2027 opnieuw kijken):
+  - Nieuwkoop: noemt Home-Start Alphen aan den Rijn ook Nieuwkoop (home-start.alphenadrijn@humanitas.nl)?
+  - Eindhoven: bestaan de groepen van Bureau Jong voor kinderen van gescheiden ouders nog (bureaujong.nl toonde spam; WIJeindhoven)?
+  - Amsterdam: nieuwe datum voor Positief Opvoeden Gezonde leefstijl (OKT)? Dan opnemen met situatie overgewicht.
+  - Zaanstad: centrumjong.nl opnieuw proberen (KOPP, cursus voor alleenstaande ouders).
+  - Roermond: Kinderen uit de Knel (raadsstuk; Herstelacademie, METggz?).
+  - Doetinchem: oudercafé Izzy kafeetje (Ouderschap by Nature; Buurtplein Doetinchem).
+  - Bunschoten: lopen de trainingen van De Boei (agenda was leeg tot maart 2027)?
+  - Zeewolde: KIES via Meerinzicht/Team Jeugd (aanmeldformulier actief, geen pagina).
+  - Nuenen: ouder-kindcafé en trainingen via het CMD (nuenenhelpt.nl noemt geen namen of data).

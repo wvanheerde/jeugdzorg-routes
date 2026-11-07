@@ -67,3 +67,27 @@ Functionaliteit: Situaties
     Dan zie ik "sinds het iets ergs heeft meegemaakt"
     En gaat de link met precies de tekst "Trauma" naar "situaties/trauma/"
 
+
+  Scenario: Na het kiezen van de gemeente staat de lokale steun bij deze situatie bovenaan bij de soorten hulp
+    Lokale initiatieven zijn per situatie gelabeld (lokaleInitiatieven.situaties); op de situatiepagina staan die van de gekozen gemeente
+    die bij deze situatie horen, bovenaan bij de soorten hulp: concreet en dichtbij, vóór de uitleg over soorten jeugdhulp (06-11).
+    Gegeven ik open de pagina van een situatie met lokale steun in een gemeente
+    Als ik die gemeente kies
+    Dan staat onder "Welke hulp bestaat er?" de lokale steun van die gemeente bij deze situatie
+    En staat de lokale steun boven de kaarten met soorten hulp
+    En staat de kop "Soorten jeugdhulp" tussen de lokale steun en de kaarten met soorten hulp
+    En staat er geen lokale steun van die gemeente bij andere situaties
+
+  Scenario: Zonder lokale steun bij deze situatie staat er geen blok met lokale steun
+    Gegeven ik open de pagina van een situatie zonder lokale steun in een gemeente
+    Als ik die gemeente kies
+    Dan staat er geen lokale steun onder de soorten hulp
+    En zie ik de kop "Soorten jeugdhulp" niet
+    En noemt geen kaart lokale steun hierboven
+
+  Scenario: De kaart over opvoedondersteuning wijst naar de lokale steun erboven
+    Wie bij de kaart begint, ziet dat er in de gemeente groepen en trainingen bij deze situatie zijn (06-11). Gewone tekst, geen link:
+    de kaart is zelf al een link.
+    Gegeven ik open de pagina van een situatie met de kaart "Opvoed- en opgroeiondersteuning" en lokale steun in een gemeente
+    Als ik die gemeente kies
+    Dan wijst de kaart "Opvoed- en opgroeiondersteuning" naar de lokale steun hierboven

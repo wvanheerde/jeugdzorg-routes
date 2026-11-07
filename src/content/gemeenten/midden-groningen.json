@@ -234,6 +234,61 @@
       ],
       "url": "https://www.kwartierzorgenwelzijn.nl/",
       "verbergen": true
+    },
+    {
+      "naam": "Buurtgezinnen Midden-Groningen",
+      "soort": "vrijwilligers",
+      "omschrijving": "Een stabiel gezin uit de buurt steunt een gezin dat dat kan gebruiken. Kinderen krijgen extra aandacht en ouders worden ontlast. Vrijwilligers van Buurtgezinnen koppelen de gezinnen.",
+      "themas": [
+        "opvoeden",
+        "gezin"
+      ],
+      "url": "https://www.buurtgezinnen.nl/waar/groningen/midden-groningen/",
+      "voorIedereen": true
+    },
+    {
+      "naam": "ZOO-vaardig! training voor kinderen",
+      "soort": "overig",
+      "omschrijving": "Training van Kwartier Zorg & Welzijn voor kinderen die willen oefenen met sociale vaardigheden. Zo krijgen ze meer zelfvertrouwen. Ouders melden hun kind aan. Is er nog geen nieuwe groep, dan kunt u uw interesse doorgeven.",
+      "themas": [
+        "sociale vaardigheden",
+        "gezin"
+      ],
+      "url": "https://www.kwartierzorgenwelzijn.nl/waarvoor-kun-je-bij-ons-terecht/meedoen-en-ontmoeten/trainingsaanbod/"
+    },
+    {
+      "naam": "UniQ, inloop voor jongeren met autisme",
+      "soort": "overig",
+      "omschrijving": "Inloop in jongerencentrum Amovement in Hoogezand voor jongeren met autisme, om andere jongeren te ontmoeten. Het is een activiteit van het jongerenwerk van Kwartier Zorg & Welzijn. Het is om de week.",
+      "themas": [
+        "autisme",
+        "jongeren"
+      ],
+      "url": "https://www.kwartierzorgenwelzijn.nl/waarvoor-kun-je-bij-ons-terecht/jongeren/",
+      "situaties": [
+        "autisme"
+      ]
+    },
+    {
+      "naam": "Activiteiten voor jonge mantelzorgers",
+      "soort": "overig",
+      "omschrijving": "Het jongerenwerk van Kwartier Zorg & Welzijn organiseert activiteiten voor kinderen en jongeren tot en met 24 jaar die opgroeien met een gezinslid dat chronisch ziek is, een beperking of psychische problemen heeft. Ze ontmoeten jongeren in dezelfde situatie. Ouders of jongeren kunnen zich aanmelden bij het jongerenwerk.",
+      "themas": [
+        "mantelzorg",
+        "jongeren"
+      ],
+      "url": "https://www.kwartierzorgenwelzijn.nl/waarvoor-kun-je-bij-ons-terecht/jongeren/jonge-mantelzorgers/",
+      "contact": {
+        "naam": "Jongerenwerk Kwartier Zorg & Welzijn",
+        "telefoon": "0598 36 49 00",
+        "email": "jongerenwerk@kwartierzorgenwelzijn.nl",
+        "openingstijden": "Maandag tot en met donderdag"
+      },
+      "situaties": [
+        "mantelzorg",
+        "langdurig-ziek",
+        "verstandelijke-beperking"
+      ]
     }
   ],
   "directRegelen": [
@@ -491,7 +546,7 @@
     }
   },
   "meta": {
-    "laatstGecontroleerd": "2026-10-16",
+    "laatstGecontroleerd": "2026-11-07",
     "bronnen": [
       {
         "titel": "Gemeente Midden-Groningen - Sociaal Team",
@@ -707,6 +762,31 @@
         "titel": "William Schrikker Jeugdbescherming & Jeugdreclassering: over ons (landelijk)",
         "url": "https://williamschrikker.nl/over-ons/",
         "geraadpleegd": "2026-10-16"
+      },
+      {
+        "titel": "Buurtgezinnen - Midden-Groningen",
+        "url": "https://www.buurtgezinnen.nl/waar/groningen/midden-groningen/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kwartier Zorg & Welzijn - Trainingsaanbod",
+        "url": "https://www.kwartierzorgenwelzijn.nl/waarvoor-kun-je-bij-ons-terecht/meedoen-en-ontmoeten/trainingsaanbod/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kwartier Zorg & Welzijn - Jongerenwerk",
+        "url": "https://www.kwartierzorgenwelzijn.nl/waarvoor-kun-je-bij-ons-terecht/jongeren/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kwartier Zorg & Welzijn - Jonge mantelzorgers",
+        "url": "https://www.kwartierzorgenwelzijn.nl/waarvoor-kun-je-bij-ons-terecht/jongeren/jonge-mantelzorgers/",
+        "geraadpleegd": "2026-11-07"
+      },
+      {
+        "titel": "Kwartier Zorg & Welzijn - Vaste activiteiten",
+        "url": "https://www.kwartierzorgenwelzijn.nl/vaste-activiteiten/",
+        "geraadpleegd": "2026-11-07"
       }
     ],
     "opmerkingen": "Cliëntervaringsonderzoek zelf (respons, opzet) en gemeten doorlooptijden niet gevonden; raadsinformatie is via de Notubiz-API maar deels doorzocht. Aanmeldformulier en pgb-aanvraagpagina niet online gevonden. Publicatiedatums jaarstukken en begroting in signalen zijn bij benadering. De jaarstukken 2025 noemen geen wachtlijstcijfer; het cijfer van eind 2024 is het laatste. Spoedroute verwijst naar Spoed voor Jeugd Groningen: informatie voor ouders (geen eigen spoedpagina voor jeugd gevonden). Dyslexieroute uit de sites van OCRN (contract met alle Groningse gemeenten; aanmelding met formulier van school en ouders, OCRN screent het dossier) en Molendrift (provincie Groningen, 7 t/m 12 jaar, start voor 13e); geen gemeentelijke of RIGG-bron die de route beschrijft. Een oudere OCRN-tekst noemde een melding van school aan CJG/WIJ/sociaal team een week vooraf; niet meer op de site."

@@ -2,11 +2,14 @@
 titel: "Hoe gaat het met de jeugdhulp in Nederland?"
 samenvatting: "Een beeld uit ons onderzoek bij alle 342 gemeenten, met landelijke cijfers ernaast."
 volgorde: 8
-laatstGecontroleerd: "2026-10-23"
+laatstGecontroleerd: "2026-11-07"
 bronnen:
   - titel: "CBS – Minder jongeren met jeugdzorg in 2025 (30-4-2026)"
     url: https://www.cbs.nl/nl-nl/nieuws/2026/18/minder-jongeren-met-jeugdzorg-in-2025
-    geraadpleegd: "2026-10-23"
+    geraadpleegd: "2026-11-07"
+  - titel: "CBS – Opnieuw minder jongeren met jeugdzorg (eerste halfjaar 2026)"
+    url: https://www.cbs.nl/nl-nl/nieuws/2026/44/opnieuw-minder-jongeren-met-jeugdzorg
+    geraadpleegd: "2026-11-07"
   - titel: "CBS StatLine 85097NED – Jeugdhulptrajecten; verwijzer, regio (gemeente), 2025"
     url: https://opendata.cbs.nl/#/CBS/nl/dataset/85097NED/table
     geraadpleegd: "2026-10-23"
@@ -27,7 +30,7 @@ bronnen:
     geraadpleegd: "2026-10-23"
 ---
 
-In 2025 kregen **477 duizend kinderen en jongeren** tot 23 jaar jeugdzorg. Dat is ruim 1 op de 10 (10,8 procent), iets minder dan een jaar eerder (CBS). De Jeugdwet is overal hetzelfde, maar elke gemeente voert hem op haar eigen manier uit. Wij hebben voor deze site de informatie van alle 342 gemeenten opgezocht: hun websites, stukken voor de gemeenteraad, onderzoeken onder ouders, rapporten van rekenkamers en nieuws. Hieronder staat wat daaruit opvalt.
+In 2025 kregen **477 duizend kinderen en jongeren** tot 23 jaar jeugdzorg. Dat is ruim 1 op de 10 (10,8 procent), iets minder dan een jaar eerder (CBS). In de eerste helft van 2026 kregen 5 procent minder jongeren jeugdzorg dan in de eerste helft van 2025 (CBS). De Jeugdwet is overal hetzelfde, maar elke gemeente voert hem op haar eigen manier uit. Wij hebben voor deze site de informatie van alle 342 gemeenten opgezocht: hun websites, stukken voor de gemeenteraad, onderzoeken onder ouders, rapporten van rekenkamers en nieuws. Hieronder staat wat daaruit opvalt.
 
 Rijk, gemeenten, aanbieders en cliëntenorganisaties werken sinds 2023 samen aan de **Hervormingsagenda Jeugd** (tot 2028). Ze willen dat kinderen en gezinnen eerder en dichterbij hulp krijgen, met een sterk team in elke gemeente, en dat de jeugdhulp betaalbaar blijft. Voor u blijft gelden: heeft uw kind hulp nodig, dan moet de gemeente zorgen voor hulp die past.
 
@@ -67,7 +70,7 @@ Ongeveer 1 op de 5 gemeenten maakt een onderzoek onder ouders en jongeren openba
 
 - In elke gemeente kunt u een **cliëntondersteuner** vragen. Die is gratis en denkt met u mee. Voor vragen over uw rechten en bij een klacht is er overal de vertrouwenspersoon van Jeugdstem.
 - In elke gemeente kunt u een **pgb** vragen.
-- In ruim de helft van de gemeenten vonden we **steun dichtbij voor alle gezinnen**, zoals een vrijwilliger die thuis meehelpt, een steunouder die af en toe uw kind opvangt, of een cursus voor ouders. In de andere vonden we die niet. Vraag het wijkteam wat er in uw buurt is.
+- In bijna alle gemeenten vonden we **steun dichtbij voor alle gezinnen**, zoals een vrijwilliger die thuis meehelpt, een steunouder die af en toe uw kind opvangt, of een cursus voor ouders. Wat er is, verschilt per gemeente. Vraag het wijkteam wat er in uw buurt is.
 - **Geldregelingen** verschillen. Bijna overal is er een collectieve zorgverzekering voor mensen met een laag inkomen. Maar ongeveer 1 op de 6 gemeenten heeft een aparte regeling voor extra kosten door ziekte of een beperking.
 
 Het Rijk heeft in 2025 extra geld voor de jeugdzorg vrijgemaakt. Tegelijk wil de Hervormingsagenda dat minder kinderen aanvullende jeugdhulp nodig hebben en dat de jeugdzorg betaalbaar blijft. Dat past bij wat we zien: veel gemeenten kijken eerst naar lichte hulp.
@@ -76,4 +79,4 @@ Het Rijk heeft in 2025 extra geld voor de jeugdzorg vrijgemaakt. Tegelijk wil de
 
 ## Zo hebben we geteld
 
-Dit zijn onze eigen tellingen, geen officiële cijfers. Ze komen uit de informatie die we per gemeente vonden, met de stand van 23 oktober 2026. Staat er in een gemeente niets over een onderwerp, dan kan het er toch spelen: we tellen alleen wat openbaar is. De landelijke cijfers komen van het CBS en het Rijk; die staan bij de bronnen. Na elke onderzoeksronde bij de gemeenten werken we dit beeld bij.
+Dit zijn onze eigen tellingen, geen officiële cijfers. Ze komen uit de informatie die we per gemeente vonden, met de stand van 7 november 2026. Staat er in een gemeente niets over een onderwerp, dan kan het er toch spelen: we tellen alleen wat openbaar is. De landelijke cijfers komen van het CBS en het Rijk; die staan bij de bronnen. Na elke onderzoeksronde bij de gemeenten werken we dit beeld bij.
