@@ -4,6 +4,7 @@ import Icon from '../components/Icon.astro';
 import GemeenteCard from '../components/GemeenteCard.astro';
 import GemeenteZoeker from '../components/GemeenteZoeker.astro';
 import Startvragen from '../components/Startvragen.astro';
+import Routekaart from '../components/Routekaart.astro';
 import { gesorteerd } from '../lib/collecties';
 import { base } from '../site';
 const gemeenten = await gesorteerd('gemeenten');
@@ -59,6 +60,7 @@ const gemeenten = await gesorteerd('gemeenten');
   <a class="meer-hint" href="#meer" data-meer-hint hidden>
     Meer op deze pagina <span aria-hidden="true">↓</span>
   </a>
+
   <div class="kicker" id="meer" style="scroll-margin-top:calc(var(--kop-hoogte, 4rem) + 1rem)">
     <h2>Drie dingen om te weten</h2>
     <span class="line"></span>
@@ -132,6 +134,18 @@ const gemeenten = await gesorteerd('gemeenten');
       <span class="arrow">Alle regelingen →</span>
     </a>
   </div>
+
+  <section aria-labelledby="routekaart-kop">
+    <div class="kicker">
+      <h2 id="routekaart-kop">De weg door de jeugdzorg</h2>
+      <span class="line"></span>
+    </div>
+    <p class="lead" style="font-size:1.05rem;margin-top:.75rem">
+      Jeugdzorg is de combinatie van jeugdhulp, jeugdbescherming en jeugdreclassering. Jeugdhulp vraagt u zelf; de andere twee komen pas in beeld bij zorgen
+      over veiligheid of een strafbaar feit.
+    </p>
+    <Routekaart />
+  </section>
 
   <div class="kicker" id="gemeenten">
     <h2>

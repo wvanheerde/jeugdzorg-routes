@@ -327,3 +327,65 @@ Functionaliteit: Voorpagina en startvragen
     Dan zie ik de hint "Meer op deze pagina"
     Als ik een stuk naar beneden scroll
     Dan zie ik de hint niet meer
+
+  Scenario: De routekaart laat zien waaruit de jeugdzorg bestaat en hoe de wegen in elkaar overlopen
+    Onder het financiële blok staat een algemene kaart, als lijnenkaart: elke weg een lijn met haltes en een eigen eind. De zin onder
+    de kop zegt waaruit de jeugdzorg bestaat (NJi-indeling). Jeugdbescherming en jeugdreclassering delen de halte bij de
+    Raad; gestippelde bogen met een pijlpunt laten zien waar jeugdhulp en jeugdbescherming in elkaar overlopen, voorzichtig geformuleerd
+    ("kan", "soms"): er is geen bron voor hoe vaak het gebeurt. Een licht strafbaar feit kan via Halt, zonder rechter
+    (bronnen: OM en Rijksoverheid). Bij elke weg staat met een vlaggetje wie hem start ("Start:" alleen voor schermlezers).
+    "Steun zonder aanvraag" (niet "gewone steun": zegt het verschil met "Hulp vragen"). "Hulp krijgen" is licht of
+    specialistisch: veel hulp geeft het wijkteam zelf. De inleiding is kort: twee zinnen. Rustig: haltes met een paar woorden, geen kaders (29-12).
+    Gegeven ik open de voorpagina
+    Dan zie ik de koppen:
+      | De weg door de jeugdzorg |
+    En staat de kop "De weg door de jeugdzorg" tussen "Financieel: waar u mogelijk recht op heeft" en "Gemeenten"
+    En zie ik "Jeugdzorg is de combinatie van jeugdhulp, jeugdbescherming en jeugdreclassering."
+    En zie ik "Jeugdhulp vraagt u zelf; de andere twee komen pas in beeld bij zorgen over veiligheid of een strafbaar feit."
+    En staan in de routekaart "Jeugdhulp" de stappen:
+      | Steun zonder aanvraag |
+      | Hulp vragen           |
+      | Hulp krijgen          |
+    En staan in de routekaart "Jeugdbescherming" de stappen:
+      | Veilig Thuis                   |
+      | Raad voor de Kinderbescherming |
+      | Jeugdbeschermer                |
+    En staan in de routekaart "Jeugdreclassering" de stappen:
+      | Strafbaar feit                 |
+      | Raad voor de Kinderbescherming |
+      | Jeugdreclasseerder             |
+    En staat in de routekaart "Jeugdhulp" de tekst "opvoedsteun"
+    En staat in de routekaart "Jeugdhulp" de tekst "licht of specialistisch"
+    En staat in de routekaart "Jeugdhulp" de tekst "huisarts"
+    En staat in de routekaart "Jeugdhulp" de tekst "wijkteam"
+    En staat in de routekaart "Jeugdreclassering" de tekst "de rechter beslist"
+    En staat bij de routekaart "Jeugdhulp" met een startvlag wie start: "u zelf"
+    En staat bij de routekaart "Jeugdbescherming" met een startvlag wie start: "Veilig Thuis of de gemeente"
+    En staat bij de routekaart "Jeugdreclassering" met een startvlag wie start: "politie en justitie"
+    En staat in de routekaart de verbinding "kan hulp regelen"
+    En staat in de routekaart de verbinding "vraagt soms onderzoek"
+    En staat in de routekaart de verbinding "regelt hulp ernaast"
+    En wijst elke verbinding in de routekaart met een pijlpunt in de richting van het verzoek
+    En zie ik "licht feit, zonder rechter"
+    En staat "Raad voor de Kinderbescherming" één keer in beeld
+    En zie ik "Stopt een maatregel, dan kan de jeugdhulp doorgaan."
+    En gaat de link "Wie u mag doorverwijzen" naar "landelijk/#02-toegang"
+
+  Scenario: De routekaart loopt van links naar rechts, ook op de telefoon
+    Zo blijft de kaart klein (29-12).
+    Gegeven ik open de voorpagina
+    Dan staan de haltes van de routekaart "Jeugdhulp" van links naar rechts
+    En staan de haltes van de routekaart "Jeugdbescherming" van links naar rechts
+    En staan de haltes van de routekaart "Jeugdreclassering" van links naar rechts
+
+  @desktop
+  Scenario: Op de laptop staan de namen van de wegen links naast de lijnen en blijft de kaart klein
+    Gegeven ik open de voorpagina
+    Dan staan de namen van de wegen links naast de routekaart
+    En is de routekaart hooguit 420 pixels hoog
+
+  @mobiel
+  Scenario: Op de telefoon staan de namen van de wegen boven de routekaart
+    Daar is naast de lijnen geen plek.
+    Gegeven ik open de voorpagina
+    Dan staan de namen van de wegen boven de routekaart

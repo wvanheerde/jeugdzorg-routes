@@ -58,6 +58,12 @@ Then('zie ik de kop {string} niet', async ({ page }, tekst: string) => {
 Then('heeft de pagina de titel {string}', async ({ page }, titel: string) => {
   await expect(page).toHaveTitle(titel);
 });
+Then('staat de kop {string} tussen {string} en {string}', async ({ page }, kop: string, boven: string, onder: string) => {
+  const echt = await koppen(page, 2);
+  const plek = (k: string) => echt.findIndex((x) => x === k || x.startsWith(k));
+  expect(plek(kop), `koppen: ${echt.join(' | ')}`).toBe(plek(boven) + 1);
+  expect(plek(onder), `koppen: ${echt.join(' | ')}`).toBe(plek(kop) + 1);
+});
 Then('zie ik de koppen:', async ({ page }, tabel: DataTable) => {
   const echt = await koppen(page);
   for (const [k] of tabel.raw())
@@ -384,4 +390,75 @@ Then('staat de tegel {string} onder de kop {string}', async ({ page }, tegel: st
 });
 Then('staat onder de kop {string} eerst de tegel {string}', async ({ page }, kop: string, tegel: string) => {
   await expect(groep(page, kop).getByRole('heading', { level: 3 }).first()).toHaveText(tegel);
+});
+
+// ---------- routekaart op de voorpagina ----------
+/** De zichtbare haltes van één weg (data-baan, zoals "Jeugdhulp"), in volgorde. Een halte kan bij twee wegen horen. */
+const routestappen = (page: Page, naam: string) => page.locator(`[data-routekaart] [data-baan~="${naam}"]`).locator('visible=true');
+const routekaart = (page: Page) => page.locator('[data-routekaart]');
+/** Tekst zonder zachte afbreekstreepjes (lange woorden breken op de telefoon af). */
+const zonderAfbreek = (t: string) => t.replace(/\u00ad/g, '').trim();
+
+Then('staan in de routekaart {string} de stappen:', async ({ page }, naam: string, tabel: DataTable) => {
+  await expect(routestappen(page, naam).first()).toBeVisible();
+  const echt = await routestappen(page, naam).locator(':scope > strong').allTextContents();
+  expect(echt.map(zonderAfbreek)).toEqual(tabel.raw().map(([s]) => s));
+});
+Then('staat in de routekaart {string} de tekst {string}', async ({ page }, naam: string, tekst: string) => {
+  await expect(
+    routestappen(page, naam)
+      .filter({ hasText: new RegExp(regex(tekst), 'i') })
+      .first(),
+  ).toBeVisible();
+});
+// Op het scherm een vlaggetje met de tekst; "Start:" staat er alleen voor schermlezers.
+Then('staat bij de routekaart {string} met een startvlag wie start: {string}', async ({ page }, naam: string, tekst: string) => {
+  const kop = routekaart(page)
+    .locator('.rk-naam')
+    .filter({ has: page.getByRole('heading', { name: naam, exact: true }) });
+  const start = kop.locator('.rk-start');
+  await expect(start).toBeVisible();
+  await expect(start.locator('svg')).toBeVisible();
+  await expect(start.locator('.sr-only')).toHaveText('Start:');
+  await expect(start).toHaveText(`Start: ${tekst}`);
+});
+Then('wijst elke verbinding in de routekaart met een pijlpunt in de richting van het verzoek', async ({ page }) => {
+  const bogen = routekaart(page).locator('svg.rk-tekening').locator('visible=true').locator('path.rk-boog');
+  await expect(bogen).toHaveCount(3);
+  for (const boog of await bogen.all()) await expect(boog).toHaveAttribute('marker-end', /url\(#rk-pijl-/);
+});
+Then('staat in de routekaart de verbinding {string}', async ({ page }, tekst: string) => {
+  await expect(routekaart(page).locator('[data-verbinding]').getByText(tekst, { exact: true }).locator('visible=true')).toBeVisible();
+});
+Then('staat {string} één keer in beeld', async ({ page }, tekst: string) => {
+  const teksten = await routekaart(page).locator('strong').locator('visible=true').allTextContents();
+  expect(teksten.map(zonderAfbreek).filter((t) => t === tekst)).toHaveLength(1);
+});
+Then('staan de haltes van de routekaart {string} van links naar rechts', async ({ page }, naam: string) => {
+  await expect(routestappen(page, naam).first()).toBeVisible();
+  // Het midden van elke halte (de tekst staat soms links of rechts van het punt, maar het midden schuift altijd op).
+  const x = await routestappen(page, naam).evaluateAll((el) => el.map((e) => e.getBoundingClientRect()).map((r) => r.left + r.width / 2));
+  for (let i = 1; i < x.length; i++) expect(x[i], `halte ${i + 1} rechts van halte ${i}`).toBeGreaterThan(x[i - 1]);
+});
+/** Waar de namen van de wegen staan ten opzichte van de lijnen (de tekening). */
+const namenEnTekening = async (page: Page) => {
+  const tekening = (await routekaart(page).locator('svg.rk-tekening').locator('visible=true').boundingBox())!;
+  const namen = await routekaart(page)
+    .locator('.rk-naam')
+    .evaluateAll((el) => el.map((e) => e.getBoundingClientRect()).map((r) => ({ rechts: r.right, onder: r.bottom })));
+  expect(namen).toHaveLength(3);
+  return { tekening, namen };
+};
+Then('staan de namen van de wegen links naast de routekaart', async ({ page }) => {
+  const lijnen = await routekaart(page).locator('svg path.rk-lijn').locator('visible=true').first().boundingBox();
+  const { namen } = await namenEnTekening(page);
+  for (const n of namen) expect(n.rechts).toBeLessThanOrEqual(lijnen!.x);
+});
+Then('staan de namen van de wegen boven de routekaart', async ({ page }) => {
+  const { tekening, namen } = await namenEnTekening(page);
+  for (const n of namen) expect(n.onder).toBeLessThanOrEqual(tekening.y);
+});
+Then('is de routekaart hooguit {int} pixels hoog', async ({ page }, max: number) => {
+  const kaart = (await routekaart(page).boundingBox())!;
+  expect(kaart.height).toBeLessThanOrEqual(max);
 });

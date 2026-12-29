@@ -87,3 +87,67 @@
 /* Voorpagina: "Keuzes wissen" naast "Toon mijn overzicht", als bescheiden tekstlink */
 .keuzes-wissen { background: none; border: 0; padding: 0 .25rem; font: inherit; font-size: .95rem; color: inherit; text-decoration: underline; cursor: pointer; align-self: center; }
 .keuzes-wissen[hidden] { display: none; }
+/* ---------- Routekaart (voorpagina, Routekaart.astro) ----------
+   Een lijnenkaart: elke weg een gekleurde lijn met haltes (jeugdhulp teal, jeugdbescherming leiblauw, jeugdreclassering
+   oker; geen alarmkleur). De tekening (svg) schaalt mee met de breedte; haltes en verbindingen zijn tekst op dezelfde
+   punten (--dx/--dy op de laptop, --mx/--my op de telefoon, in procenten) en schalen niet mee. Rustig: geen kaders of
+   vlakken, alleen lijnen, punten en tekst. Namen van de wegen: op de laptop links naast de lijn, op de telefoon als legenda. */
+.routekaart { position: relative; margin: 1.75rem 0 .5rem; --jh: var(--c-primary); --jb: #3f6b8e; --jr: #a5741f; }
+.rk-vlak { position: relative; aspect-ratio: 1100 / 300; }
+.rk-tekening { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.rk-tekening-m { display: none; }
+.rk-lijn { fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.rk-punt { fill: #fff; stroke-width: 3.5; }
+.rk-jh { stroke: var(--jh); } .rk-jb { stroke: var(--jb); } .rk-jr { stroke: var(--jr); }
+.rk-overstap { fill: #fff; stroke: var(--c-text); stroke-width: 3; }
+.rk-boog { fill: none; stroke: var(--c-muted); stroke-width: 1.6; stroke-dasharray: 4 5; }
+.rk-pijlpunt { fill: var(--c-muted); }
+.rk-naam .rk-start { display: inline-flex; align-items: baseline; gap: .3rem; }
+.rk-naam .rk-start svg { width: .8rem; height: .8rem; flex: none; align-self: center; }
+.rk-legenda { position: absolute; inset: 0; list-style: none; margin: 0; padding: 0; pointer-events: none; }
+.rk-naam { position: absolute; left: 0; top: calc(var(--dy) * 1%); transform: translateY(-50%); max-width: 14%; line-height: 1.3; }
+.rk-naam h3 { margin: 0; font-size: 1rem; }
+.rk-naam span { display: block; font-size: .74rem; color: var(--c-muted); }
+.rk-naam-jh h3 { color: var(--c-primary-dark); } .rk-naam-jb h3 { color: #335a78; } .rk-naam-jr h3 { color: #845b14; }
+.rk-halte, .rk-verbinding { --x: var(--dx); --y: var(--dy); position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); margin: 0; line-height: 1.3; }
+.rk-halte { display: grid; width: max-content; max-width: 16rem; }
+.rk-halte > strong { font-size: .86rem; }
+.rk-halte > span { font-size: .76rem; color: var(--c-muted); }
+.rk-verbinding { width: max-content; max-width: 9rem; font-size: .74rem; font-style: italic; color: var(--c-muted); }
+.d-boven { transform: translate(-50%, calc(-100% - 12px)); text-align: center; }
+.d-bovenstart { transform: translate(-10px, calc(-100% - 12px)); }
+.d-boveneind { transform: translate(calc(-100% + 10px), calc(-100% - 12px)); text-align: right; }
+.d-onder { transform: translate(-50%, 12px); text-align: center; }
+.d-onderstart { transform: translate(-10px, 12px); }
+.d-ondereind { transform: translate(calc(-100% + 10px), 12px); text-align: right; }
+.d-rechts { transform: translate(14px, -50%); }
+.d-links { transform: translate(calc(-100% - 8px), -50%); text-align: right; }
+.rk-voet { margin: .25rem 0 0; font-size: .86rem; color: var(--c-muted); }
+@media (max-width: 50rem) {
+  .routekaart { margin-top: 1.25rem; }
+  .rk-vlak { aspect-ratio: 360 / 520; margin: .5rem 0 1rem; }
+  .rk-tekening-d { display: none; }
+  .rk-tekening-m { display: block; }
+  .rk-legenda { position: static; display: grid; gap: .3rem; }
+  .rk-naam { position: relative; top: auto; transform: none; max-width: none; padding-left: 1.6rem; }
+  .rk-naam::before { content: ""; position: absolute; left: 0; top: .55em; width: 1.1rem; height: 5px; border-radius: 3px; background: var(--jh); }
+  .rk-naam h3 { display: inline; margin-right: .4rem; }
+  .rk-naam-jb::before { background: var(--jb); } .rk-naam-jr::before { background: var(--jr); }
+  .rk-naam h3 { font-size: .92rem; }
+  .rk-naam span { display: inline; }
+  .rk-halte, .rk-verbinding { --x: var(--mx); --y: var(--my); }
+  .rk-halte { max-width: 6.6rem; }
+  .rk-halte > strong { font-size: .8rem; }
+  .rk-halte > span { font-size: .72rem; }
+  .rk-verbinding { max-width: 6.5rem; }
+  .rk-halte.rk-raad { max-width: 5.4rem; }
+  .m-boven { transform: translate(-50%, calc(-100% - 12px)); text-align: center; }
+  .m-bovenstart { transform: translate(-10px, calc(-100% - 12px)); text-align: left; }
+  .m-boveneind { transform: translate(calc(-100% + 10px), calc(-100% - 12px)); text-align: right; }
+  .m-ondereind > strong { max-width: 5.2rem; justify-self: end; hyphens: manual; }
+  .m-onder { transform: translate(-50%, 12px); text-align: center; }
+  .m-onderstart { transform: translate(-10px, 12px); text-align: left; }
+  .m-ondereind { transform: translate(calc(-100% + 10px), 12px); text-align: right; }
+  .m-rechts { transform: translate(12px, -50%); text-align: left; }
+  .m-links { transform: translate(calc(-100% - 8px), -50%); text-align: right; }
+}

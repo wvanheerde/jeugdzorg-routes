@@ -1,0 +1,205 @@
+---
+/**
+ * Routekaart op de voorpagina, als lijnenkaart: de algemene weg door de jeugdzorg, voor elke gemeente gelijk.
+ * Jeugdzorg = jeugdhulp + jeugdbescherming + jeugdreclassering (NJi-indeling, CONTENT.md "Jeugdhulp, niet jeugdzorg").
+ * Elke weg is een lijn met haltes en een eigen eind. Jeugdbescherming en jeugdreclassering buigen naar elkaar toe en lopen
+ * even naast elkaar langs de Raad (overstap). Gestippelde bogen: waar jeugdhulp en jeugdbescherming in elkaar overlopen,
+ * voorzichtig geformuleerd ("kan", "soms"). Halt is een zijtak van "Strafbaar feit". Bij elke weg staat wie hem start
+ * (op de laptop links naast de lijn, op de telefoon als legenda boven de kaart).
+ * Laptop en telefoon: allebei van links naar rechts, elk met een eigen tekening (`teken`). Haltes en teksten zijn HTML op
+ * dezelfde punten (in procenten), zodat tekst niet meeschaalt en de uitleg van moeilijke woorden werkt.
+ * data-baan: bij welke weg(en) een halte hoort. Scenario's: voorpagina.feature ("routekaart").
+ */
+import Icon from './Icon.astro';
+import { base } from '../site';
+
+type Layout = {
+  w: number;
+  h: number;
+  start: number;
+  eind: number;
+  kol: [number, number, number];
+  /** Halve lengte van het stuk waar jeugdbescherming en jeugdreclassering naast elkaar lopen. */
+  spoor: number;
+  /** Hoe ver na de eerste (en voor de laatste) halte de bocht pas begint: vlak spoor voor de tekst eronder. */
+  aanloop: number;
+  jh: number;
+  jb: number;
+  jr: number;
+  halt: [number, number];
+};
+const LAYOUT = {
+  d: { w: 1100, h: 300, start: 15, eind: 97, kol: [24, 53, 83], spoor: 4, aanloop: 0, jh: 22, jb: 50, jr: 76, halt: [32, 94] },
+  m: { w: 360, h: 520, start: 1, eind: 99, kol: [8, 50, 92], spoor: 12, aanloop: 22, jh: 24, jb: 53, jr: 80, halt: [19, 91] },
+} satisfies Record<string, Layout>;
+type Kant = 'boven' | 'bovenstart' | 'boveneind' | 'onder' | 'onderstart' | 'ondereind' | 'rechts' | 'links';
+type Plek = { x: number; y: number; kant: Kant };
+
+// Het gedeelde spoor bij de Raad: jeugdbescherming boven, jeugdreclassering eronder.
+const sporen = (l: Layout) => [(l.jb + l.jr) / 2 - 2.5, (l.jb + l.jr) / 2 + 2.5];
+
+function teken(l: Layout) {
+  const X = (x: number) => (x * l.w) / 100;
+  const Y = (y: number) => (y * l.h) / 100;
+  const [k1, k2, k3] = l.kol;
+  const [rb, rr] = sporen(l);
+  const a = k2 - l.spoor;
+  const b = k2 + l.spoor;
+  const v1 = k1 + l.aanloop;
+  const v3 = k3 - l.aanloop;
+  const zwaai = (y0: number, y1: number) =>
+    `M${X(l.start)},${Y(y0)} L${X(v1)},${Y(y0)} C${X((v1 + a) / 2)},${Y(y0)} ${X((v1 + a) / 2)},${Y(y1)} ${X(a)},${Y(y1)} L${X(b)},${Y(y1)} ` +
+    `C${X((b + v3) / 2)},${Y(y1)} ${X((b + v3) / 2)},${Y(y0)} ${X(v3)},${Y(y0)} L${X(l.eind)},${Y(y0)}`;
+  const midden = (l.jh + l.jb) / 2;
+  return {
+    viewBox: `0 0 ${l.w} ${l.h}`,
+    lijnen: [
+      { k: 'jh', d: `M${X(l.start)},${Y(l.jh)} L${X(l.eind)},${Y(l.jh)}` },
+      { k: 'jb', d: zwaai(l.jb, rb) },
+      { k: 'jr', d: zwaai(l.jr, rr) },
+      { k: 'jr', d: `M${X(k1)},${Y(l.jr)} C${X(k1 + 3)},${Y(l.jr)} ${X(l.halt[0] - 6)},${Y(l.halt[1])} ${X(l.halt[0])},${Y(l.halt[1])}` },
+    ],
+    // Overgangen: Veilig Thuis → wijkteam, wijkteam → Raad, jeugdbeschermer → hulp krijgen.
+    bogen: [
+      `M${X(k1)},${Y(l.jb) - 10} C${X(k1)},${Y(midden)} ${X(k2 - 8)},${Y(l.jh) + 8} ${X(k2) - 12},${Y(l.jh) + 6}`,
+      `M${X(k2)},${Y(l.jh) + 10} L${X(k2)},${Y(rb) - 14}`,
+      `M${X(k3)},${Y(l.jb) - 10} L${X(k3)},${Y(l.jh) + 12}`,
+    ],
+    punten: [
+      ...[k1, k2, k3].map((x) => ({ k: 'jh', x: X(x), y: Y(l.jh) })),
+      { k: 'jb', x: X(k1), y: Y(l.jb) },
+      { k: 'jb', x: X(k3), y: Y(l.jb) },
+      { k: 'jr', x: X(k1), y: Y(l.jr) },
+      { k: 'jr', x: X(k3), y: Y(l.jr) },
+      { k: 'jr', x: X(l.halt[0]), y: Y(l.halt[1]) },
+    ],
+    raad: { x: X(k2) - 8, y: Y(rb) - 8, w: 16, h: Y(rr) - Y(rb) + 16 },
+  };
+}
+const tekening = { d: teken(LAYOUT.d), m: teken(LAYOUT.m) };
+
+const D = LAYOUT.d;
+const M = LAYOUT.m;
+const stijl = (d: { x: number; y: number }, m: { x: number; y: number }) => `--dx:${d.x};--dy:${d.y};--mx:${m.x};--my:${m.y}`;
+const kanten = (d: Plek, m: Plek) => `d-${d.kant} m-${m.kant}`;
+
+const haltes: { baan: string; titel: string; tekst?: string; d: Plek; m: Plek }[] = [
+  {
+    baan: 'Jeugdhulp',
+    titel: 'Steun zonder aanvraag',
+    tekst: 'school, consultatiebureau, opvoedsteun in de buurt',
+    d: { x: D.kol[0], y: D.jh, kant: 'boven' },
+    m: { x: M.kol[0], y: M.jh, kant: 'bovenstart' },
+  },
+  {
+    baan: 'Jeugdhulp',
+    titel: 'Hulp vragen',
+    tekst: 'wijkteam of huisarts',
+    d: { x: D.kol[1], y: D.jh, kant: 'boven' },
+    m: { x: M.kol[1], y: M.jh, kant: 'boven' },
+  },
+  {
+    baan: 'Jeugdhulp',
+    titel: 'Hulp krijgen',
+    tekst: 'licht of specialistisch',
+    d: { x: D.kol[2], y: D.jh, kant: 'boven' },
+    m: { x: M.kol[2], y: M.jh, kant: 'boveneind' },
+  },
+  {
+    baan: 'Jeugdbescherming',
+    titel: 'Veilig Thuis',
+    tekst: 'advies of melding',
+    d: { x: D.kol[0], y: D.jb, kant: 'onder' },
+    m: { x: M.kol[0], y: M.jb, kant: 'onderstart' },
+  },
+  { baan: 'Jeugdreclassering', titel: 'Strafbaar feit', d: { x: D.kol[0], y: D.jr, kant: 'ondereind' }, m: { x: M.kol[0], y: M.jr, kant: 'bovenstart' } },
+  {
+    baan: 'Jeugdbescherming Jeugdreclassering',
+    titel: 'Raad voor de Kinder\u00adbescherming',
+    tekst: 'onderzoekt; de rechter beslist',
+    d: { x: D.kol[1], y: sporen(D)[1] + 2, kant: 'onder' },
+    m: { x: M.kol[1], y: sporen(M)[1] + 1.5, kant: 'onder' },
+  },
+  {
+    baan: 'Jeugdbescherming',
+    titel: 'Jeugd\u00adbeschermer',
+    tekst: 'bij een maatregel',
+    d: { x: D.kol[2], y: D.jb, kant: 'onder' },
+    m: { x: M.kol[2], y: M.jb, kant: 'ondereind' },
+  },
+  { baan: 'Jeugdreclassering', titel: 'Jeugd\u00adreclasseerder', d: { x: D.kol[2], y: D.jr, kant: 'onder' }, m: { x: M.kol[2], y: M.jr, kant: 'ondereind' } },
+];
+const halt: { d: Plek; m: Plek } = { d: { x: D.halt[0] + 1, y: D.halt[1], kant: 'rechts' }, m: { x: M.halt[0] + 2.5, y: M.halt[1], kant: 'rechts' } };
+const verbindingen: { tekst: string; d: Plek; m: Plek }[] = [
+  { tekst: 'kan hulp regelen', d: { x: D.kol[0] + 2.5, y: 42, kant: 'rechts' }, m: { x: M.kol[0] + 1.5, y: 40, kant: 'rechts' } },
+  { tekst: 'vraagt soms onderzoek', d: { x: D.kol[1] + 0.8, y: 35, kant: 'rechts' }, m: { x: M.kol[1] + 1, y: 30, kant: 'rechts' } },
+  { tekst: 'regelt hulp ernaast', d: { x: D.kol[2] + 0.8, y: 35, kant: 'rechts' }, m: { x: M.kol[2] - 1, y: 38, kant: 'links' } },
+];
+const namen = [
+  { k: 'jh', naam: 'Jeugdhulp', start: 'u zelf', y: D.jh },
+  { k: 'jb', naam: 'Jeugdbescherming', start: 'Veilig Thuis of de gemeente', y: D.jb },
+  { k: 'jr', naam: 'Jeugdreclassering', start: 'politie en justitie', y: D.jr },
+];
+---
+
+<div class="routekaart" data-routekaart>
+  <ul class="rk-legenda">
+    {namen.map((n) => (
+      <li class={`rk-naam rk-naam-${n.k}`} style={`--dy:${n.y}`}>
+        <h3>{n.naam}</h3>
+        <span class="rk-start" title="Start">
+          <Icon name="flag" />
+          <span class="sr-only">Start:</span> {n.start}
+        </span>
+      </li>
+    ))}
+  </ul>
+  <div class="rk-vlak">
+    {(['d', 'm'] as const).map((v) => (
+      <svg class={`rk-tekening rk-tekening-${v}`} viewBox={tekening[v].viewBox} aria-hidden="true" focusable="false">
+        <defs>
+          <marker
+            id={`rk-pijl-${v}`}
+            viewBox="0 0 10 10"
+            refX="8"
+            refY="5"
+            markerWidth="7"
+            markerHeight="7"
+            markerUnits="userSpaceOnUse"
+            orient="auto-start-reverse"
+          >
+            <path d="M0,0 L10,5 L0,10 z" class="rk-pijlpunt" />
+          </marker>
+        </defs>
+        {tekening[v].bogen.map((d) => (
+          <path class="rk-boog" d={d} marker-end={`url(#rk-pijl-${v})`} />
+        ))}
+        {tekening[v].lijnen.map((l) => (
+          <path class={`rk-lijn rk-${l.k}`} d={l.d} />
+        ))}
+        <rect class="rk-overstap" x={tekening[v].raad.x} y={tekening[v].raad.y} width={tekening[v].raad.w} height={tekening[v].raad.h} rx="8" />
+        {tekening[v].punten.map((p) => (
+          <circle class={`rk-punt rk-${p.k}`} cx={p.x} cy={p.y} r="6" />
+        ))}
+      </svg>
+    ))}
+    {haltes.map((h) => (
+      <div class={`rk-halte ${kanten(h.d, h.m)}${h.baan.includes(' ') ? ' rk-raad' : ''}`} data-baan={h.baan} style={stijl(h.d, h.m)}>
+        <strong>{h.titel}</strong>
+        {h.tekst && <span>{h.tekst}</span>}
+      </div>
+    ))}
+    <div class={`rk-halte rk-zijtak ${kanten(halt.d, halt.m)}`} style={stijl(halt.d, halt.m)}>
+      <strong>Halt</strong>
+      <span>licht feit, zonder rechter</span>
+    </div>
+    {verbindingen.map((v) => (
+      <p class={`rk-verbinding ${kanten(v.d, v.m)}`} data-verbinding style={stijl(v.d, v.m)}>
+        {v.tekst}
+      </p>
+    ))}
+  </div>
+</div>
+<p class="rk-voet">
+  Stopt een maatregel, dan kan de jeugdhulp doorgaan. <a href={`${base}/landelijk/#02-toegang`}>Wie u mag doorverwijzen naar jeugdhulp →</a>
+</p>
