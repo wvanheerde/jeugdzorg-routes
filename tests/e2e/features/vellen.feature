@@ -119,3 +119,8 @@ Functionaliteit: Vellen om af te drukken: logboek, beschikking nalezen en "Dit i
   Scenario: Bij een nieuwe hulpverlener staat de link naar "Dit is mijn kind"
     Gegeven ik open het overzicht voor "De hulp stopt" in "Utrecht"
     Dan staat de link "Dit is mijn kind: één vel voor een nieuwe hulpverlener" onder de stap "Stopt de aanbieder met de hulp"
+
+  Scenario: Werkt de hulp niet, dan staat bij een andere hulpverlener ook de link naar "Dit is mijn kind"
+    Bij een nieuwe behandelaar moet de ouder het hele verhaal opnieuw vertellen (persona-test 07-11, Naima).
+    Gegeven ik open het overzicht voor "De hulp werkt niet" in "Leeuwarden"
+    Dan staat de link "Dit is mijn kind: één vel voor een nieuwe hulpverlener" onder de stap "Vraag om een andere hulpverlener bij dezelfde aanbieder"

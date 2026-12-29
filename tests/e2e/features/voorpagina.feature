@@ -208,6 +208,14 @@ Functionaliteit: Voorpagina en startvragen
     Dan is de knop "ADHD en ADD" aangezet
     En staat de knop "ADHD en ADD" onder "Andere situaties"
 
+  Scenario: Bij "Mijn kind wordt 18" staat een verstandelijke beperking bij de situaties die vaak spelen
+    Juist dan verandert er veel (Wlz, Wmo, mentorschap); Peter moest de knop zoeken (persona-test 07-11).
+    Gegeven ik open de voorpagina
+    Als ik als gemeente "Apeldoorn" kies
+    En ik kies "Er verandert iets"
+    En ik kies "Mijn kind wordt 18"
+    Dan staat de knop "Verstandelijke beperking" onder "Vaak bij deze leeftijd"
+
   Scenario: "Toon mijn overzicht" neemt de keuzes mee
     Bij "Mijn kind wordt 18" is er geen vraag naar de leeftijd: die is 12 tot 18.
     Gegeven ik open de voorpagina

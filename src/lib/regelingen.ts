@@ -38,12 +38,13 @@ export const regelingPast = (rol: string, a: Antwoorden, mantelNee = false): boo
  * heeft; `inkomen`: een regeling voor iedereen met een laag inkomen, op de gemeentepagina onder "Regelingen bij een laag inkomen"
  * (besluit gebruiker 23-10-2026). Zorgkosten alleen voor de ouder zelf (`alleenOuder`) staan daar ook, onder ZORGKOSTEN_OUDER.
  */
-export const GELD_SOORTEN: { id: string; label: string; inkomen?: true }[] = [
-  { id: 'meerkosten', label: 'Extra kosten bij ziekte of beperking' },
-  { id: 'zorgkosten', label: 'Andere zorgkosten' },
-  { id: 'kinderopvang', label: 'Kinderopvang om medische of sociale redenen' },
-  { id: 'leerlingenvervoer', label: 'Vervoer naar school' },
-  { id: 'mantelzorg', label: 'Mantelzorgwaardering' },
+/** tab: korte naam op het tabblad van de gemeentepagina (de regelingen bij een laag inkomen delen één tabblad). */
+export const GELD_SOORTEN: { id: string; label: string; tab?: string; inkomen?: true }[] = [
+  { id: 'meerkosten', label: 'Extra kosten bij ziekte of beperking', tab: 'Extra kosten' },
+  { id: 'zorgkosten', label: 'Andere zorgkosten', tab: 'Zorgkosten' },
+  { id: 'kinderopvang', label: 'Kinderopvang om medische of sociale redenen', tab: 'Kinderopvang' },
+  { id: 'leerlingenvervoer', label: 'Vervoer naar school', tab: 'Vervoer naar school' },
+  { id: 'mantelzorg', label: 'Mantelzorgwaardering', tab: 'Mantelzorg' },
   { id: 'zorgverzekering', label: 'Zorgverzekering bij een laag inkomen', inkomen: true },
   { id: 'bijzondere-bijstand', label: 'Bijzondere bijstand', inkomen: true },
   { id: 'meedoen', label: 'Sport, school en cultuur voor kinderen', inkomen: true },

@@ -99,7 +99,15 @@ When('ik {string} typ in {string}', async ({ page }, tekst: string, veld: string
 });
 
 When('ik op {string} druk', async ({ page }, toets: string) => {
-  const TOETS: Record<string, string> = { 'pijl omlaag': 'ArrowDown', 'pijl omhoog': 'ArrowUp', Enter: 'Enter', Escape: 'Escape', Tab: 'Tab' };
+  const TOETS: Record<string, string> = {
+    'pijl omlaag': 'ArrowDown',
+    'pijl omhoog': 'ArrowUp',
+    'pijl rechts': 'ArrowRight',
+    'pijl links': 'ArrowLeft',
+    Enter: 'Enter',
+    Escape: 'Escape',
+    Tab: 'Tab',
+  };
   await page.keyboard.press(TOETS[toets] ?? toets);
 });
 
@@ -135,6 +143,8 @@ When('ik het overzicht later opnieuw open', async ({ page }) => {
   await page.goto(u.toString());
 });
 
+/** Let op: een woord uit de begrippenlijst (lib/woorden.ts) wordt in de browser een knop met uitleg; een zin met zo'n woord splitst dan.
+ *  Kies voor vaste tekst een stuk zonder zo'n woord, anders hangt de uitkomst af van wanneer dat script klaar is. */
 Then('zie ik {string}', async ({ page }, tekst: string) => {
   await expect(page.getByText(tekst).locator('visible=true').first()).toBeVisible();
 });

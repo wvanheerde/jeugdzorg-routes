@@ -14,6 +14,22 @@ Functionaliteit: Geld en regelingen van een gemeente
     En staat de regeling van die gemeente voor "meerkosten" onder de kop "Extra kosten bij ziekte of beperking"
     En gaat de link "Welke regelingen passen bij u?" naar de regelingencheck voor die gemeente
 
+  Scenario: Elke soort regeling heeft een eigen tabblad; de regelingen bij een laag inkomen staan samen onder één
+    Net als bij de ingangen en rechten staat er steeds één soort in beeld (07-11). Op het tabblad een korte naam, in het blok de hele kop.
+    Onder "Laag inkomen" geen extra kop "Regelingen bij een laag inkomen" op het scherm (die zegt hetzelfde als het tabblad); op papier wel.
+    Gegeven ik open de pagina "gemeenten/utrecht/"
+    Dan zie ik de tabbladen:
+      | Extra kosten |
+      | Laag inkomen |
+    En is het tabblad "Extra kosten" gekozen
+    En staat alleen het tabblad "Extra kosten" open
+    En zie ik de kop "Extra kosten bij ziekte of beperking"
+    En zie ik "Kosten die niemand vergoedt, kunt u soms aftrekken in de belastingaangifte."
+    Als ik het tabblad "Laag inkomen" kies
+    Dan staat alleen het tabblad "Laag inkomen" open
+    En zie ik de kop "Sport, school en cultuur voor kinderen"
+    En zie ik de kop "Regelingen bij een laag inkomen" niet
+
   Scenario: Filteren op een soort regeling
     Gegeven ik open de pagina "gemeenten/"
     Als ik kies "Extra kosten bij ziekte of beperking"
@@ -25,7 +41,8 @@ Functionaliteit: Geld en regelingen van een gemeente
     Gegeven ik open de pagina van een gemeente met een regeling voor "meedoen"
     Dan staat de regeling van die gemeente voor "meedoen" onder de kop "Sport, school en cultuur voor kinderen"
     En staat de kop "Sport, school en cultuur voor kinderen" onder "Regelingen bij een laag inkomen"
-    En zie ik "Zorg voor een kind kost vaak tijd en geld, en leidt soms tot minder inkomen. Deze regelingen zijn er voor iedereen met een laag inkomen; ze kunnen extra kosten helpen dragen."
+    Als ik het tabblad "Laag inkomen" kies
+    Dan zie ik "Zorg voor een kind kost vaak tijd en geld, en leidt soms tot minder inkomen. Deze regelingen zijn er voor iedereen met een laag inkomen; ze kunnen extra kosten helpen dragen."
 
   Scenario: Een zorgkostenregeling alleen voor de ouder zelf staat bij de regelingen voor een laag inkomen
     Gegeven ik open de pagina van een gemeente met een zorgkostenregeling alleen voor de ouder zelf

@@ -212,7 +212,7 @@ export const REGELING_STAP: { begin: string; rol: RegelingRol; soorten?: string[
   { begin: 'Is het met uw inkomen soms krap', rol: 'inkomen', soorten: ['zorgverzekering', 'meedoen'], overzicht: true },
   { begin: 'Gaat uw kind naar speciaal onderwijs', rol: 'vervoer', soorten: ['leerlingenvervoer'] },
   { begin: 'Zorgt u veel meer voor uw kind', rol: 'mantelzorg', soorten: ['mantelzorg'] },
-  { begin: 'Heeft uw kind altijd 24 uur per dag', rol: 'wlz' },
+  { begin: 'Heeft uw kind door een verstandelijke, lichamelijke of zintuiglijke beperking', rol: 'wlz' },
   { begin: 'Betaalt u zelf zorgkosten', rol: 'aftrek' },
 ];
 export const regelingStap = (x: string) => REGELING_STAP.find((r) => x.startsWith(r.begin));

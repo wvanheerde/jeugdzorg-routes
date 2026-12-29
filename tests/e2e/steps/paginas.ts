@@ -109,6 +109,112 @@ Then('zie ik de knop {string} niet', async ({ page }, naam: string) => {
   await expect(page.getByRole('button', { name: naam }).locator('visible=true')).toHaveCount(0);
 });
 
+// ---------- tabbladen (gemeentepagina: ingangen, rechten, lokale steun, geld) ----------
+/** Tabblad met deze naam; een aantal erachter (lokale steun: "Voor elk gezin 4") hoort er niet bij. */
+const tabblad = (page: Page, naam: string) =>
+  page
+    .getByRole('tab', { name: new RegExp(`^${regex(naam)}(\\s\\d+)?$`) })
+    .locator('visible=true')
+    .first();
+Then('zie ik de tabbladen:', async ({ page }, tabel: DataTable) => {
+  for (const [naam] of tabel.raw()) await expect(tabblad(page, naam), naam).toBeVisible();
+});
+Then('zie ik geen tabbladen', async ({ page }) => {
+  await expect(page.getByRole('tab').locator('visible=true')).toHaveCount(0);
+});
+When('ik het tabblad {string} kies', async ({ page }, naam: string) => {
+  await tabblad(page, naam).click();
+});
+Then('is het tabblad {string} gekozen', async ({ page }, naam: string) => {
+  await expect(tabblad(page, naam)).toHaveAttribute('aria-selected', 'true');
+});
+Then('is het tabblad {string} niet gekozen', async ({ page }, naam: string) => {
+  await expect(tabblad(page, naam)).toHaveAttribute('aria-selected', 'false');
+});
+/** Van de blokken onder dezelfde rij tabbladen staat alleen dat van dit tabblad in beeld (aria-controls wijst naar het blok). */
+Then('staat alleen het tabblad {string} open', async ({ page }, naam: string) => {
+  const t = tabblad(page, naam);
+  const ids = await t
+    .locator('xpath=..')
+    .getByRole('tab')
+    .evaluateAll((els) => els.map((e) => e.getAttribute('aria-controls')!));
+  const eigen = await t.getAttribute('aria-controls');
+  for (const id of ids) {
+    const blok = page.locator(`[id="${id}"]`);
+    if (id === eigen) await expect(blok, id).toBeVisible();
+    else await expect(blok, id).toBeHidden();
+  }
+});
+
+/** Een kaart met een voorbeeldbrief in het blok achter dit tabblad (Mijn overzicht: de brief bij die ingang). */
+const briefInTabblad = async (page: Page, naam: string, titel: string) => {
+  const id = await tabblad(page, naam).getAttribute('aria-controls');
+  return page.locator(`[id="${id}"] [data-brief-kaart]`, { hasText: titel }).locator('visible=true');
+};
+Then('staat in het tabblad {string} de voorbeeldbrief {string}', async ({ page }, naam: string, titel: string) => {
+  await expect(await briefInTabblad(page, naam, titel)).toHaveCount(1);
+});
+Then('staat in het tabblad {string} niet de voorbeeldbrief {string}', async ({ page }, naam: string, titel: string) => {
+  await expect(await briefInTabblad(page, naam, titel)).toHaveCount(0);
+});
+
+/** Een link uit "Direct regelen" in het blok achter dit tabblad (Mijn overzicht). */
+const linkInTabblad = async (page: Page, naam: string, link: string) => {
+  const id = await tabblad(page, naam).getAttribute('aria-controls');
+  return page.locator(`[id="${id}"] .tab-regelen`).getByRole('link', { name: link }).locator('visible=true');
+};
+Then('staat in het tabblad {string} de link {string}', async ({ page }, naam: string, link: string) => {
+  await expect(await linkInTabblad(page, naam, link)).toHaveCount(1);
+});
+Then('staat in het tabblad {string} niet de link {string}', async ({ page }, naam: string, link: string) => {
+  await expect(await linkInTabblad(page, naam, link)).toHaveCount(0);
+});
+/** Ook verborgen (achter een ander tabblad) telt mee: een link staat niet dubbel op de pagina. */
+Then('staat de link {string} één keer op de pagina', async ({ page }, link: string) => {
+  await expect(page.locator('main a', { hasText: link })).toHaveCount(1);
+});
+Then('staat er geen apart blok {string}', async ({ page }, kop: string) => {
+  await expect(page.locator('[data-direct-regelen]', { has: page.locator('h3', { hasText: kop }) }).locator('visible=true')).toHaveCount(0);
+});
+
+/** Het blok achter het gekozen tabblad bevat het blok van de gekozen gemeente (gemeente-blokken, .route-gemeente). */
+Then('staan in het gekozen tabblad de gegevens van de gemeente', async ({ page }) => {
+  const id = await page.locator('[role="tab"][aria-selected="true"]').locator('visible=true').first().getAttribute('aria-controls');
+  await expect(page.locator(`[id="${id}"] .route-gemeente`).locator('visible=true').first()).toBeVisible();
+});
+Then('staan alle routes op papier', async ({ page }) => {
+  const routes = page.locator('section#routes .route');
+  expect(await routes.count()).toBeGreaterThan(1);
+  for (const r of await routes.all()) await expect(r).toBeVisible();
+});
+
+/** Een onderdeel (section met een h2) op een pagina als Landelijk. */
+Then('heeft het onderdeel {string} geen tabbladen', async ({ page }, kop: string) => {
+  const h2 = page.locator('section > h2', { hasText: kop });
+  await expect(h2).toBeVisible();
+  await expect(h2.locator('xpath=..').getByRole('tab').locator('visible=true')).toHaveCount(0);
+});
+Then('zie ik geen tabbladen onder {string}', async ({ page }, kop: string) => {
+  await expect(
+    page
+      .locator('.gemeente-blok', { has: page.getByRole('heading', { name: kop, exact: true }) })
+      .getByRole('tab')
+      .locator('visible=true'),
+  ).toHaveCount(0);
+});
+/** Blokken (.onderdeel) onder een kop als "Hierbij handig in Utrecht" (Mijn overzicht) die in beeld staan. */
+const zichtbareOnderdelen = (page: Page, kop: string) =>
+  page
+    .locator('.gemeente-blok', { has: page.getByRole('heading', { name: kop, exact: true }) })
+    .locator('.onderdeel')
+    .locator('visible=true');
+Then('staat onder {string} precies één blok in beeld', async ({ page }, kop: string) => {
+  await expect(zichtbareOnderdelen(page, kop)).toHaveCount(1);
+});
+Then('staat onder {string} meer dan één blok in beeld', async ({ page }, kop: string) => {
+  expect(await zichtbareOnderdelen(page, kop).count()).toBeGreaterThan(1);
+});
+
 // ---------- menu ----------
 When('ik het menu open', async ({ page }) => {
   await page.locator('[data-menu-knop]').click();

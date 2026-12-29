@@ -1,38 +1,34 @@
 ---
-titel: Direct regelen (landelijk)
-samenvatting: Links die u direct naar de officiële aanvraagpagina's en formulieren brengen. Voor de meeste heeft u DigiD nodig.
+titel: "Wlz aanvragen bij het CIZ"
+samenvatting: "Voor een kind met een verstandelijke, lichamelijke of zintuiglijke beperking of een ernstige lichamelijke ziekte, dat blijvend dag en nacht iemand in de buurt nodig heeft. Bij alleen psychische problemen geldt de Jeugdwet, niet de Wlz. Hier vraagt u een Wlz-indicatie aan en maakt u bezwaar tegen een besluit van het CIZ."
 volgorde: 6
 laatstGecontroleerd: "2026-10-12"
 bronnen:
-  - titel: SVB – Dubbele kinderbijslag bij intensieve zorg
-    url: https://www.svb.nl/nl/kinderbijslag/dubbele-kinderbijslag/dubbele-kinderbijslag-thuiswonend-kind-intensieve-zorg
-    geraadpleegd: "2026-10-10"
+  - titel: Regelhulp (Ministerie van VWS) – Wlz-zorg voor jeugd
+    url: https://www.regelhulp.nl/onderwerpen/wetten-regels/wlz/wlz-zorg-jeugd
+    geraadpleegd: "2026-11-07"
+  - titel: Regelhulp (Ministerie van VWS) – Gebruikelijke zorg in de Wlz
+    url: https://www.regelhulp.nl/onderwerpen/wetten-regels/wlz/gebruikelijke-zorg
+    geraadpleegd: "2026-11-07"
+  - titel: CIZ – Beleidsregels indicatiestelling Wlz 2026
+    url: https://www.ciz.nl/sites/default/files/2025-12/beleidsregels_indicatiestelling_wlz_2026.pdf
+    geraadpleegd: "2026-11-07"
   - titel: CIZ – Aanvraagformulier Wlz
     url: https://www.ciz.nl/aanvraagformulier-wlz
     geraadpleegd: "2026-10-10"
 ---
 
-## Geld en toeslagen
+## Wlz-indicatie
 
 <ul class="linklist">
-  <li><a href="https://www.svb.nl/nl/kinderbijslag/dubbele-kinderbijslag/dubbele-kinderbijslag-thuiswonend-kind-intensieve-zorg" target="_blank" rel="noopener">Dubbele kinderbijslag aanvragen (SVB)</a><p>Voor een kind van 3 tot 18 jaar dat thuis woont en intensieve zorg nodig heeft. U vraagt het aan via Mijn SVB. Daarna kijkt het CIZ naar uw aanvraag. Nodig: DigiD.</p></li>
-  <li><a href="https://www.svb.nl/nl/kinderbijslag/dubbele-kinderbijslag/extra-kinderbijslag-bij-intensieve-zorg" target="_blank" rel="noopener">Extra kinderbijslag aanvragen (SVB)</a><p>Voor alleenstaande ouders en alleenverdieners die een heel jaar dubbele kinderbijslag kregen. U vraagt het aan als het kalenderjaar voorbij is.</p></li>
-  <li><a href="https://www.belastingdienst.nl/zorgkosten" target="_blank" rel="noopener">Aftrek specifieke zorgkosten (Belastingdienst)</a><p>Welke kosten u mag aftrekken bij ziekte of beperking van uw kind. Bijvoorbeeld reiskosten naar behandelaars en dieetkosten. U zet ze in de aangifte inkomstenbelasting.</p></li>
-</ul>
-
-## Zorg en indicaties
-
-<ul class="linklist">
-  <li><a href="https://www.mijnwlzaanvraag.ciz.nl/" target="_blank" rel="noopener">Wlz-indicatie aanvragen (Mijn CIZ)</a><p>Als uw kind altijd 24 uur per dag zorg of toezicht nodig heeft. Nodig: DigiD en medische gegevens. Een cliëntondersteuner kan gratis helpen.</p></li>
+  <li><a href="https://www.mijnwlzaanvraag.ciz.nl/" target="_blank" rel="noopener">Wlz-indicatie aanvragen (Mijn CIZ)</a><p>Als uw kind door een beperking of ernstige ziekte blijvend dag en nacht iemand in de buurt nodig heeft. Dat hoeft geen voortdurende zorg te zijn: het gaat erom dat er altijd iemand kan ingrijpen. Het CIZ kijkt naar wat ouders van een kind van die leeftijd toch al doen. Nodig: DigiD en medische gegevens. Een cliëntondersteuner kan gratis helpen.</p></li>
   <li><a href="https://www.ciz.nl/aanvraagformulier-wlz" target="_blank" rel="noopener">Papieren aanvraagformulier Wlz (CIZ)</a><p>Voor als u liever niet online aanvraagt.</p></li>
   <li><a href="https://www.ciz.nl/folder-mijn-kind-heeft-veel-zorg-nodig-over-de-wet-langdurige-zorg-wlz" target="_blank" rel="noopener">Folder: Mijn kind heeft veel zorg nodig (CIZ)</a><p>Uitleg wanneer de Wlz geldt voor kinderen, en wanneer de Jeugdwet.</p></li>
-  <li><a href="https://www.pgb.nl/pgb-aanvragen/" target="_blank" rel="noopener">Pgb aanvragen: stappenplan (Per Saldo)</a><p>Hoe u een pgb aanvraagt bij de gemeente, met budgetplan en zorgovereenkomsten.</p></li>
 </ul>
 
-## Hulp bij gesprekken, klachten en bezwaar
+## Bezwaar tegen het CIZ
 
 <ul class="linklist">
-  <li><a href="https://jeugdstem.nl/contact" target="_blank" rel="noopener">Vertrouwenspersoon inschakelen (Jeugdstem)</a><p>Gratis en onafhankelijk, voor iedereen die met jeugdhulp te maken heeft. Telefoon, chat of e-mail.</p></li>
   <li><a href="https://www.mijnwlzaanvraag.ciz.nl/" target="_blank" rel="noopener">Bezwaar tegen een CIZ-besluit</a><p>Binnen 6 weken, via Mijn CIZ of met een brief. In het besluit staat hoe het moet.</p></li>
 </ul>
 

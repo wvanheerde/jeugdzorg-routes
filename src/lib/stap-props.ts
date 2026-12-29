@@ -54,6 +54,11 @@ const VEL_BIJ_STAP: { bij: string; begin: string; vel: { pad: string; tekst: str
   { bij: 'hulp-stopt', begin: 'Loopt het besluit af?', vel: BESCHIKKING },
   { bij: 'beschikking', begin: 'Lees het besluit na', vel: BESCHIKKING },
   { bij: 'hulp-stopt', begin: 'Vraag om een warme overdracht', vel: { pad: 'mijn-kind/', tekst: 'Dit is mijn kind: één vel voor een nieuwe hulpverlener' } },
+  {
+    bij: 'verkeerde-hulp',
+    begin: 'Vraag om een andere hulpverlener bij dezelfde aanbieder',
+    vel: { pad: 'mijn-kind/', tekst: 'Dit is mijn kind: één vel voor een nieuwe hulpverlener' },
+  },
   { bij: 'school-loopt-vast', begin: 'Vraag na elk gesprek om de afspraken op papier', vel: { pad: 'logboek/', tekst: 'Logboek om af te drukken' } },
 ];
 const velBij = (bij: string, stap: string) => VEL_BIJ_STAP.find((v) => v.bij === bij && stap.startsWith(v.begin))?.vel;

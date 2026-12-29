@@ -63,7 +63,7 @@ bronnen:
 - **Advies vragen voordat het uit de hand loopt.** Veilig Thuis geeft ook advies aan ouders over hun eigen situatie.
 - **Intensieve hulp thuis**, zoals Families First of snelle hulp aan huis. Deze hulp is bedoeld om ervoor te zorgen dat een kind thuis kan blijven wonen. Volgens onderzoek woont bij Families First de meerderheid van de kinderen na afloop nog thuis. Een garantie is dat niet. De veiligheid van het kind gaat altijd voor. <sup><a class="bron" href="https://www.nji.nl/kennis/uithuisplaatsing/wat-kan-ik-doen-om-uithuisplaatsing-te-voorkomen" target="_blank" rel="noopener">bron</a></sup>
 - **Een eigen plan met de mensen om u heen.** Zo'n familiegroepsplan weegt zwaar, ook bij de kinderrechter.
-- **Druk van familie om uw dochter te laten besnijden?** Meisjesbesnijdenis is in Nederland strafbaar, ook als het in het buitenland gebeurt. Bij de jeugdarts of de GGD kunt u een Verklaring tegen meisjesbesnijdenis krijgen, om aan familie te laten zien. Veilig Thuis geeft advies, ook anoniem. <sup><a class="bron" href="https://www.rijksoverheid.nl/onderwerpen/kindermishandeling/meisjesbesnijdenis-tegengaan" target="_blank" rel="noopener">bron</a></sup>
+- **Steun bij druk van familie om uw dochter te laten besnijden.** Meisjesbesnijdenis is in Nederland strafbaar, ook als het in het buitenland gebeurt. Bij de jeugdarts of de GGD kunt u een Verklaring tegen meisjesbesnijdenis krijgen, om aan familie te laten zien. Veilig Thuis geeft advies, ook anoniem. <sup><a class="bron" href="https://www.rijksoverheid.nl/onderwerpen/kindermishandeling/meisjesbesnijdenis-tegengaan" target="_blank" rel="noopener">bron</a></sup>
 
 ## Hechtingsproblemen
 

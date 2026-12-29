@@ -2,6 +2,11 @@
 titel: Onderwijs en jeugdhulp
 samenvatting: Passend onderwijs en jeugdhulp zijn twee aparte systemen. Vaak heeft uw kind ze allebei nodig. Hoe werkt passend onderwijs, wanneer krijgt u ermee te maken, en wie regelt wat?
 volgorde: 4
+tabbladen:
+  "Twee systemen, twee loketten": "Twee loketten"
+  "Hoe passend onderwijs werkt, van licht naar zwaar": "Passend onderwijs"
+  "Wanneer krijgt u hiermee te maken?": "Wanneer"
+  "Waar onderwijs en jeugdhulp elkaar raken": "Waar ze raken"
 laatstGecontroleerd: "2026-10-12"
 bronnen:
   - titel: Rijksoverheid – Passend onderwijs

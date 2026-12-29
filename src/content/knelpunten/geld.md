@@ -9,7 +9,7 @@ stappen:
   - "Is het met uw inkomen soms krap? Vraag dan naar de regelingen van de gemeente voor gezinnen met een laag inkomen, zoals een kindpakket of een collectieve zorgverzekering. Krijgt u geen huurtoeslag, zorgtoeslag of kinderopvangtoeslag? Vraag dan zelf kindgebonden budget aan bij Dienst Toeslagen. Met een van die toeslagen krijgt u het vanzelf, als u er recht op heeft."
   - "Gaat uw kind naar speciaal onderwijs of naar een school ver weg? Vraag dan leerlingenvervoer aan bij de gemeente. Doe dat ruim voor het nieuwe schooljaar."
   - "Zorgt u veel meer voor uw kind dan bij andere kinderen? Vraag dan of de gemeente u een mantelzorgwaardering geeft. Niet elke gemeente geeft die aan ouders van een minderjarig kind. Ook kinderen kunnen mantelzorger zijn, bijvoorbeeld voor een zieke ouder, broer of zus. Veel gemeenten geven hun ook een waardering, soms een uitje of een cadeaubon."
-  - "Heeft uw kind altijd 24 uur per dag zorg of toezicht nodig? Dan kunt u een Wlz-indicatie aanvragen bij het CIZ. De zorg loopt dan niet meer via de gemeente, maar via het zorgkantoor."
+  - "Heeft uw kind door een verstandelijke, lichamelijke of zintuiglijke beperking of een ernstige lichamelijke ziekte blijvend dag en nacht iemand in de buurt nodig? Dan kunt u een Wlz-indicatie aanvragen bij het CIZ. Bij alleen psychische problemen geldt de Jeugdwet. De zorg loopt dan niet meer via de gemeente, maar via het zorgkantoor."
   - "Betaalt u zelf zorgkosten die niemand vergoedt? Dan kunt u ze misschien aftrekken bij de belastingaangifte. Bijvoorbeeld reiskosten naar behandelaars, een dieet op voorschrift of extra kleding en beddengoed. Het eigen risico telt niet mee, en jeugd-ggz en dyslexiezorg voor kinderen ook niet."
   - "Voor jeugdhulp betaalt u geen eigen bijdrage. Kinderen zijn ook gratis meeverzekerd in de zorgverzekering."
   - "Heeft u een pgb? Per Saldo geeft advies over hoe een pgb samengaat met andere regelingen."
@@ -43,5 +43,8 @@ bronnen:
   - titel: Dienst Toeslagen – Hoe moet ik kindgebonden budget aanvragen?
     url: https://www.belastingdienst.nl/wps/wcm/connect/nl/kindgebonden-budget/content/hoe-moet-ik-kindgebonden-budget-aanvragen
     geraadpleegd: "2026-10-21"
+  - titel: Regelhulp (Ministerie van VWS) – Wlz-zorg voor jeugd
+    url: https://www.regelhulp.nl/onderwerpen/wetten-regels/wlz/wlz-zorg-jeugd
+    geraadpleegd: "2026-11-07"
 laatstGecontroleerd: "2026-10-21"
 ---

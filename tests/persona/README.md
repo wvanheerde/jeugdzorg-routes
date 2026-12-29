@@ -11,7 +11,7 @@ Dit vervangt geen test met echte ouders. Het vindt wel snel en goedkoop struikel
 | `scenarios/*.md` | Per scenario: persona, startpagina, opdracht voor de tester, en de beoordelingscriteria (die de tester niet ziet) |
 | `tools/browser.mjs` | Browser-driver die agents stap voor stap bedienen (`kijk`, `klik`, `scroll`, `foto`, `notitie`) en die elke stap logt |
 | `tools/setup.sh` | Zet Playwright en Chromium klaar, ook in een container zonder root |
-| `runs/<datum>-<label>/` | Uitkomsten per run: log, verslag en beoordeling per scenario, en een samenvatting |
+| `runs/<datum>-<label>/` | Uitkomsten per run: `run.md` en `samenvatting.md`; alleen de laatste twee volledige runs hebben ook log, verslag en beoordeling per scenario (oudere details in de git-geschiedenis, opgeruimd 29-12-2026) |
 
 Werkwijze voor een ronde: skill `site-testen` (`.claude/skills/site-testen/SKILL.md`). Agent: `.claude/agents/persona-tester.md`.
 

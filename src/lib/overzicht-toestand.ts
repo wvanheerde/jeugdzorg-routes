@@ -43,7 +43,7 @@ export function toestand({ sel, gem, kp, lf }: Keuze, { reden, wachtOp }: Antwoo
   // Zorgen om een kind van een ander: de situatie gaat over dat kind, niet over hulp voor uw eigen kind. Dan geen rechten en
   // regelingen van de situatie (zoals "u mag de aanbieder kiezen") en geen leeftijdstips over school.
   const andermansKind = kpActive === 'zorgen-om-kind';
-  /** De secties van de verdieping (#hulp, #situaties, #regelingen, #organisaties, #tips). */
+  /** De secties van de verdieping (#hulp, #regelingen, #organisaties, #tips). */
   const sectieVerborgen = (id: string) => active.length === 0 || andermansKind || (zonderGemeente && id !== 'regelingen');
   // Lichte start (zoals scheiding): op zich geen reden voor jeugdhulp. Uitleg en CJG voorop, de aanvraag ingeklapt.
   const licht = kpActive === 'beginnen' && !!voorop && data[voorop].licht;

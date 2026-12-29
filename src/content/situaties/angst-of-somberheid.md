@@ -61,7 +61,7 @@ bronnen:
 ## Wat helpt vaak
 
 - **Cognitieve gedragstherapie** noemen de behandelrichtlijnen voor angst en depressie bij jongeren als eerste keus. Dat kan ook in een groep of online. U kiest samen met de behandelaar welke behandeling past. <sup><a class="bron" href="https://www.ggzstandaarden.nl/zorgstandaarden/angstklachten-en-angststoornissen" target="_blank" rel="noopener">bron</a></sup>
-- **Praten blijft belangrijk,** ook met iemand buiten het gezin. De Kindertelefoon is er voor kinderen en jongeren zelf. MIND Korrelatie en 113 zijn er voor jongeren én ouders. U vindt ze bij de organisaties onderaan.
+- **Praten, ook met iemand buiten het gezin.** De Kindertelefoon is er voor kinderen en jongeren zelf. MIND Korrelatie en 113 zijn er voor jongeren én ouders. U vindt ze bij de organisaties onderaan.
 - **Vertel het aan school.** Op school ziet men een kind dat zich terugtrekt vaak over het hoofd. Vraag de mentor om mee te kijken.
 
 ## Selectief mutisme: als uw kind buitenshuis niet praat

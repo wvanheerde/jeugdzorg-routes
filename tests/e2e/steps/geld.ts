@@ -1,4 +1,5 @@
-/** Stappen voor geld en regelingen: het blok op de gemeentepagina en het filter op de lijst met gemeenten. */
+/** Stappen voor geld en regelingen: het blok op de gemeentepagina en het filter op de lijst met gemeenten. Op de gemeentepagina staat
+ *  elke soort onder een eigen tabblad; deze stappen toetsen in welke groep een regeling staat, ook als dat tabblad niet gekozen is. */
 import { expect, type Page } from '@playwright/test';
 import { Given, When, Then } from './fixtures';
 import { type Geldregeling, gemeenteMetRegeling, geldregelingen, gemeentenMetSoorten, aantalGemeenten, gemeenteZonderSoort, gemeenteNaam } from './inhoud';
@@ -10,7 +11,7 @@ const slugUitPad = (page: Page) => new URL(page.url()).pathname.split('/').filte
 Then('staat de regeling van die gemeente voor {string} onder de kop {string}', async ({ page }, soort: string, kop: string) => {
   const r = geldregelingen(slugUitPad(page)).find((x) => x.soort === soort)!;
   const groep = page.locator('section:has(> h2#geld) [data-geld-soort]', { has: page.locator('h3, h4', { hasText: kop }) });
-  await expect(groep.getByRole('link', { name: r.naam })).toBeVisible();
+  await expect(groep.getByRole('link', { name: r.naam, includeHidden: true })).toBeAttached();
 });
 const krapBlok = (page: Page, krap: string) => page.locator('section:has(> h2#geld) [data-geld-krap]', { has: page.locator('h3', { hasText: krap }) });
 let geldNaam = '';
@@ -27,17 +28,17 @@ Given('ik open de pagina van een gemeente met een zorgkostenregeling die ook voo
   await page.goto(`gemeenten/${slug}/`);
 });
 Then('staat die regeling onder {string}', async ({ page }, krap: string) => {
-  await expect(krapBlok(page, krap).getByRole('link', { name: geldNaam }).first()).toBeVisible();
+  await expect(krapBlok(page, krap).getByRole('link', { name: geldNaam, includeHidden: true }).first()).toBeAttached();
 });
 Then('staat die regeling niet onder {string}', async ({ page }, krap: string) => {
-  await expect(page.locator('section:has(> h2#geld)').getByRole('link', { name: geldNaam }).first()).toBeVisible();
-  await expect(page.locator('section:has(> h2#geld) [data-geld-krap]').getByRole('link', { name: geldNaam })).toHaveCount(0);
+  await expect(page.locator('section:has(> h2#geld)').getByRole('link', { name: geldNaam, includeHidden: true }).first()).toBeAttached();
+  await expect(page.locator('section:has(> h2#geld) [data-geld-krap]').getByRole('link', { name: geldNaam, includeHidden: true })).toHaveCount(0);
 });
 Then('staat de kop {string} onder {string}', async ({ page }, kop: string, krap: string) => {
-  await expect(krapBlok(page, krap).locator('[data-geld-soort] h4', { hasText: kop })).toBeVisible();
+  await expect(krapBlok(page, krap).locator('[data-geld-soort] h4', { hasText: kop })).toBeAttached();
 });
 Then('staat de kop {string} niet onder {string}', async ({ page }, kop: string, krap: string) => {
-  await expect(page.locator('section:has(> h2#geld) [data-geld-soort]', { hasText: kop }).first()).toBeVisible();
+  await expect(page.locator('section:has(> h2#geld) [data-geld-soort]', { hasText: kop }).first()).toBeAttached();
   await expect(page.locator('section:has(> h2#geld) [data-geld-krap] [data-geld-soort]', { hasText: kop })).toHaveCount(0);
 });
 Then('gaat de link {string} naar de regelingencheck voor die gemeente', async ({ page }, naam: string) => {

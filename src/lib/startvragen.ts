@@ -39,9 +39,12 @@ export const startNaam = (k: CollectionEntry<'knelpunten'>) =>
 /** Bij deze vraag staat de leeftijd vast; de vraag naar de leeftijd vervalt. */
 export const VASTE_LEEFTIJD: Record<string, string> = { 'wordt-18': '12-18' };
 
-/** Per leeftijd 3 tot 10 situaties bovenaan: minder heeft weinig zin, meer maakt het blok weer lang (25-10: van 7 naar 10). */
+/**
+ * Per leeftijd 3 tot 11 situaties bovenaan: minder heeft weinig zin, meer maakt het blok weer lang (25-10: van 7 naar 10; 07-11: 11,
+ * zodat bij "Mijn kind wordt 18" ook een verstandelijke beperking bovenaan staat).
+ */
 const VAAK_MIN = 3,
-  VAAK_MAX = 10;
+  VAAK_MAX = 11;
 
 /** Controle bij het bouwen: elk vlak met een vervolgvraag heeft vragen, en elke leeftijd een passend aantal situaties. */
 export const controleerStartvragen = (knelpunten: CollectionEntry<'knelpunten'>[], situaties: CollectionEntry<'situaties'>[], banden: string[]) => {

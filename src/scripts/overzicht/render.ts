@@ -14,6 +14,7 @@ import type { uitbreiden } from './uitbreiden';
 import type { geld } from './geld';
 import { afdrukken } from './afdrukken';
 import { KLACHT_BIJ_WACHTEN } from '../../lib/verdiepingen';
+import { tabbladenVoor } from '../tabbladen';
 
 type Verdiepingen = {
   verhuizing: ReturnType<typeof verhuizing>;
@@ -54,7 +55,26 @@ export const maakRender = (v: Verdiepingen) => () => {
   q('[data-knelpunt-wrap]').forEach((e) => (e.hidden = !kpActive));
   q('[data-knelpunt-blok]').forEach((e) => (e.hidden = e.dataset.knelpuntBlok !== kpActive));
   q('[data-knelpunt-bronnen]').forEach((e) => (e.hidden = e.dataset.knelpuntBronnen !== kpActive));
-  q('#hulp, #situaties, #regelingen, #organisaties, #tips').forEach((e) => (e.hidden = t.sectieVerborgen(e.id)));
+  q('#hulp, #regelingen, #organisaties, #tips').forEach((e) => (e.hidden = t.sectieVerborgen(e.id)));
+  // Lokale steun bovenaan "Welke hulp bestaat er?": welke items en in welke volgorde (kiesLokaal in lib/overzicht-toestand.ts).
+  q('[data-lokaal-wrap]').forEach((w) => {
+    const items = Array.from(w.querySelectorAll<HTMLElement>('[data-li]'));
+    const lijst = w.querySelector('ul');
+    const tonen = t.kiesLokaal(items, (i) => ({
+      cjg: !!i.dataset.liCjg,
+      gelabeld: !!i.dataset.liGelabeld,
+      situaties: i.dataset.liSits ?? '',
+      iedereen: !!i.dataset.liIedereen,
+      themas: i.dataset.themas ?? '',
+    }));
+    items.forEach((i) => (i.hidden = !tonen.includes(i)));
+    tonen.forEach((i) => lijst?.appendChild(i));
+    w.hidden = tonen.length === 0;
+  });
+  // Staat er lokale steun, dan blijft de sectie staan, ook zonder soorten hulp (zoals bij hulp aanvragen zonder gekozen situatie).
+  // Niet waar de gemeente-blokken wegvallen (spoed, zorgen om een kind van een ander).
+  const lokaalZichtbaar = !t.gemeenteVerborgen && q('[data-lokaal-wrap]').some((w) => !w.hidden);
+  q('#hulp').forEach((e) => (e.hidden &&= !lokaalZichtbaar));
   // De link naar de klachtbrief in het klachtblok van de gemeente: bij wachten met de klacht over de wachttijd al aan.
   (q('a[data-klachtbrief]') as HTMLAnchorElement[]).forEach((a) => {
     const u = new URL(a.href);
@@ -147,6 +167,10 @@ export const maakRender = (v: Verdiepingen) => () => {
   // Zichtbaar als de leeftijdsrange van de vorm of hulpsoort past bij de gekozen leeftijd.
   const inBand = (e: HTMLElement) => t.inBand(e.dataset.van, e.dataset.tot);
   q('[data-hulpsoort]').forEach((e) => (e.hidden = !hulp.has(e.dataset.hulpsoort!) || (e.dataset.van !== undefined && !inBand(e))));
+  q('[data-soorten]').forEach((e) => (e.hidden = !q('[data-hulpsoort]').some((h) => !h.hidden)));
+  // "Soorten jeugdhulp" scheidt de kaarten van wat erboven staat: wat vaak helpt bij de situatie, of lokale steun.
+  const watHelptZichtbaar = q('[data-wat-helpt]').some((e) => !e.hidden);
+  q('[data-soorten-kop]').forEach((e) => (e.hidden = !lokaalZichtbaar && !watHelptZichtbaar));
   q('[data-landelijk]').forEach((e) => (e.hidden = !land.has(e.dataset.landelijk!)));
   q('#organisaties [data-themas]').forEach((e) => (e.hidden = !hasThema(e)));
   q('[data-tip-situaties]').forEach((e) => (e.hidden = !t.bijGekozen(e.dataset.tipSituaties ?? '') || !inBand(e)));
@@ -192,21 +216,6 @@ export const maakRender = (v: Verdiepingen) => () => {
   const known = q('#gemeente .gemeente-blok').some((b) => b.dataset.gemeente === gem && gem !== '');
   q('#gemeente .gemeente-blok').forEach((b) => (b.hidden = b.dataset.gemeente !== (known || gem === '_overig' ? gem : '')));
   q('[data-routes-algemeen]').forEach((e) => (e.hidden = known));
-  // Lokale steun: welke items en in welke volgorde (kiesLokaal in lib/overzicht-toestand.ts).
-  q('.gemeente-blok [data-lokaal-wrap]').forEach((w) => {
-    const items = Array.from(w.querySelectorAll<HTMLElement>('[data-li]'));
-    const lijst = w.querySelector('ul');
-    const tonen = t.kiesLokaal(items, (i) => ({
-      cjg: !!i.dataset.liCjg,
-      gelabeld: !!i.dataset.liGelabeld,
-      situaties: i.dataset.liSits ?? '',
-      iedereen: !!i.dataset.liIedereen,
-      themas: i.dataset.themas ?? '',
-    }));
-    items.forEach((i) => (i.hidden = !tonen.includes(i)));
-    tonen.forEach((i) => lijst?.appendChild(i));
-    w.hidden = tonen.length === 0;
-  });
   v.verhuizing.teken();
   v.hulpStopt.teken();
   v.wordt18.teken();
@@ -281,6 +290,85 @@ export const maakRender = (v: Verdiepingen) => () => {
         }),
       );
   });
+  // Bij hulp aanvragen staan onder elke ingang de voorbeeldbrieven aan die ingang die bij de gekozen situaties horen (07-11): de brief aan
+  // de huisarts bij "Via de huisarts", aan school bij "Via school". Niet als de brief al open bij de vraag staat; staat hij hier, dan
+  // niet nog eens ingeklapt onder "Andere brieven bij deze situatie".
+  const zichtbaar = (e: Element) => !e.closest('[hidden]');
+  const bijVraag = new Set(
+    q('[data-knelpunt-blok] a[data-brief-kaart]')
+      .filter((a) => zichtbaar(a) && !a.closest('details'))
+      .map((a) => a.dataset.briefKaart!),
+  );
+  const bijIngang = new Set<string>();
+  q('.routes-lijst [data-route]').forEach((r) => {
+    r.querySelector(':scope > .ingang-brieven')?.remove();
+    if (r.hidden || (kpActive && kpActive !== 'beginnen')) return;
+    const kaarten = q(`[data-ingang-brief][data-aan="${r.dataset.route}"]`)
+      .filter((b) => t.bijGekozen(b.dataset.briefSituaties ?? '') && !bijVraag.has(b.dataset.ingangBrief!))
+      .map((b) => {
+        bijIngang.add(b.dataset.ingangBrief!);
+        return b.firstElementChild!.cloneNode(true);
+      });
+    if (kaarten.length === 0) return;
+    const houder = document.createElement('div');
+    houder.className = 'ingang-brieven';
+    const kop = document.createElement('h4');
+    kop.textContent = kaarten.length === 1 ? 'Voorbeeldbrief' : 'Voorbeeldbrieven';
+    const grid = document.createElement('div');
+    grid.className = 'grid';
+    grid.append(...kaarten);
+    houder.append(kop, grid);
+    r.appendChild(houder);
+  });
+  q('[data-situatie-brieven] details.meer-brieven').forEach((d) => {
+    const kaarten = Array.from(d.querySelectorAll<HTMLElement>('a[data-brief-kaart]'));
+    kaarten.forEach((a) => (a.hidden = bijIngang.has(a.dataset.briefKaart!)));
+    d.hidden = kaarten.every((a) => a.hidden);
+    const aantal = d.querySelector('[data-aantal]');
+    if (aantal) aantal.textContent = String(kaarten.filter((a) => !a.hidden).length);
+  });
+  // Direct regelen: een link staat bij het blok waar hij bij hoort (07-11): bij het onderdeel in "Hierbij handig" (klacht, bezwaar …) of,
+  // voor het wijkteam, bij die ingang. Wat nergens bij past, blijft in het blok "Direct regelen". Eerst alles terug op de eigen plek.
+  q('[data-direct-regelen]').forEach((blok) => {
+    const lijst = blok.querySelector('ul')!;
+    const gemeente = blok.closest<HTMLElement>('[data-gemeente]')?.dataset.gemeente;
+    q(`[data-gemeente="${gemeente}"] [data-regel-soort], .tab-regelen [data-regel-soort]`)
+      .sort((a, b) => Number(a.dataset.regelI) - Number(b.dataset.regelI))
+      .forEach((li) => lijst.appendChild(li));
+  });
+  q('.tab-regelen').forEach((d) => d.remove());
+  const regelDoel = (soort: string) =>
+    soort === 'toegang'
+      ? q('.routes-lijst > [data-route="wijkteam"]').find(zichtbaar)
+      : q(`[data-knelpunt-gemeente] .onderdeel[data-onderdeel="${soort}"]`).find(zichtbaar);
+  q('[data-direct-regelen] [data-regel-soort]')
+    .filter((li) => !li.hidden)
+    .forEach((li) => {
+      const doel = regelDoel(li.dataset.regelSoort!);
+      if (!doel) return;
+      let houder = doel.querySelector(':scope > .tab-regelen');
+      if (!houder) {
+        houder = document.createElement('div');
+        houder.className = 'tab-regelen';
+        const kop = document.createElement('h4');
+        kop.textContent = 'Direct regelen';
+        const ul = document.createElement('ul');
+        ul.className = 'linklist';
+        houder.append(kop, ul);
+        doel.appendChild(houder);
+      }
+      houder.querySelector('ul')!.appendChild(li);
+    });
+  q('[data-direct-regelen]').forEach((e) => (e.hidden = !e.querySelector('[data-regel-soort]:not([hidden])')));
+  // Tabbladen (scripts/tabbladen.ts): in "Hierbij handig" en bij de andere ingangen steeds één blok in beeld. Hierbij handig in de
+  // volgorde van de vraag (gemeenteOnderdelen), zodat bij een klacht de klacht voorop staat.
+  const plekVan = (o: HTMLElement) => (onderdelen.includes(o.dataset.onderdeel!) ? onderdelen.indexOf(o.dataset.onderdeel!) : onderdelen.length);
+  q('[data-knelpunt-gemeente] .onderdelen').forEach((h) => {
+    const os = Array.from(h.querySelectorAll<HTMLElement>(':scope > .onderdeel')).sort((a, b) => plekVan(a) - plekVan(b));
+    os.forEach((o) => h.appendChild(o));
+    tabbladenVoor(h, os, 'Hierbij handig');
+  });
+  q('.routes-lijst').forEach((lijst) => tabbladenVoor(lijst, Array.from(lijst.querySelectorAll<HTMLElement>(':scope > [data-route]')), 'Andere ingangen'));
   // Voor op papier: datum, adres van het overzicht en het adres bij elke website.
   afdrukken(kpGekozen);
   // Klaar met tekenen: de uitleg bij moeilijke woorden (Base.astro) kan nu de zichtbare tekst nalopen.

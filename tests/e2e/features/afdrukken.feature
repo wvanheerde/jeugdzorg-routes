@@ -111,7 +111,7 @@ Functionaliteit: Afdrukken of bewaren als PDF
 
 
   Scenario: Op papier staat alle lokale steun van een gemeente, ook wat op het scherm ingeklapt is
-    Op het scherm staat lokale steun per situatie ingeklapt; op papier wil een ouder het hele beeld (06-11).
-    Gegeven ik open de pagina van een gemeente met meer dan zes lokale initiatieven
+    Op het scherm staat lokale steun per situatie ingeklapt onder een tabblad; op papier wil een ouder het hele beeld (06-11).
+    Gegeven ik open de pagina van een gemeente met meer dan zes lokale initiatieven, ook voor elk gezin
     Als ik het afdrukvoorbeeld bekijk
     Dan staan alle lokale initiatieven van die gemeente op papier

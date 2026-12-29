@@ -34,6 +34,34 @@ Functionaliteit: Situaties
       | Welke hulp bestaat er?                   |
       | Voorbeeldbrieven                         |
 
+  Scenario: Onder "Welke route is logisch?" staat steeds één route, met tabbladen erboven
+    Net als "Hoe krijg ik hulp?" op de gemeentepagina (07-11): tabbladen per route, er staat steeds één in beeld. De eerste route
+    is meestal de beste start en houdt "Begin hier".
+    Gegeven ik open de pagina "situaties/adhd/"
+    Dan zie ik de tabbladen:
+      | Via het wijkteam |
+      | Via de huisarts  |
+      | Via school       |
+    En is het tabblad "Via het wijkteam" gekozen
+    En staat alleen het tabblad "Via het wijkteam" open
+    En zie ik "Begin hier"
+    Als ik het tabblad "Via school" kies
+    Dan staat alleen het tabblad "Via school" open
+    En zie ik "Begin hier" niet
+
+  Scenario: Na het kiezen van de gemeente staan de contactgegevens onder elk tabblad van de routes
+    Gegeven ik open de pagina "situaties/adhd/"
+    Als ik als gemeente "Utrecht" kies
+    En ik het tabblad "Via de huisarts" kies
+    Dan staan in het gekozen tabblad de gegevens van de gemeente
+
+  Scenario: Op papier staan alle routes van een situatie, zonder de tabbladen
+    Gegeven ik open de pagina "situaties/adhd/"
+    Als ik het afdrukvoorbeeld bekijk
+    Dan zie ik "Begin hier"
+    En staan alle routes op papier
+    En zie ik geen tabbladen
+
   Scenario: Bovenaan staat een korte inleiding, de rest staat bij de routes
     De inleiding onder de kop was vaak lang; ouders lezen dan niet door naar de routes. Bovenaan hooguit twee zinnen
     (samenvatting), de rest (inleiding) staat onder "Welke route is logisch?", vóór de routes (25-10).

@@ -3,11 +3,20 @@ import Base from '../layouts/Base.astro';
 import AfdrukKnop from '../components/AfdrukKnop.astro';
 import AfdrukKop from '../components/AfdrukKop.astro';
 import Sources from '../components/Sources.astro';
+import Tabbladen from '../components/Tabbladen.astro';
+import { blokkenPerKop, tabpaneel } from '../lib/tabbladen';
 import { render } from 'astro:content';
 import { gesorteerd } from '../lib/collecties';
 import { base } from '../site';
 const items = await gesorteerd('landelijk');
-const rendered = await Promise.all(items.map(async (i) => ({ i, Content: (await render(i)).Content })));
+// Onderdelen met `tabbladen` in de frontmatter: de stukken per `##`-kop achter tabbladen (lib/tabbladen.ts), net als op de gemeentepagina.
+const rendered = await Promise.all(
+  items.map(async (i) => ({
+    i,
+    Content: (await render(i)).Content,
+    tabs: i.data.tabbladen && i.rendered?.html ? blokkenPerKop(i.rendered.html, i.data.tabbladen, i.id) : undefined,
+  })),
+);
 // Alle bronnen van de onderdelen samen, één keer per adres, onderaan de pagina.
 const alleBronnen = items.flatMap((i) => i.data.bronnen).filter((b, n, a) => a.findIndex((x) => x.url === b.url) === n);
 const laatste =
@@ -36,7 +45,7 @@ const laatste =
     ))}
   </nav>
   <AfdrukKnop />
-  {rendered.map(({ i, Content }, idx) => (
+  {rendered.map(({ i, Content, tabs }, idx) => (
     <section class="section prose">
       {/* Het anker staat op de kop, niet op het blok: dan vindt de zoekfunctie (Pagefind) het onderdeel als treffer. */}
       <h2 id={i.id}>
@@ -54,8 +63,23 @@ const laatste =
           <figcaption>342 gemeenten, elk met een eigen uitvoering van de Jeugdwet</figcaption>
         </figure>
       )}
-      <Content />
+      {tabs ? (
+        <>
+          <Fragment set:html={tabs.voor} />
+          <Tabbladen tabs={tabs.blokken} naam={i.data.titel} />
+          {tabs.blokken.map((b) => (
+            <div {...tabpaneel(b.id, tabs.blokken.length > 1)} set:html={b.html} />
+          ))}
+        </>
+      ) : (
+        <Content />
+      )}
     </section>
   ))}
   <Sources bronnen={alleBronnen} laatstGecontroleerd={laatste} />
 </Base>
+
+<script>
+  // Tabbladen in de grote onderdelen (src/lib/rehype-tabbladen.mjs, `tabbladen` in de frontmatter).
+  import '../scripts/tabbladen';
+</script>

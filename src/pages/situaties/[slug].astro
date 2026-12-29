@@ -13,10 +13,13 @@ import { gesorteerd } from '../../lib/collecties';
 import { routeLabel, koppelThemas, datum } from '../../lib/routes';
 import HulpsoortKaart from '../../components/HulpsoortKaart.astro';
 import ToegangLegenda from '../../components/ToegangLegenda.astro';
+import { inZin } from '../../lib/wat-helpt';
 import { afbreken } from '../../lib/afbreken';
 import { genoemdIn } from '../../lib/genoemd';
 import OrgRegel from '../../components/OrgRegel.astro';
 import { base } from '../../site';
+import Tabbladen from '../../components/Tabbladen.astro';
+import { tabpaneel, type Tabblad } from '../../lib/tabbladen';
 
 export async function getStaticPaths() {
   const situaties = await getCollection('situaties');
@@ -36,10 +39,11 @@ const hulpsoorten = (await Promise.all(hulpsoortenVoor(s, alleVormen).map((id) =
 const therapie = therapieVolgorde(s, alleVormen);
 // Hulpsoorten met veel vormen (Behandeling) linken op deze pagina naar de vormen voor deze situatie, niet naar de algemene lijst.
 // "Trauma" → "trauma", maar "ADHD en ADD" blijft staan.
-const inZin = (t: string) => (/^\p{Lu}\p{Ll}/u.test(t) ? t[0].toLowerCase() + t.slice(1) : t);
 const naarTherapie = (id: string) =>
   alleVormen.filter((t) => t.data.hulpsoorten.includes(id)).length > VORMEN_LIJST_MAX && therapie.some((t) => t.data.hulpsoorten.includes(id));
 const brieven = (await gesorteerd('brieven')).filter((b) => b.data.situaties.includes(s.id));
+// Routes als tabbladen, net als "Hoe krijg ik hulp?" op de gemeentepagina: steeds één route in beeld, eerst de beste start.
+const routeTabs: Tabblad[] = d.routes.map((r) => ({ id: `route-${r.type}`, naam: routeLabel[r.type], klasse: r.type === 'spoed' ? 'spoed' : undefined }));
 ---
 
 <Base title={d.titel} description={d.samenvatting}>
@@ -61,9 +65,10 @@ const brieven = (await gesorteerd('brieven')).filter((b) => b.data.situaties.inc
         Ook bij: {d.zoekwoorden.join(', ')}.
       </p>
     )}
-    <div class="chips" style="margin-top:.75rem">
-      <span class="chip">Bijgewerkt {datum(d.laatstGecontroleerd)}</span>
-    </div>
+    {/* Gewone tekst, geen blokje (07-11, net als op de gemeentepagina). */}
+    <p class="meta kop-gegevens">
+      <span>Bijgewerkt {datum(d.laatstGecontroleerd)}</span>
+    </p>
     {d.landelijk.includes('05-financieel') && (
       <div class="notice geld-hint">
         <Icon name="euro" />
@@ -139,14 +144,17 @@ const brieven = (await gesorteerd('brieven')).filter((b) => b.data.situaties.inc
             {d.inleiding}
           </p>
         )}
+        <Tabbladen tabs={routeTabs} naam="Routes" />
         {d.routes.map((r, i) => (
-          <div class={`route ${r.type}`}>
-            {i === 0 && <span class="badge begin">Begin hier</span>} <span class="badge">{routeLabel[r.type]}</span>
-            <p style="margin:.5rem 0 0">{r.waarom}</p>
-            {/* Bij spoed niet de nummers die het vaste spoedblok al noemt. */}
-            <OrgRegel orgs={genoemdIn(r.waarom, alleOrganisaties).filter((o) => r.type !== 'spoed' || !['veilig-thuis', '113'].includes(o.id))} />
-            {r.type === 'spoed' && <SpoedNummers />}
-            <div data-gemeente-slot={`route-${r.type}`}></div>
+          <div {...tabpaneel(`route-${r.type}`, routeTabs.length > 1)}>
+            <div class={`route ${r.type}`}>
+              {i === 0 && <span class="badge begin">Begin hier</span>} <span class="badge">{routeLabel[r.type]}</span>
+              <p style="margin:.5rem 0 0">{r.waarom}</p>
+              {/* Bij spoed niet de nummers die het vaste spoedblok al noemt. */}
+              <OrgRegel orgs={genoemdIn(r.waarom, alleOrganisaties).filter((o) => r.type !== 'spoed' || !['veilig-thuis', '113'].includes(o.id))} />
+              {r.type === 'spoed' && <SpoedNummers />}
+              <div data-gemeente-slot={`route-${r.type}`}></div>
+            </div>
           </div>
         ))}
         <p class="meta">
@@ -306,6 +314,9 @@ const brieven = (await gesorteerd('brieven')).filter((b) => b.data.situaties.inc
     </div>
   </div>
 </Base>
+<script>
+  import '../../scripts/tabbladen';
+</script>
 <script>
   import { laadGemeente } from '../../lib/gemeente-blokken';
   import { OPSLAG, uitUrlOfOpslag } from '../../lib/opslag';

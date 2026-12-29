@@ -33,7 +33,12 @@
   /* Weg: menu, knoppen, keuzevelden, wat alleen op het scherm iets doet, en wat u online doet (voorbeeldbrieven, "Direct regelen"). */
   .skip, .nav, .menu-knop, .side, .niet-printen, .afdruk-rij,
   .vd-acties, [data-vd-vragen], .verdieping:not([data-vd-ingeklapt]), .card .arrow, .card .icon,
-  [data-brieven-blok], .direct-regelen, [data-klachtbrief], .section:has(> h2#regelen), .toc, .terug, .kaart-nl { display: none !important; }
+  [data-brieven-blok], .ingang-brieven, .direct-regelen, .tab-regelen, [data-klachtbrief], .section:has(> h2#regelen), .toc, .terug, .kaart-nl, .tabbladen { display: none !important; }
+  /* Op papier alle blokken achter tabbladen (gemeentepagina), ook die op het scherm niet gekozen zijn (scripts/tabbladen.ts). */
+  [data-tabpaneel].tab-uit { display: block; }
+  .tab-kop { display: block !important; }
+  [data-lokaal-groep].lokaal-uit, .lokaal-keuze:not([hidden]) ~ [data-lokaal-groep] > h3 { display: block; }
+  .lokaal-keuze { display: none !important; }
   /* Dichtgeklapt blijft van papier; wat de ouder openklapte, komt mee (zonder het pijltje). De keuzes staan er als één regel. */
   details:not([open]) { display: none; }
   details > summary { list-style: none; }
@@ -44,7 +49,6 @@
   /* Blokken die op papier altijd open horen (zoals "Hoe gaat het met de jeugdhulp"), opengeklapt door scripts/afdrukken.ts: zonder de knop. */
   details[data-op-papier-open] > summary { display: none; }
   /* Lokale steun op de gemeentepagina: alle groepen open, de situatie als kopje. */
-  .lokaal-groep[data-op-papier-open] > summary { display: block; font-weight: 700; }
   /* Kop van de site: alleen de naam, niet vast bovenaan. Onderaan alleen de voorwaarden. */
   .site-header { position: static; background: none; backdrop-filter: none; border-bottom: 1px solid #999; margin-bottom: .8rem; }
   .site-header .container { height: auto; padding-bottom: .4rem; }

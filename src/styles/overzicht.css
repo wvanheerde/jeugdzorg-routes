@@ -106,3 +106,9 @@
 #nu-doen .stap-regeling { margin: .35rem 0 0; }
 #nu-doen .stap-stand { margin-top: .5rem; font-size: .95rem; font-weight: 400; }
 #nu-doen .stap-stand details.ec-wachten summary { cursor: pointer; }
+
+/* "Wat helpt vaak" bovenaan "Welke hulp bestaat er?" (lib/wat-helpt.ts). */
+.wat-helpt { margin-bottom: 1.25rem; }
+.wat-helpt > h3 { margin: 0 0 .4rem; }
+.wat-helpt > ul { margin: 0 0 .4rem; padding-left: 1.2rem; }
+.wat-helpt > ul > li + li { margin-top: .2rem; }

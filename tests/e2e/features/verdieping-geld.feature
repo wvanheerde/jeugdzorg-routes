@@ -17,7 +17,7 @@ Functionaliteit: Regelingencheck bij "Extra kosten of kinderbijslag"
       | Is het met uw inkomen soms krap?                                                             |
       | Gaat uw kind naar speciaal onderwijs of naar een school ver weg?                |
       | Zorgt u veel meer voor uw kind dan bij andere kinderen?                         |
-      | Heeft uw kind altijd 24 uur per dag zorg of toezicht nodig?                     |
+      | Heeft uw kind door een verstandelijke, lichamelijke of zintuiglijke beperking  |
       | Betaalt u zelf zorgkosten die niemand vergoedt?                                 |
       | Voor jeugdhulp betaalt u geen eigen bijdrage.                                   |
       | Heeft u een pgb?                                                                |
@@ -52,7 +52,7 @@ Functionaliteit: Regelingencheck bij "Extra kosten of kinderbijslag"
       | Is uw kind 3 tot 18 jaar en heeft het veel meer zorg nodig dan andere kinderen? |
       | Bent u alleenstaande ouder, of heeft uw partner weinig of geen inkomen?         |
       | Zorgt u veel meer voor uw kind dan bij andere kinderen?                         |
-      | Heeft uw kind altijd 24 uur per dag zorg of toezicht nodig?                     |
+      | Heeft uw kind door een verstandelijke, lichamelijke of zintuiglijke beperking  |
     En begint stap 1 met "Maakt u extra kosten door de ziekte of beperking van uw kind?"
     En zie ik het veld "Krijgt u al dubbele kinderbijslag?" niet
 
@@ -101,7 +101,7 @@ Functionaliteit: Regelingencheck bij "Extra kosten of kinderbijslag"
       | Heeft uw kind veel meer zorg nodig dan andere kinderen?       |
       | Maakt u extra kosten door de ziekte of beperking van uw kind? |
       | Zorgt u veel meer voor uw kind dan bij andere kinderen?       |
-      | Heeft uw kind altijd 24 uur per dag zorg of toezicht nodig?   |
+      | Heeft uw kind door een verstandelijke, lichamelijke of zintuiglijke beperking |
       | Betaalt u zelf zorgkosten die niemand vergoedt?               |
       | Voor jeugdhulp betaalt u geen eigen bijdrage.                 |
       | Heeft u een pgb?                                              |

@@ -56,7 +56,7 @@ bronnen:
 
 ## Wat helpt vaak
 
-- **Het benoemen.** Veel kinderen en ouders weten niet dat hun situatie een naam heeft. En dat anderen het ook meemaken. Alleen dat weten helpt al.
+- **Weten dat het een naam heeft.** Veel kinderen en ouders weten niet dat hun situatie een naam heeft, en dat anderen het ook meemaken. Alleen dat weten helpt al.
 - **Eigen tijd en aandacht** voor de kinderen die geen zorg nodig hebben. Respijtzorg voor het kind dat veel zorg nodig heeft, maakt dat mogelijk. Vraag het aan als onderdeel van de hulp aan het gezin.
 - **Eigen hulp als het nodig is.** Krijgt een jonge mantelzorger zelf klachten, zoals angst, somberheid, buikpijn of slaapproblemen? Dan is dat een reden om hulp te vragen voor dat kind zelf. Zie ook [Angst of somberheid](../angst-of-somberheid/).
 - **Vertel het op school.** Vertel het aan de leerkracht of mentor. Jonge mantelzorgers halen soms lagere cijfers, of juist heel goede, en zijn vaak moe of afwezig. School kan rekening houden met de situatie thuis en uw kind ruimte geven.

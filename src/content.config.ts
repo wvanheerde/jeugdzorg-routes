@@ -323,6 +323,11 @@ const landelijk = defineCollection({
     titel: z.string(),
     samenvatting: z.string(),
     volgorde: z.number(),
+    /**
+     * Tabbladen op de pagina (src/lib/rehype-tabbladen.mjs): elke `##`-kop → de korte naam van zijn tabblad. Koppen na elkaar met
+     * dezelfde naam delen een tabblad. Alleen voor stukken die los te lezen zijn, niet voor een betoog dat je op volgorde leest.
+     */
+    tabbladen: z.record(z.string(), z.string()).optional(),
     bronnen: z.array(bron).default([]),
     laatstGecontroleerd: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   }),
@@ -438,7 +443,7 @@ const situaties = defineCollection({
     /**
      * Voorpagina (startvragen, src/lib/startvragen.ts): bij welke leeftijden de situatie bovenaan staat onder "Vaak bij deze
      * leeftijd"; de rest staat op alfabet onder "Andere situaties". Dat is een volgorde om sneller te vinden, geen grens: de
-     * situatie staat er bij elke leeftijd. Per leeftijd 3 tot 10 situaties (controle bij het bouwen).
+     * situatie staat er bij elke leeftijd. Per leeftijd 3 tot 11 situaties (controle bij het bouwen).
      */
     vaakBij: z.array(z.enum(BAND_IDS)).default([]),
     /** Groep op de pagina Situaties (src/lib/situatie-groepen.ts). */

@@ -10,7 +10,7 @@ Agents (`persona-tester`) spelen de persona's. De hoofdagent zet de ronde op, ge
 ## Voorbereiden
 1. **Browser:** `tests/persona/tools/setup.sh` (herhaalbaar; slaat over wat er al is).
 2. **Site:** `npm run build`, dan `npx astro preview --port 4329 --host 127.0.0.1` op de achtergrond. Basis-url `http://127.0.0.1:4329`. Test je de live site, gebruik dan de GitHub Pages-url als basis en noteer dat in de samenvatting.
-3. **Run-map:** `tests/persona/runs/<JJJJ-MM-DD>-<label>/`, per scenario een submap `<scenario-id>/` (logmap). Schermafbeeldingen (`screens/`) staan in `.gitignore`; logs en verslagen niet.
+3. **Run-map:** `tests/persona/runs/<JJJJ-MM-DD>-<label>/`, per scenario een submap `<scenario-id>/` (logmap). Schermafbeeldingen (`screens/`) staan in `.gitignore`; logs en verslagen niet. **Opruimen:** alleen de laatste twee volledige runs houden hun submappen per scenario. Is de nieuwe run af, verwijder dan van de oudere runs de submappen (log, verslag, beoordeling, foto's) en houd `run.md` en `samenvatting.md`; heeft een run geen samenvatting, voeg dan eerst de beoordelingen samen in `samenvatting.md`. De details blijven in de git-geschiedenis.
 4. Noteer in `<run>/run.md`: datum, git-commit (`git rev-parse --short HEAD`, plus "met lokale wijzigingen" als `git status` niet leeg is), basis-url, welke scenario's.
 
 ## Agents starten

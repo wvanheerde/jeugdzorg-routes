@@ -55,7 +55,7 @@ bronnen:
 
 - **Training voor ouders en leerkrachten** is volgens de richtlijn de eerste stap. Zo pakken u en school het op dezelfde manier aan. <sup><a class="bron" href="https://www.richtlijnenjeugdhulp.nl/adhd/" target="_blank" rel="noopener">bron</a></sup>
 - **Vaste regelmaat en korte, duidelijke opdrachten** raadt de richtlijn eerder aan dan straffen. Een begeleider kan u helpen dit thuis zo te regelen.
-- **Medicatie** is een mogelijkheid. Alleen een arts kan beoordelen of het past en het voorschrijven. Volgens de zorgstandaard beslissen ouders, kind en arts dit samen. De arts legt uit wat medicatie doet en welke bijwerkingen er zijn. <sup><a class="bron" href="https://www.ggzstandaarden.nl/zorgstandaarden/adhd" target="_blank" rel="noopener">bron</a></sup>
+- **Medicatie, als dat past.** Alleen een arts kan beoordelen of het past en het voorschrijven. Volgens de zorgstandaard beslissen ouders, kind en arts dit samen. De arts legt uit wat medicatie doet en welke bijwerkingen er zijn. <sup><a class="bron" href="https://www.ggzstandaarden.nl/zorgstandaarden/adhd" target="_blank" rel="noopener">bron</a></sup>
 
 ## ADD: het stille type
 

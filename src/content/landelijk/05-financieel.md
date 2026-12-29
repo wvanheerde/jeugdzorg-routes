@@ -2,6 +2,10 @@
 titel: Financiële regelingen
 samenvatting: Heeft uw kind veel extra zorg nodig? Dan krijgt u misschien dubbele kinderbijslag of ander geld. Dat gaat niet vanzelf.
 volgorde: 5
+tabbladen:
+  "Dubbele kinderbijslag bij intensieve zorg": "Dubbele kinderbijslag"
+  "Extra kinderbijslag voor alleenverdieners en alleenstaande ouders": "Extra kinderbijslag"
+  "Andere regelingen": "Andere regelingen"
 laatstGecontroleerd: "2026-10-21"
 bronnen:
   - titel: SVB – Dubbele kinderbijslag bij intensieve zorg
@@ -95,17 +99,39 @@ U moet alleen geld terugbetalen als u te veel heeft gekregen. Dat kan gebeuren a
 
 Meer tips voor een aanvraag staan bij [Hulp vragen: eerlijk, volledig en zonder schaamte](#02b-hulp-vragen).
 
+<div class="tab-regelen">
+  <h3>Direct regelen</h3>
+  <ul class="linklist">
+    <li><a href="https://www.svb.nl/nl/kinderbijslag/dubbele-kinderbijslag/dubbele-kinderbijslag-thuiswonend-kind-intensieve-zorg" target="_blank" rel="noopener">Dubbele kinderbijslag aanvragen (SVB)</a><p>Voor een kind van 3 tot 18 jaar dat thuis woont en intensieve zorg nodig heeft. U vraagt het aan via Mijn SVB. Daarna kijkt het CIZ naar uw aanvraag. Nodig: DigiD.</p></li>
+  </ul>
+</div>
+
 ## Extra kinderbijslag voor alleenverdieners en alleenstaande ouders
 
 Kreeg u een **heel kalenderjaar** dubbele kinderbijslag? Dan heeft u misschien recht op een **extra bedrag**. Over 2025 is dat € 2.702,13. U krijgt het één keer per jaar, ook als meer kinderen extra zorg nodig hebben. Dit geldt als u alleenstaande ouder bent. Of als uw partner weinig of geen inkomen heeft. U vraagt dit bij de SVB aan **als het jaar voorbij is**. Het gaat niet automatisch.
+
+<div class="tab-regelen">
+  <h3>Direct regelen</h3>
+  <ul class="linklist">
+    <li><a href="https://www.svb.nl/nl/kinderbijslag/dubbele-kinderbijslag/extra-kinderbijslag-bij-intensieve-zorg" target="_blank" rel="noopener">Extra kinderbijslag aanvragen (SVB)</a><p>Voor alleenstaande ouders en alleenverdieners die een heel jaar dubbele kinderbijslag kregen. U vraagt het aan als het kalenderjaar voorbij is.</p></li>
+  </ul>
+</div>
 
 ## Andere regelingen
 
 In [Mijn overzicht](../overzicht/?k=geld) ziet u met een paar vragen welke regelingen waarschijnlijk bij u passen, ook die van uw gemeente.
 
 - **Geen eigen bijdrage.** Voor jeugdhulp betaalt u geen eigen bijdrage. En kinderen zijn gratis meeverzekerd in de zorgverzekering.
-- **Wet langdurige zorg (Wlz).** Heeft uw kind altijd 24 uur per dag zorg of toezicht nodig? Dan kunt u een Wlz-indicatie aanvragen bij het CIZ. De zorg loopt dan niet meer via de gemeente, maar via het zorgkantoor.
+- **Wet langdurige zorg (Wlz).** Heeft uw kind door een verstandelijke, lichamelijke of zintuiglijke beperking of een ernstige lichamelijke ziekte blijvend dag en nacht iemand in de buurt nodig? Dan kunt u een Wlz-indicatie aanvragen bij het CIZ. Bij alleen psychische problemen geldt de Jeugdwet. De zorg loopt dan niet meer via de gemeente, maar via het zorgkantoor.
 - **Kindgebonden budget.** Een bedrag van Dienst Toeslagen voor ouders, afhankelijk van uw inkomen. Krijgt u huurtoeslag, zorgtoeslag of kinderopvangtoeslag? Dan krijgt u het vanzelf als u er recht op heeft. Anders vraagt u het zelf aan via Mijn toeslagen.
 - **Regelingen van de gemeente.** Veel gemeenten geven geld voor extra kosten bij een chronische ziekte of beperking. Of ze hebben een kindpakket of een collectieve zorgverzekering voor gezinnen met een laag inkomen. Vergoedt niets anders noodzakelijke kosten, dan kan bijzondere bijstand helpen. Gaat uw kind naar speciaal onderwijs of naar een school ver weg, dan regelt de gemeente leerlingenvervoer. En veel gemeenten geven mantelzorgers een jaarlijkse waardering; niet elke gemeente geeft die aan ouders van een minderjarig kind. Vraag ernaar bij de gemeente, het wijkteam of de cliëntondersteuner.
 - **Belasting.** Betaalt u zelf zorgkosten die niemand vergoedt? Dan kunt u ze misschien aftrekken in de aangifte inkomstenbelasting. Dat kan ook voor kinderen jonger dan 27 die de kosten niet zelf kunnen betalen. Bijvoorbeeld vervoer naar arts of behandelaar, een dieet op voorschrift van een arts of diëtist, of extra kleding en beddengoed. Het eigen risico telt niet mee, en geestelijke gezondheidszorg en dyslexiezorg voor kinderen ook niet. Alleen het deel boven een drempelbedrag is aftrekbaar.
 - **Extra advies over pgb.** Per Saldo geeft advies over hoe een pgb samengaat met andere regelingen.
+
+<div class="tab-regelen">
+  <h3>Direct regelen</h3>
+  <ul class="linklist">
+    <li><a href="https://www.belastingdienst.nl/zorgkosten" target="_blank" rel="noopener">Aftrek specifieke zorgkosten (Belastingdienst)</a><p>Welke kosten u mag aftrekken bij ziekte of beperking van uw kind. Bijvoorbeeld reiskosten naar behandelaars en dieetkosten. U zet ze in de aangifte inkomstenbelasting.</p></li>
+  </ul>
+</div>
+

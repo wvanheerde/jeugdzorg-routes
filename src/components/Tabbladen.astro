@@ -1,0 +1,30 @@
+---
+/**
+ * Rij tabbladen boven een paar blokken (gemeentepagina: ingangen, rechten, lokale steun, geld): er staat steeds één blok in beeld,
+ * eerst het eerste. De blokken krijgen hun attributen van tabpaneel() (lib/tabbladen.ts). Zonder script blijft de rij weg en staan
+ * alle blokken onder elkaar, net als op papier. Script: scripts/tabbladen.ts; opmaak: styles/stappen.css.
+ */
+import type { Tabblad } from '../lib/tabbladen';
+interface Props {
+  tabs: Tabblad[];
+  naam: string;
+}
+const { tabs, naam } = Astro.props;
+---
+
+{tabs.length > 1 && (
+  <div class="tabbladen" role="tablist" aria-label={naam} data-tabbladen data-pagefind-ignore hidden>
+    {tabs.map((t) => (
+      <button type="button" role="tab" id={`tab-${t.id}`} aria-controls={t.id} aria-selected="false" class={t.klasse}>
+        {t.naam}
+        {t.aantal !== undefined && (
+          <>
+            {/* Harde spatie: het aantal blijft bij het laatste woord. */}
+            {'\u00a0'}
+            <span class="aantal">{t.aantal}</span>
+          </>
+        )}
+      </button>
+    ))}
+  </div>
+)}

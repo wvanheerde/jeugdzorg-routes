@@ -75,9 +75,9 @@ Functionaliteit: Mijn overzicht
     Dan zie ik de koppen:
       | Welke hulp bestaat er?                |
       | Welke therapievormen kunnen passen?   |
-      | Verdieping per situatie               |
       | Rechten en regelingen                 |
       | Organisaties die hierbij passen       |
+    En zie ik de kop "Verdieping per situatie" niet
 
   Scenario: Begint de situatie op school, dan eerst de stappen met school en de aanvraag van jeugdhulp ingeklapt
     Gegeven ik open het overzicht voor "Ik wil hulp aanvragen" in "Alphen aan den Rijn" met de situatie "School loopt vast of kind zit thuis"
@@ -171,3 +171,87 @@ Functionaliteit: Mijn overzicht
   Scenario: Ook bij het wijkteam onder een latere stap staan telefoon, e-mail en website
     Gegeven ik open het overzicht voor "Wij wachten te lang" in "Haarlem"
     Dan staan bij de contacten onder de stappen telefoon, e-mail en website zoals "Haarlem" ze heeft
+
+  Scenario: "Hierbij handig" in de gemeente: steeds één onderdeel, met tabbladen erboven
+    Net als "Waar heb ik recht op?" op de gemeentepagina (07-11). De volgorde is die van de vraag: bij een klacht eerst de klacht.
+    De genummerde stappen blijven onder elkaar; daar is de volgorde de boodschap.
+    Gegeven ik open het overzicht voor "Ik wil een klacht indienen" in "Utrecht"
+    Dan zie ik de tabbladen:
+      | Klacht              |
+      | Vertrouwenspersoon  |
+      | Cliëntondersteuning |
+    En is het tabblad "Klacht" gekozen
+    En staat alleen het tabblad "Klacht" open
+    Als ik het tabblad "Vertrouwenspersoon" kies
+    Dan staat alleen het tabblad "Vertrouwenspersoon" open
+    En zie ik "luistert, legt uit en helpt"
+
+  Scenario: Bij "De hulp werkt niet" staat bij de vertrouwenspersoon eerst wat die doet
+    Elk onderdeel in "Hierbij handig" begint met een korte uitleg; bij de vertrouwenspersoon stond alleen het contact (07-11).
+    Gegeven ik open het overzicht voor "De hulp werkt niet" in "Leeuwarden"
+    Als ik het tabblad "Vertrouwenspersoon" kies
+    Dan zie ik "luistert, legt uit en helpt"
+
+  Scenario: Verandert een antwoord wat er bij de gemeente hoort, dan veranderen de tabbladen mee
+    Wie op een aanbieder wacht, heeft geen klacht over het wijkteam en geen postadres nodig (WACHT_NIET); dan blijft één onderdeel
+    over, zonder tabbladen.
+    Gegeven ik open het overzicht voor "Wij wachten te lang" in "Utrecht"
+    Als ik het tabblad "Klacht" kies
+    En ik kies "Een plek bij een aanbieder"
+    Dan zie ik geen tabbladen onder "Hierbij handig in Utrecht"
+    En staat onder "Hierbij handig in Utrecht" precies één blok in beeld
+
+  Scenario: "Andere ingangen": steeds één ingang, met tabbladen erboven
+    De ingang uit stap 1 staat hier niet; de andere ingangen zijn alternatieven, net als "Hoe krijg ik hulp?" op de gemeentepagina (07-11).
+    Gegeven ik open het overzicht voor "Ik wil hulp aanvragen" in "Utrecht" met de situatie "ADHD en ADD"
+    Dan zie ik de tabbladen:
+      | Via de huisarts |
+      | Via school      |
+    En is het tabblad "Via de huisarts" gekozen
+    En staat alleen het tabblad "Via de huisarts" open
+    Als ik het tabblad "Via school" kies
+    Dan staat alleen het tabblad "Via school" open
+
+  Scenario: Bij elke ingang staan de voorbeeldbrieven die bij die ingang horen
+    Een brief aan de huisarts hoort bij "Via de huisarts", een brief aan school bij "Via school" (07-11). Bij de vraag staan ze dan niet
+    nog eens ingeklapt onder "Andere brieven bij deze situatie".
+    Gegeven ik open het overzicht voor "Ik wil hulp aanvragen" in "Utrecht" met de situatie "ADHD en ADD"
+    Dan staat in het tabblad "Via de huisarts" de voorbeeldbrief "Verzoek aan de huisarts of jeugdarts om een verwijzing"
+    Als ik het tabblad "Via school" kies
+    Dan staat in het tabblad "Via school" de voorbeeldbrief "Verzoek aan school om een gesprek en het ontwikkelingsperspectief"
+    En staat in het tabblad "Via school" niet de voorbeeldbrief "Verzoek aan de huisarts of jeugdarts om een verwijzing"
+    En zie ik de voorbeeldbrief "Hulpvraag aan het wijkteam of jeugdteam"
+    En zie ik de voorbeeldbrief "Verzoek aan de huisarts of jeugdarts om een verwijzing" niet
+    En zie ik "Andere brieven bij deze situatie" niet
+
+  Scenario: "Direct regelen" staat bij het tabblad waar het bij hoort
+    Een link om online een klacht in te dienen hoort bij het tabblad Klacht, een link naar het wijkteam bij "Via het wijkteam" (07-11).
+    Wat nergens bij een tabblad past, blijft onder "Direct regelen" staan.
+    Gegeven ik open het overzicht voor "Ik wil een klacht indienen" in "Utrecht"
+    Dan staat in het tabblad "Klacht" de link "Klacht indienen bij Lokalis (buurtteam Jeugd & Gezin)"
+    En staat in het tabblad "Klacht" niet de link "Vertrouwenspersoon Jeugdstem inschakelen"
+    En staat er geen apart blok "Direct regelen"
+    Als ik het tabblad "Vertrouwenspersoon" kies
+    Dan staat in het tabblad "Vertrouwenspersoon" de link "Vertrouwenspersoon Jeugdstem inschakelen"
+
+  Scenario: Bij de soorten hulp staat eerst wat vaak helpt bij de situatie, met een link naar de situatiepagina
+    Wie slaapproblemen kiest, wil weten wat ze zelf kan proberen (persona-test 07-11: Naima vond de tips niet). De punten komen uit
+    "Wat helpt vaak" op de situatiepagina. De kaarten "Verdieping per situatie" zijn vervallen: de link staat nu hier.
+    Gegeven ik open het overzicht voor "Ik wil hulp aanvragen" in "Leeuwarden" met de situatie "Slaapproblemen"
+    Dan staat onder "Welke hulp bestaat er?" het blok "Wat helpt vaak bij slaapproblemen"
+    En staat in dat blok "Een vast ritme en een rustige avond"
+    En gaat de link "Lees meer over slaapproblemen: wat helpt en waar het misgaat →" naar "situaties/slaapproblemen/"
+    En staat het blok "Wat helpt vaak bij slaapproblemen" boven de kaarten met soorten hulp
+
+  Scenario: Lokale steun staat bij de soorten hulp, niet bij de ingangen
+    Lokale steun is zelf hulp, geen ingang: dichtbij en zonder aanvraag, dus vóór de soorten jeugdhulp (07-11), net als op een situatiepagina.
+    Gegeven ik open het overzicht voor "Ik wil hulp aanvragen" in "Utrecht" met de situatie "ADHD en ADD"
+    Dan staat onder "Welke hulp bestaat er?" de lokale steun van "Utrecht"
+    En staat de kop "Soorten jeugdhulp" tussen de lokale steun en de kaarten met soorten hulp
+    En staat onder "Andere ingangen in Utrecht" geen lokale steun
+
+  Scenario: Op papier staan in het overzicht alle ingangen en onderdelen, zonder tabbladen
+    Gegeven ik open het overzicht voor "Ik wil een klacht indienen" in "Utrecht"
+    Als ik het afdrukvoorbeeld bekijk
+    Dan zie ik geen tabbladen
+    En staat onder "Hierbij handig in Utrecht" meer dan één blok in beeld

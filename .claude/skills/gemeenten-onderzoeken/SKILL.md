@@ -36,6 +36,7 @@ Subagents doen het werk (`gemeente-onderzoeker`, `gemeente-redacteur`); de hoofd
 - Verzamel de twijfels uit de verslagen voor de gebruiker; die besluit.
 
 ## Afronden
+- **Datums bijwerken, ook bij een kleine nakijkbeurt en ook als er niets verandert:** `meta.laatstGecontroleerd` in elke gemeente die je gewijzigd óf nagekeken hebt; `geraadpleegd` bij elke bron in `meta.bronnen` die je opnieuw gelezen hebt; `ervaringen.laatstBijgewerkt` bij elke wijziging in `ervaringen` (ook alleen de samenvatting); `geldregelingen.laatstGecontroleerd` bij een wijziging of controle van de geldregelingen. Controleer aan het eind met `git diff --name-only -- src/content/gemeenten` of elke gewijzigde gemeente de datum van vandaag heeft.
 - `node scripts/validate-content.mjs` en `npm run build` (bouwt naar `dist/`; naar een andere schijf faalt het).
 - Overzicht voor de gebruiker: per gemeente de transparantie-uitkomsten en het CBS-aandeel, wat is bijgestuurd, wat open staat.
 - Punten die pas na een datum of gebeurtenis na te kijken zijn: in `docs/onderzoek/later-nakijken.md` zetten.

@@ -24,6 +24,7 @@ import HulpsoortKaart from '../components/HulpsoortKaart.astro';
 import Sources from '../components/Sources.astro';
 import ToegangLegenda from '../components/ToegangLegenda.astro';
 import { afbreken } from '../lib/afbreken';
+import { watHelptVaak, inZin } from '../lib/wat-helpt';
 import { genoemdIn } from '../lib/genoemd';
 import { startNaam } from '../lib/startvragen';
 import OrgRegel from '../components/OrgRegel.astro';
@@ -81,6 +82,16 @@ knelpunten.forEach((k) =>
 const gescheidenVraag = knelpunten.find((k) => k.id === 'gescheiden')!;
 const gezagStappen = hoofdStappen(gescheidenVraag).filter((x) => gezagStap(x));
 const brieven = await getCollection('brieven');
+// Brieven bij een ingang in blok 2 (render.ts zet ze in het tabblad van die ingang): aan de huisarts, school of het wijkteam, en geen
+// brief die bij een andere vraag hoort (klacht, verhuizing, meer hulp). Dezelfde regel als de startbrieven bij "Ik wil hulp aanvragen".
+const vraagBrieven = new Set(knelpunten.filter((x) => x.id !== 'beginnen').flatMap((x) => x.data.brieven));
+const ingangBrieven = brieven
+  .filter(
+    (b) =>
+      ['huisarts', 'school', 'wijkteam'].includes(b.data.aan) &&
+      (!vraagBrieven.has(b.id) || knelpunten.find((x) => x.id === 'beginnen')?.data.brieven.includes(b.id)),
+  )
+  .sort((a, b) => a.data.volgorde - b.data.volgorde);
 const knelData: Record<string, KnelpuntData> = Object.fromEntries(
   knelpunten.map((k) => [
     k.id,
@@ -207,14 +218,11 @@ const namen: Namen = {
         <a href="#tips" data-nav="tips">
           <span class="n">3</span>Therapievormen
         </a>
-        <a href="#situaties" data-nav="situaties">
-          <span class="n">4</span>Verdieping
-        </a>
         <a href="#regelingen" data-nav="regelingen">
-          <span class="n">5</span>Rechten en regelingen
+          <span class="n">4</span>Rechten en regelingen
         </a>
         <a href="#organisaties" data-nav="organisaties">
-          <span class="n">6</span>Organisaties
+          <span class="n">5</span>Organisaties
         </a>
       </nav>
     </aside>
@@ -498,7 +506,9 @@ const namen: Namen = {
                           </div>
                           {direct.length > 0 && rest.length > 0 && (
                             <details class="meer-brieven">
-                              <summary>Andere brieven bij deze situatie ({rest.length})</summary>
+                              <summary>
+                                Andere brieven bij deze situatie (<span data-aantal>{rest.length}</span>)
+                              </summary>
                               <p class="meta">Voor als u via een andere route begint, of later alsnog hulp aanvraagt.</p>
                               <div class="grid">
                                 {rest.map((b) => (
@@ -564,7 +574,7 @@ const namen: Namen = {
         </div>
       </section>
 
-      <!-- Blok 2: de andere ingangen in de gemeente, elk één keer met contactgegevens. De ingang van blok 1 staat hier niet. -->
+      <!-- Blok 2: de andere ingangen in de gemeente, elk één keer met contactgegevens en de voorbeeldbrieven bij die ingang. De ingang van blok 1 staat hier niet. -->
       <section class="section" id="gemeente">
         <h2>
           <span class="section-num">1</span>
@@ -580,6 +590,13 @@ const namen: Namen = {
           </p>
         </div>
         <div data-gemeente-slot="overzicht-routes"></div>
+        <div data-ingang-brieven hidden>
+          {ingangBrieven.map((b) => (
+            <div data-ingang-brief={b.id} data-aan={b.data.aan} data-brief-situaties={b.data.situaties.join(' ')}>
+              <BriefKaart b={b} />
+            </div>
+          ))}
+        </div>
         <div data-routes-algemeen>
           {situaties.map((s) =>
             s.data.routes
@@ -601,19 +618,46 @@ const namen: Namen = {
         <h2>
           <span class="section-num">2</span>Welke hulp bestaat er?
         </h2>
-        <ToegangLegenda />
-        <div class="grid">
-          {hulpsoorten.map((h) => (
-            <HulpsoortKaart
-              h={h}
-              voorbeelden={false}
-              data-hulpsoort={h.id}
-              data-van={h.data.leeftijd?.van ?? 0}
-              data-tot={h.data.leeftijd?.tot ?? 99}
-              hidden
-              {...(veelVormen(h.id) ? { naarTherapie: 'uw situatie', anker: '#tips', 'data-naar-tips': `${base}/hulpsoorten/${h.id}/` } : {})}
-            />
-          ))}
+        {/* Eerst wat vaak helpt bij de gekozen situaties (lib/wat-helpt.ts), met de link naar de situatiepagina; dan de lokale steun van de
+            gemeente (template overzicht-lokaal): dichtbij en zonder aanvraag; daaronder de soorten jeugdhulp. */}
+        {situaties.map((s) => {
+          const punten = watHelptVaak(s.body);
+          return (
+            <div class="wat-helpt" data-wat-helpt data-situatie={s.id} hidden>
+              <h3>{punten.length > 0 ? `Wat helpt vaak bij ${inZin(s.data.titel)}` : s.data.titel}</h3>
+              {punten.length > 0 && (
+                <ul>
+                  {punten.map((p) => (
+                    <li>{p}</li>
+                  ))}
+                </ul>
+              )}
+              <p class="meta">
+                <a href={`${base}/situaties/${s.id}/`}>Lees meer over {inZin(s.data.titel)}: wat helpt en waar het misgaat →</a>
+              </p>
+            </div>
+          );
+        })}
+        <div data-gemeente-slot="overzicht-lokaal"></div>
+        <div data-soorten>
+          {/* Alleen als er lokale steun boven staat: scheidt die van de kaarten (zonder lokale steun een dubbele kop). */}
+          <h3 class="soorten-kop" data-soorten-kop hidden>
+            Soorten jeugdhulp
+          </h3>
+          <ToegangLegenda />
+          <div class="grid">
+            {hulpsoorten.map((h) => (
+              <HulpsoortKaart
+                h={h}
+                voorbeelden={false}
+                data-hulpsoort={h.id}
+                data-van={h.data.leeftijd?.van ?? 0}
+                data-tot={h.data.leeftijd?.tot ?? 99}
+                hidden
+                {...(veelVormen(h.id) ? { naarTherapie: 'uw situatie', anker: '#tips', 'data-naar-tips': `${base}/hulpsoorten/${h.id}/` } : {})}
+              />
+            ))}
+          </div>
         </div>
       </section>
 
@@ -638,24 +682,9 @@ const namen: Namen = {
         </div>
       </section>
 
-      <section class="section" id="situaties">
-        <h2>
-          <span class="section-num">4</span>Verdieping per situatie
-        </h2>
-        <div class="grid">
-          {situaties.map((s) => (
-            <a class="card link" href={`${base}/situaties/${s.id}/`} data-situatie={s.id} hidden>
-              <h3>{afbreken(s.data.titel)}</h3>
-              <p class="meta">{s.data.samenvatting}</p>
-              <span class="arrow">Wat helpt en waar het misgaat →</span>
-            </a>
-          ))}
-        </div>
-      </section>
-
       <section class="section" id="regelingen">
         <h2>
-          <span class="section-num">5</span>Rechten en regelingen
+          <span class="section-num">4</span>Rechten en regelingen
         </h2>
         <ul class="linklist" data-gemeente-slot="overzicht-leerplicht">
           {situaties.map((s) =>
@@ -686,7 +715,7 @@ const namen: Namen = {
 
       <section class="section" id="organisaties">
         <h2>
-          <span class="section-num">6</span>Organisaties die hierbij passen
+          <span class="section-num">5</span>Organisaties die hierbij passen
         </h2>
         <div class="grid">
           {organisaties.map((o) => (

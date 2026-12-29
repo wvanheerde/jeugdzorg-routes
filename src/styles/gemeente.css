@@ -29,6 +29,13 @@ sup a.bron:hover { color: var(--c-primary); border-color: var(--c-primary); }
 .onderdeel { background: var(--c-surface-2); border: 1px solid var(--c-border); border-radius: var(--radius-sm); padding: .8rem 1rem; }
 .onderdeel .contact { margin-top: .4rem; }
 .onderdeel p.meta { margin: .3rem 0 0; }
+/* Met tabbladen (Mijn overzicht, scripts/tabbladen.ts) één blok onder de balk, niet in een raster. */
+.onderdelen:has(> .tabbladen) { display: block; }
+.onderdelen > .tabbladen { margin: 0 0 .75rem; }
+.routes-lijst > .tabbladen + .route { margin-top: .75rem; }
+.ingang-brieven { margin-top: 1rem; }
+.ingang-brieven > h4, .tab-regelen > :is(h3, h4) { margin: 0 0 .5rem; }
+.tab-regelen { margin-top: 1rem; }
 /* ---------- Transparantie gemeente ---------- */
 .transparantie { background: var(--c-surface-2); border: 1px solid var(--c-border); border-radius: var(--radius-sm); padding: .9rem 1.1rem; margin: .5rem 0 1rem; }
 .tp-tabel { margin: 0; font-size: .93rem; }
@@ -63,7 +70,11 @@ details.tips-disclaimer p { margin: .5rem 0 0; }
 /* Gemeentepagina, Geld en regelingen: per soort een kop en een opsomming. */
 .geld-soort h3, .geld-soort h4 { margin-bottom: .35rem; }
 .geld-krap { margin-top: 1.6rem; padding-top: 1.1rem; border-top: 1px solid var(--c-border); }
-.geld-krap > h3 { margin: 0 0 .3rem; color: var(--c-text); }
+.geld-krap > h3 { margin: 0 0 .3rem; }
+/* Achter een tabblad geen scheidingslijn: het tabblad scheidt al. */
+.geld-krap[data-tabpaneel] { margin-top: 0; padding-top: 0; border-top: 0; }
+.uitleg-stappen { margin: .5rem 0 .9rem; padding-left: 1.4rem; max-width: 46rem; }
+.uitleg-stappen li { margin-bottom: .35rem; }
 .geld-krap > p { margin: 0 0 .4rem; max-width: 46rem; }
 .geld-soort h4 { font-family: var(--font-head); font-size: 1.2rem; font-weight: 600; line-height: 1.2; margin: 1.2rem 0 .35rem; color: var(--c-primary-dark); }
 .geld-lijst { margin: 0 0 1rem; padding-left: 1.2rem; }
@@ -78,12 +89,13 @@ details.tips-disclaimer p { margin: .5rem 0 0; }
   .woonplaatsen-meer { display: inline; }
 }
 /* Lokale steun bij veel initiatieven: "Voor elk gezin" als kaarten, daaronder per situatie ingeklapt (gemeenten/[slug].astro). */
-[data-lokaal-iedereen] > h3, .lokaal-situaties-kop { margin: 0 0 .6rem; }
-.lokaal-situaties-kop { margin-top: 1.75rem; }
-.lokaal-situaties-kop + .meta { margin: 0 0 .5rem; }
-.lokaal-groep { border-top: 1px solid var(--c-border); padding: .35rem 0; }
-.lokaal-groep:last-of-type { border-bottom: 1px solid var(--c-border); }
-.lokaal-groep > .lokale-steun { margin: 0 0 .75rem; padding-left: 1.2rem; }
+[data-lokaal-iedereen] > h3, [data-lokaal-groep] > h3 { margin: 0 0 .6rem; }
+/* Keuzelijst bij lokale steun (scripts/lokale-steun.ts): één groep in beeld; de kop van de groep staat dan al in de keuzelijst. */
+.lokaal-keuze { margin: 0 0 1rem; }
+.lokaal-keuze > label { font-weight: 600; font-size: .95rem; }
+.lokaal-keuze[hidden] { display: none; }
+[data-lokaal-groep].lokaal-uit { display: none; }
+.lokaal-keuze:not([hidden]) ~ [data-lokaal-groep] > h3 { display: none; }
 /* Situatiepagina: lokale steun van de gekozen gemeente boven de soorten hulp. */
 .situatie-lokaal { margin: 0 0 1.5rem; }
 .situatie-lokaal > h3 { margin: 0 0 .6rem; }

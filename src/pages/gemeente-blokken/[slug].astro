@@ -227,7 +227,7 @@ const regTel = reg?.telefoon?.replace(/^\(014\)\s*0?/, '14 0').replace(/^\((0[89
   <div class="gemeente-blok" data-gemeente={g.id} hidden>
     <h3>Hierbij handig in {d.naam}</h3>
     <div class="onderdelen">
-      <div class="onderdeel" data-onderdeel="pgb" hidden>
+      <div class="onderdeel" data-onderdeel="pgb" data-tab-naam="Pgb" hidden>
         <strong>Pgb in {d.naam}</strong>
         <p class="meta">
           {r.pgb.mogelijk ? '' : 'Een pgb wordt in deze gemeente niet of beperkt verstrekt. '}
@@ -242,12 +242,12 @@ const regTel = reg?.telefoon?.replace(/^\(014\)\s*0?/, '14 0').replace(/^\((0[89
           )}
         </p>
       </div>
-      <div class="onderdeel" data-onderdeel="clientondersteuning" hidden>
+      <div class="onderdeel" data-onderdeel="clientondersteuning" data-tab-naam="Cliëntondersteuning" hidden>
         <strong>Gratis hulp bij het gesprek</strong>
         <p class="meta">Een cliëntondersteuner denkt met u mee en gaat mee naar het gesprek.</p>
         <Contact contact={r.onafhankelijkeClientondersteuning} />
       </div>
-      <div class="onderdeel" data-onderdeel="klacht" hidden>
+      <div class="onderdeel" data-onderdeel="klacht" data-tab-naam="Klacht" hidden>
         <strong>Klacht over het wijkteam</strong>
         <p class="meta">{r.klacht.toelichting}</p>
         <Contact contact={{ naam: r.klacht.naam, email: r.klacht.email, telefoon: r.klacht.telefoon, url: r.klacht.url }} />
@@ -271,7 +271,7 @@ const regTel = reg?.telefoon?.replace(/^\(014\)\s*0?/, '14 0').replace(/^\((0[89
           </a>
         </p>
       </div>
-      <div class="onderdeel" data-onderdeel="bezwaar" hidden>
+      <div class="onderdeel" data-onderdeel="bezwaar" data-tab-naam="Bezwaar" hidden>
         <strong>Bezwaar (binnen 6 weken)</strong>
         <p class="meta">
           {r.bezwaar.toelichting}
@@ -286,7 +286,7 @@ const regTel = reg?.telefoon?.replace(/^\(014\)\s*0?/, '14 0').replace(/^\((0[89
         </p>
       </div>
       {postadres && (
-        <div class="onderdeel" data-onderdeel="postadres" hidden>
+        <div class="onderdeel" data-onderdeel="postadres" data-tab-naam="Postadres" hidden>
           <strong>Postadres van de gemeente</strong>
           <p class="meta">
             Hierheen stuurt u een bezwaar of ingebrekestelling, tenzij het besluit een ander adres noemt. Bewaar een kopie. Stuur de brief aangetekend, of per
@@ -305,13 +305,16 @@ const regTel = reg?.telefoon?.replace(/^\(014\)\s*0?/, '14 0').replace(/^\((0[89
         </div>
       )}
       {r.vertrouwenspersoon && (
-        <div class="onderdeel" data-onderdeel="vertrouwenspersoon" hidden>
+        <div class="onderdeel" data-onderdeel="vertrouwenspersoon" data-tab-naam="Vertrouwenspersoon" hidden>
           <strong>Vertrouwenspersoon</strong>
+          <p class="meta">
+            Een vertrouwenspersoon luistert, legt uit en helpt bij een gesprek of een klacht, ook over een aanbieder. Gratis en onafhankelijk van de gemeente.
+          </p>
           <Contact contact={r.vertrouwenspersoon} />
         </div>
       )}
       {spoed && contacten(spoed.contact).length > 0 && (
-        <div class="onderdeel" data-onderdeel="spoed" hidden>
+        <div class="onderdeel" data-onderdeel="spoed" data-tab-naam="Crisisdienst" hidden>
           <strong>Pagina van de gemeente {d.naam}</strong>
           {contacten(spoed.contact).map((c) => (
             <Contact contact={c} />
@@ -320,7 +323,7 @@ const regTel = reg?.telefoon?.replace(/^\(014\)\s*0?/, '14 0').replace(/^\((0[89
       )}
       {d.aanbod.gecontracteerdeAanbiedersUrl &&
         (d.aanbod.gecontracteerdeAanbiedersUrl.includes('beschikbaarheidswijzer') ? (
-          <div class="onderdeel" data-onderdeel="aanbieders" hidden>
+          <div class="onderdeel" data-onderdeel="aanbieders" data-tab-naam="Aanbieders" hidden>
             <strong>Welke aanbieders kunt u kiezen?</strong>
             <p class="meta">
               U mag kiezen uit de aanbieders waar de gemeente een contract mee heeft. Hoe lang u ongeveer moet wachten, ziet u in de Beschikbaarheidswijzer.
@@ -332,7 +335,7 @@ const regTel = reg?.telefoon?.replace(/^\(014\)\s*0?/, '14 0').replace(/^\((0[89
             </p>
           </div>
         ) : (
-          <div class="onderdeel" data-onderdeel="aanbieders" hidden>
+          <div class="onderdeel" data-onderdeel="aanbieders" data-tab-naam="Aanbieders" hidden>
             <strong>Welke aanbieders zijn er?</strong>
             <p class="meta">Bij welke aanbieders u in {d.naam} terechtkunt, staat op de website van de gemeente.</p>
             <p>
@@ -462,13 +465,48 @@ const regTel = reg?.telefoon?.replace(/^\(014\)\s*0?/, '14 0').replace(/^\((0[89
   );
 })}
 
-<!-- Mijn overzicht, blok 2: de andere ingangen, lokale steun en direct regelen. -->
+<!-- Mijn overzicht, "Welke hulp bestaat er?": eerst de lokale steun bij de gekozen situaties (kiesLokaal), dan de soorten jeugdhulp. -->
+<template data-slot="overzicht-lokaal">
+  <div class="gemeente-blok situatie-lokaal" data-lokaal-wrap hidden>
+    <h3>Lokale steun in {d.naam}</h3>
+    {/* Gelabeld (situaties/voorIedereen/verbergen, zie content.config.ts): koppeling per situatie; anders via themas. Het CJG-initiatief
+         vervalt als het CJG-blok al bovenaan staat (lichte start). */}
+    <ul class="lokale-steun">
+      {(d.lokaleInitiatieven ?? [])
+        .filter((i) => !i.verbergen)
+        .map((i) => (
+          <li
+            data-li
+            data-themas={j(i.themas ?? [])}
+            data-li-sits={j(i.situaties ?? [])}
+            data-li-gelabeld={i.situaties || i.voorIedereen ? '1' : undefined}
+            data-li-iedereen={i.voorIedereen ? '1' : undefined}
+            data-li-cjg={
+              cjg && /\bCJG\b|Centrum voor Jeugd|JGZ|jeugdgezondheid|consultatiebureau|Centrum Jong|Opvoedpunt|Loes\b/i.test(i.naam) ? '1' : undefined
+            }
+            hidden
+          >
+            <strong>{i.naam}</strong> – {i.omschrijving}
+            {(i.url || i.contact) && (
+              <Contact
+                contact={{ ...i.contact, naam: i.contact?.naam ?? i.naam, url: i.contact?.url ?? i.url }}
+                zonder={!i.contact?.naam || i.contact.naam === i.naam ? ['naam'] : []}
+                class="kaal"
+              />
+            )}
+          </li>
+        ))}
+    </ul>
+  </div>
+</template>
+
+<!-- Mijn overzicht, blok 2: de andere ingangen en direct regelen. -->
 <template data-slot="overzicht-routes">
   <div class="gemeente-blok routes-lijst" data-gemeente={g.id} hidden>
     {d.toegang.routes
       .filter((x) => x.type !== 'spoed')
       .map((x) => (
-        <div class={`route ${x.type}`} data-route={x.type} hidden>
+        <div class={`route ${x.type}`} data-route={x.type} data-tab-naam={x.type === 'overig' ? x.naam : routeLabel[x.type]} data-tab-naam-lang={x.naam} hidden>
           <span class="badge">{routeLabel[x.type]}</span>
           <h3 style="margin:.4rem 0 .2rem">{x.naam}</h3>
           <p class="meta">{x.omschrijving}</p>
@@ -477,43 +515,12 @@ const regTel = reg?.telefoon?.replace(/^\(014\)\s*0?/, '14 0').replace(/^\((0[89
           ))}
         </div>
       ))}
-    <div data-lokaal-wrap hidden>
-      <h3>Lokale steun in {d.naam}</h3>
-      {/* Gelabeld (situaties/voorIedereen/verbergen, zie content.config.ts): koppeling per situatie; anders via themas. Het CJG-initiatief
-           vervalt als het CJG-blok al bovenaan staat (lichte start). */}
-      <ul class="lokale-steun">
-        {(d.lokaleInitiatieven ?? [])
-          .filter((i) => !i.verbergen)
-          .map((i) => (
-            <li
-              data-li
-              data-themas={j(i.themas ?? [])}
-              data-li-sits={j(i.situaties ?? [])}
-              data-li-gelabeld={i.situaties || i.voorIedereen ? '1' : undefined}
-              data-li-iedereen={i.voorIedereen ? '1' : undefined}
-              data-li-cjg={
-                cjg && /\bCJG\b|Centrum voor Jeugd|JGZ|jeugdgezondheid|consultatiebureau|Centrum Jong|Opvoedpunt|Loes\b/i.test(i.naam) ? '1' : undefined
-              }
-              hidden
-            >
-              <strong>{i.naam}</strong> – {i.omschrijving}
-              {(i.url || i.contact) && (
-                <Contact
-                  contact={{ ...i.contact, naam: i.contact?.naam ?? i.naam, url: i.contact?.url ?? i.url }}
-                  zonder={!i.contact?.naam || i.contact.naam === i.naam ? ['naam'] : []}
-                  class="kaal"
-                />
-              )}
-            </li>
-          ))}
-      </ul>
-    </div>
     {(d.directRegelen ?? []).length > 0 && (
       <div class="direct-regelen" data-direct-regelen>
         <h3>Direct regelen</h3>
         <ul class="linklist">
-          {(d.directRegelen ?? []).map((x) => (
-            <li data-regel-soort={regelSoort(x.naam)}>
+          {(d.directRegelen ?? []).map((x, i) => (
+            <li data-regel-soort={regelSoort(x.naam)} data-regel-i={i}>
               <a href={x.url} target="_blank" rel="noopener">
                 <Icon name="external" />
                 {x.naam}

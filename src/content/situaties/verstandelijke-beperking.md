@@ -16,7 +16,7 @@ routes:
 landelijk: [03-rechten, 04-onderwijs, 05-financieel, 06-aanvragen]
 regelingen:
   - naam: Wet langdurige zorg (Wlz)
-    toelichting: "Voor wie blijvend 24 uur per dag zorg of toezicht nodig heeft. Bij kinderen met een verstandelijke beperking geldt de Wlz relatief vaak. U vraagt dit aan bij het CIZ."
+    toelichting: "Voor wie door een beperking blijvend dag en nacht iemand in de buurt nodig heeft. Bij kinderen met een verstandelijke beperking geldt de Wlz relatief vaak. U vraagt dit aan bij het CIZ."
     url: https://www.mijnwlzaanvraag.ciz.nl/
   - naam: Dubbele kinderbijslag bij intensieve zorg
     toelichting: Bij een Wlz-indicatie vanaf juli 2024 automatisch; anders zelf aanvragen bij de SVB.
@@ -48,7 +48,7 @@ therapievormen:
     - titel: "Richtlijn Ernstige gedragsproblemen: lvb bij het kind en/of de ouders"
       url: https://www.richtlijnenjeugdhulp.nl/ernstige-gedragsproblemen/aanpak-en-interventies/lvb-bij-het-kind-en-of-de-ouders
       geraadpleegd: "2026-10-15"
-vaakBij: ["18-99"]
+vaakBij: ["12-18", "18-99"]
 groep: ontwikkeling
 volgorde: 14
 laatstGecontroleerd: "2026-10-12"
@@ -62,6 +62,9 @@ bronnen:
   - titel: UWV – Wajong aanvragen
     url: https://www.uwv.nl/nl/wajong/wajong-aanvragen
     geraadpleegd: "2026-10-17"
+  - titel: Regelhulp (Ministerie van VWS) – Wlz-zorg voor jeugd
+    url: https://www.regelhulp.nl/onderwerpen/wetten-regels/wlz/wlz-zorg-jeugd
+    geraadpleegd: "2026-11-07"
 ---
 
 ## Wat helpt vaak

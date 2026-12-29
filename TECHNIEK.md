@@ -37,6 +37,9 @@ src/scripts/overzicht/         browserscript van Mijn overzicht: keuzes, verdiep
                                in verdieping.ts: inklappen, wissen, samenvatting, keuzeknoppen, datumvelden), render, afdrukken;
                                de regels voor wat zichtbaar is staan los in src/lib/overzicht-toestand.ts (met unit-tests)
 src/scripts/afdrukken.ts       afdrukken of bewaren als PDF (knop: components/AfdrukKnop.astro, opmaak: @media print in styles/afdrukken.css)
+src/scripts/tabbladen.ts       tabbladen (components/Tabbladen.astro, lib/tabbladen.ts, met blokkenPerKop() voor markdown op Landelijk; in Mijn overzicht tabbladenVoor() na elke keer tekenen): één blok
+                               tegelijk; zonder script en op papier alles
+src/scripts/lokale-steun.ts    lokale steun op de gemeentepagina: keuzelijst per situatie, eerder gekozen situatie staat klaar
 src/site.ts                    base (begin van elk intern pad), repository-link en GoatCounter-code
 src/lib/                       gedeelde functies, o.a. collecties.ts (vaste volgorde van de collecties), opslag.ts (wat de
                                browser bewaart, sleutels jr.*), paginadata.ts (gegevens van pagina naar browserscript, getypt;

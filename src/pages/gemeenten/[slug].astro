@@ -7,6 +7,8 @@ import LokaalInitiatief from '../../components/LokaalInitiatief.astro';
 import SpoedNummers from '../../components/SpoedNummers.astro';
 import Sources from '../../components/Sources.astro';
 import Icon from '../../components/Icon.astro';
+import Tabbladen from '../../components/Tabbladen.astro';
+import { tabpaneel, type Tabblad } from '../../lib/tabbladen';
 import { registerVan, postadresGeraadpleegd } from '../../lib/register';
 import woonplaatsLijst from '../../../public/woonplaatsen.json';
 import { woonplaatsenVoor } from '../../lib/woonplaatsen';
@@ -26,19 +28,20 @@ const postadres = registerVan(d.cbsCode)?.postadres;
 // Defensief: na een schemawijziging kan een draaiende dev-server nog oude data serveren.
 const directRegelen = d.directRegelen ?? [];
 const lokaleInitiatieven = d.lokaleInitiatieven ?? [];
-/* Lokale steun: bij meer dan zes initiatieven (eigen vuistregel, 06-11: daaronder blijft de sectie kort) staat wat voor elk gezin is
-   open als kaart, en de rest per situatie ingeklapt; een initiatief bij meer situaties staat in elke groep. Wat bij geen situatie hoort,
-   staat onder "Overige steun". Op papier staan alle groepen open, met hun titel (afdrukken.css). */
+/* Lokale steun: bij meer dan zes initiatieven (eigen vuistregel, 06-11: daaronder blijft de sectie kort) twee tabbladen: "Voor elk
+   gezin" en "Bij een situatie"; onder het tweede kiest de ouder de situatie in een keuzelijst (scripts/lokale-steun.ts). Een initiatief
+   bij meer situaties staat in elke groep; wat bij geen situatie hoort, staat onder "Overige steun". Op papier staan alle groepen onder
+   elkaar, met hun titel (afdrukken.css). */
 const LOKAAL_INKLAPPEN_VANAF = 6;
 const situatieTitel = new Map((await getCollection('situaties')).map((s) => [s.id, s.data.titel]));
 const lokaalIngeklapt = lokaleInitiatieven.length > LOKAAL_INKLAPPEN_VANAF;
 const lokaalIedereen = lokaleInitiatieven.filter((i) => i.voorIedereen);
 const bijSituatie = (i: (typeof lokaleInitiatieven)[number]) => (i.situaties ?? []).filter((s) => situatieTitel.has(s));
 const lokaalGroepen = [...new Set(lokaleInitiatieven.flatMap(bijSituatie))]
-  .map((s) => ({ titel: situatieTitel.get(s)!, lijst: lokaleInitiatieven.filter((i) => bijSituatie(i).includes(s)) }))
+  .map((s) => ({ situatie: s, titel: situatieTitel.get(s)!, lijst: lokaleInitiatieven.filter((i) => bijSituatie(i).includes(s)) }))
   .sort((a, b) => a.titel.localeCompare(b.titel, 'nl'));
 const lokaalOverig = lokaleInitiatieven.filter((i) => !i.voorIedereen && bijSituatie(i).length === 0);
-if (lokaalOverig.length) lokaalGroepen.push({ titel: 'Overige steun', lijst: lokaalOverig });
+if (lokaalOverig.length) lokaalGroepen.push({ situatie: 'overige-steun', titel: 'Overige steun', lijst: lokaalOverig });
 const categorieen = d.aanbod.categorieen ?? [];
 const secties = [
   { id: 'toegang', n: 1, t: 'Hoe krijg ik hulp?' },
@@ -69,6 +72,15 @@ const geldZorg = geldGroepen.filter((s) => !s.inkomen);
 const geldKrap = geldGroepen.filter((s) => s.inkomen);
 if (zorgkostenOuder.lijst.length) geldKrap.splice(geldKrap.some((s) => s.id === 'zorgverzekering') ? 1 : 0, 0, zorgkostenOuder);
 const geenRegeling = (inkomen: boolean) => geld.nietGevonden.filter((x) => GEEN_REGELING[x] && !!GELD_SOORTEN.find((s) => s.id === x)?.inkomen === inkomen);
+// Een soort voor de zorg voor het kind heeft een eigen tabblad, ook als de gemeente zegt dat zij die niet heeft (dan staat die zin erin).
+const geldZorgBlokken = GELD_SOORTEN.filter((s) => !s.inkomen)
+  .map((s) => ({ ...s, lijst: geldZorg.find((x) => x.id === s.id)?.lijst ?? [], geen: (geenRegeling(false) as string[]).includes(s.id) }))
+  .filter((s) => s.lijst.length > 0 || s.geen);
+const geldKrapTonen = geldKrap.length > 0 || geenRegeling(true).length > 0;
+const geldTabs: Tabblad[] = [
+  ...geldZorgBlokken.map((s) => ({ id: `geld-${s.id}`, naam: s.tab ?? s.label })),
+  ...(geldKrapTonen ? [{ id: 'geld-laag-inkomen', naam: 'Laag inkomen' }] : []),
+];
 const signalen = (d.ervaringen?.signalen ?? []).slice().sort((a, b) => b.datum.localeCompare(a.datum));
 // Vaste contactkaart bovenaan: het toegangsteam (persona-tests: ouders vonden het nummer niet op een lange pagina).
 const wijkteam = d.toegang.routes.find((r) => r.type === 'wijkteam');
@@ -106,6 +118,27 @@ const gegevens = site
       },
     ]
   : [];
+/** Ingang (keuzeknop) van een route: andere ingangen van de gemeente, zoals een CJG-spreekuur of loket, horen bij het wijkteam. */
+const ingang = (type: string) => (type === 'overig' ? 'wijkteam' : type);
+const ingangen = [...new Set(d.toegang.routes.map((r) => ingang(r.type)))];
+const ingangTabs: Tabblad[] = ingangen.map((i) => ({ id: `ingang-${i}`, naam: routeLabel[i], klasse: i === 'spoed' ? 'spoed' : undefined }));
+/* Tabbladen bij "Waar heb ik recht op?": korte naam op het tabblad, de kop in het blok zegt waar het recht over gaat. */
+const rechtTabs: Tabblad[] = [
+  { id: 'recht-clientondersteuning', naam: 'Cliëntondersteuning' },
+  { id: 'recht-pgb', naam: 'Pgb' },
+  { id: 'recht-klacht', naam: 'Klacht' },
+  { id: 'recht-bezwaar', naam: 'Bezwaar' },
+  ...(d.rechten.vertrouwenspersoon ? [{ id: 'recht-vertrouwenspersoon', naam: 'Vertrouwenspersoon' }] : []),
+];
+// Lokale steun: bij veel initiatieven een tabblad voor wat bij elk gezin past en een voor de rest, elk met het aantal erin.
+const lokaalTabs: Tabblad[] =
+  lokaalIngeklapt && lokaalIedereen.length > 0 && lokaalGroepen.length > 0
+    ? [
+        { id: 'lokaal-iedereen', naam: 'Voor elk gezin', aantal: lokaalIedereen.length },
+        { id: 'lokaal-situaties', naam: 'Bij een situatie', aantal: lokaleInitiatieven.length - lokaalIedereen.length },
+      ]
+    : [];
+const metTabs = (tabs: Tabblad[]) => tabs.length > 1;
 const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
   !!toegangContact && (c.naam === toegangContact.naam || (!!c.telefoon && c.telefoon.replace(/\D/g, '') === toegangContact.telefoon?.replace(/\D/g, '')));
 ---
@@ -133,17 +166,15 @@ const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
       </div>
     )}
     <AfdrukKop />
-    <div class="chips">
-      <span class="chip">Bijgewerkt {datum(d.meta.laatstGecontroleerd)}</span>
-      <span class="chip">
-        <Icon name="map" />
-        {d.provincie}
-      </span>
-      {d.jeugdzorgregio && <span class="chip">Regio {d.jeugdzorgregio}</span>}
-      <a class="chip" href={d.websiteJeugd} target="_blank" rel="noopener">
+    {/* Gewone tekst, geen blokjes (07-11). */}
+    <p class="meta kop-gegevens">
+      <span>Bijgewerkt {datum(d.meta.laatstGecontroleerd)}</span>
+      <span>{d.provincie}</span>
+      {d.jeugdzorgregio && <span>Regio {d.jeugdzorgregio}</span>}
+      <a href={d.websiteJeugd} target="_blank" rel="noopener">
         Website gemeente<span aria-hidden="true"> ↗</span>
       </a>
-    </div>
+    </p>
   </div>
 
   <AfdrukKnop />
@@ -164,7 +195,7 @@ const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
       )}
       <Contact contact={toegangContact} zonder={['naam', 'telefoon', 'adres']} class="kaal" />
       <p class="meta">
-        Liever via de huisarts of school, of kan het niet wachten? <a href="#toegang">Bekijk alle ingangen</a>.
+        Liever <a href="#ingang-huisarts">via de huisarts</a> of <a href="#ingang-school">via school</a>? Of <a href="#ingang-spoed">kan het niet wachten?</a>
       </p>
     </div>
   )}
@@ -204,51 +235,59 @@ const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
           Hoe krijg ik hulp?
         </h2>
         <p>{d.toegang.samenvatting}</p>
-        {d.toegang.routes.map((r) =>
-          r.type === 'spoed' ? (
-            /* Spoed is een vast blok: de landelijke nummers plus een link naar de crisispagina van de gemeente.
+        {/* Tabbladen per ingang: er staat steeds één ingang in beeld, eerst het wijkteam. */}
+        <Tabbladen tabs={ingangTabs} naam="Ingangen" />
+        {ingangen.map((i) => (
+          <div {...tabpaneel(`ingang-${i}`, metTabs(ingangTabs))}>
+            {d.toegang.routes
+              .filter((r) => ingang(r.type) === i)
+              .map((r) =>
+                r.type === 'spoed' ? (
+                  /* Spoed is een vast blok: de landelijke nummers plus een link naar de crisispagina van de gemeente.
              De eigen tekst per gemeente herhaalde wat het vaste blok al zegt en wordt niet getoond. */
-            <div class="route spoed">
-              <span class="badge">{routeLabel.spoed}</span>
-              <h3>Kan het niet wachten?</h3>
-              <SpoedNummers />
-              {contacten(r.contact)
-                .filter((c) => c.url)
-                .map((c) => (
-                  <p class="meta">
-                    Meer crisisdiensten in {d.naam}:{' '}
-                    <a href={c.url} target="_blank" rel="noopener">
-                      {c.naam}
-                      <span aria-hidden="true"> ↗</span>
-                    </a>
-                  </p>
-                ))}
-            </div>
-          ) : (
-            <div class={`route ${r.type}`}>
-              {/* Bij huisarts en school begint de kop al met "Via …"; het label herhaalde dat. */}
-              {r.type !== 'huisarts' && r.type !== 'school' && <span class="badge">{routeLabel[r.type]}</span>}
-              <h3>{r.naam}</h3>
-              <p>{r.omschrijving}</p>
-              <ol class="steps">
-                {r.stappen.map((s) => (
-                  <li>{s}</li>
-                ))}
-              </ol>
-              {r.doorlooptijd && (
-                <p class="meta">
-                  <em>{r.doorlooptijd}</em>
-                </p>
+                  <div class="route spoed">
+                    <span class="badge">{routeLabel.spoed}</span>
+                    <h3>Kan het niet wachten?</h3>
+                    <SpoedNummers />
+                    {contacten(r.contact)
+                      .filter((c) => c.url)
+                      .map((c) => (
+                        <p class="meta">
+                          Meer crisisdiensten in {d.naam}:{' '}
+                          <a href={c.url} target="_blank" rel="noopener">
+                            {c.naam}
+                            <span aria-hidden="true"> ↗</span>
+                          </a>
+                        </p>
+                      ))}
+                  </div>
+                ) : (
+                  <div class={`route ${r.type}`}>
+                    {/* Bij huisarts en school begint de kop al met "Via …"; het label herhaalde dat. */}
+                    {r.type !== 'huisarts' && r.type !== 'school' && <span class="badge">{routeLabel[r.type]}</span>}
+                    <h3>{r.naam}</h3>
+                    <p>{r.omschrijving}</p>
+                    <ol class="steps">
+                      {r.stappen.map((s) => (
+                        <li>{s}</li>
+                      ))}
+                    </ol>
+                    {r.doorlooptijd && (
+                      <p class="meta">
+                        <em>{r.doorlooptijd}</em>
+                      </p>
+                    )}
+                    {/* Het contact van het wijkteam staat al in de kaart bovenaan en bij de wijkteamroute; bij de andere routes niet nog eens. */}
+                    {contacten(r.contact)
+                      .filter((c) => r.type === 'wijkteam' || !isWijkteamContact(c))
+                      .map((c) => (
+                        <Contact contact={c} />
+                      ))}
+                  </div>
+                ),
               )}
-              {/* Het contact van het wijkteam staat al in de kaart bovenaan en bij de wijkteamroute; bij de andere routes niet nog eens. */}
-              {contacten(r.contact)
-                .filter((c) => r.type === 'wijkteam' || !isWijkteamContact(c))
-                .map((c) => (
-                  <Contact contact={c} />
-                ))}
-            </div>
-          ),
-        )}
+          </div>
+        ))}
       </section>
 
       <section class="section">
@@ -259,69 +298,139 @@ const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
           Waar heb ik recht op?
         </h2>
         {/* Per recht: kop met de kern, de tekst van de gemeente en één contactblok. De algemene uitleg staat op de landelijke pagina
-             (link onderaan); grijze vaste tekst per recht herhaalde wat de gemeentetekst al zei. */}
-        <h3>Cliëntondersteuning: gratis iemand naast u</h3>
-        {d.rechten.onafhankelijkeClientondersteuning.toelichting && <p>{d.rechten.onafhankelijkeClientondersteuning.toelichting}</p>}
-        <Contact contact={d.rechten.onafhankelijkeClientondersteuning} />
-        {(d.rechten.onafhankelijkeClientondersteuning.andere ?? []).map((c) => (
-          <Contact contact={c} />
-        ))}
-
-        <h3>Persoonsgebonden budget (pgb): zelf hulp inkopen</h3>
-        <p>
-          {!d.rechten.pgb.mogelijk && 'Een pgb wordt in deze gemeente niet of beperkt verstrekt. '}
-          {d.rechten.pgb.toelichting}
-          {d.rechten.pgb.url && (
-            <>
-              {' '}
-              <a href={d.rechten.pgb.url} target="_blank" rel="noopener">
-                Pgb bij de gemeente<span aria-hidden="true"> ↗</span>
-              </a>
-            </>
+             (link onderaan); grijze vaste tekst per recht herhaalde wat de gemeentetekst al zei. Op het scherm één recht tegelijk. */}
+        <Tabbladen tabs={rechtTabs} naam="Rechten" />
+        <div {...tabpaneel('recht-clientondersteuning', true)}>
+          <h3>Cliëntondersteuning: gratis iemand naast u</h3>
+          {/* Vaste uitleg per recht uit landelijk onderdeel 3 en 7 (met hun bronnen); daaronder hoe het in deze gemeente gaat. */}
+          <p>Een cliëntondersteuner denkt met u mee en werkt onafhankelijk van de gemeente. Het is gratis; elke gemeente moet het aanbieden.</p>
+          <ul class="uitleg-stappen">
+            <li>Vraag er al vóór het eerste gesprek met het wijkteam om. Juist dan maakt de hulp vaak het verschil.</li>
+            <li>De cliëntondersteuner helpt u het gesprek voorbereiden, gaat mee en helpt u op papier zetten welke hulp u zoekt.</li>
+            <li>Het geldt voor alles wat de gemeente regelt rond zorg en welzijn: jeugdhulp, maar ook onderwijs, werk en inkomen.</li>
+          </ul>
+          <p>De gemeente moet u zelf vertellen dat cliëntondersteuning bestaat. Hoort u er niets over? Vraag er dan naar.</p>
+          {d.rechten.onafhankelijkeClientondersteuning.toelichting && (
+            <p>
+              <strong>In {d.naam}:</strong> {d.rechten.onafhankelijkeClientondersteuning.toelichting}
+            </p>
           )}
-        </p>
+          <Contact contact={d.rechten.onafhankelijkeClientondersteuning} />
+          {(d.rechten.onafhankelijkeClientondersteuning.andere ?? []).map((c) => (
+            <Contact contact={c} />
+          ))}
+        </div>
 
-        <h3>Klacht: als er niets gebeurt of u slecht behandeld wordt</h3>
-        <p>{d.rechten.klacht.toelichting}</p>
-        <Contact
-          contact={{
-            naam: d.rechten.klacht.naam,
-            email: d.rechten.klacht.email,
-            telefoon: d.rechten.klacht.telefoon,
-            url: d.rechten.klacht.url,
-            adres: d.rechten.klacht.adres && `Per post: ${d.rechten.klacht.adres}`,
-          }}
-        />
-        {d.rechten.klacht.extern && (
-          <Contact contact={{ ...d.rechten.klacht.extern, adres: d.rechten.klacht.extern.adres && `Per post: ${d.rechten.klacht.extern.adres}` }} />
-        )}
+        <div {...tabpaneel('recht-pgb', true)}>
+          <h3>Persoonsgebonden budget (pgb): zelf hulp inkopen</h3>
+          <p>Meestal regelt de gemeente de hulp: dat heet zorg in natura. Met een pgb krijgt u een budget en kiest u zelf de zorgverlener. Dat kan als u:</p>
+          <ol class="uitleg-stappen">
+            <li>uitlegt waarom de hulp via de gemeente niet past;</li>
+            <li>het budget kunt beheren, eventueel met hulp;</li>
+            <li>hulp van goede kwaliteit inkoopt.</li>
+          </ol>
+          <p>
+            Met een pgb heeft u de regie, maar ook werk: een zorgovereenkomst met elke zorgverlener en elke maand declareren. De SVB betaalt de zorgverleners.
+            Kies een pgb voor een zorgverlener of hulpvorm waar de gemeente geen contract mee heeft, niet om een wachtlijst te ontlopen. Per Saldo, de
+            vereniging van budgethouders, geeft advies.
+          </p>
+          <p>
+            <strong>In {d.naam}:</strong> {!d.rechten.pgb.mogelijk && 'Een pgb wordt in deze gemeente niet of beperkt verstrekt. '}
+            {d.rechten.pgb.toelichting}
+            {d.rechten.pgb.url && (
+              <>
+                {' '}
+                <a href={d.rechten.pgb.url} target="_blank" rel="noopener">
+                  Pgb bij de gemeente<span aria-hidden="true"> ↗</span>
+                </a>
+              </>
+            )}
+          </p>
+        </div>
 
-        <h3>Bezwaar: tegen een besluit, binnen 6 weken</h3>
-        <p>{d.rechten.bezwaar.toelichting}</p>
-        {/* Bezwaar gaat naar het postadres van de gemeente (register), tenzij de gemeente een ander adres noemt (bezwaar.adres). */}
-        {(d.rechten.bezwaar.url || d.rechten.bezwaar.adres || postadres) && (
+        <div {...tabpaneel('recht-klacht', true)}>
+          <h3>Klacht: als er niets gebeurt of u slecht behandeld wordt</h3>
+          <p>
+            Een klacht dient u in over hoe het wijkteam of een zorgaanbieder werkt of met u omgaat: er komt geen reactie, geen plan, of u wordt van het kastje
+            naar de muur gestuurd. Over een besluit maakt u bezwaar.
+          </p>
+          <ol class="uitleg-stappen">
+            <li>Schrijf de klacht op en stuur hem naar de organisatie zelf. Een e-mail is genoeg.</li>
+            <li>Elke organisatie heeft een klachtenregeling. Lukt het niet binnen de organisatie, dan is er een onafhankelijke klachtencommissie.</li>
+            <li>Er is geen vaste termijn zoals bij bezwaar, maar dien de klacht wel zo snel mogelijk in.</li>
+          </ol>
+          <p>
+            Een vertrouwenspersoon van Jeugdstem helpt gratis. <a href={`${base}/brieven/klacht-toegangsteam/`}>Voorbeeldbrief klacht bij het wijkteam →</a>{' '}
+            <a href={`${base}/brieven/klacht-aanbieder/`}>Voorbeeldbrief klacht over de aanbieder →</a>
+          </p>
+          <p>
+            <strong>In {d.naam}:</strong> {d.rechten.klacht.toelichting}
+          </p>
           <Contact
             contact={{
-              naam: `Bezwaar bij gemeente ${d.naam}`,
-              url: d.rechten.bezwaar.url,
-              adres: d.rechten.bezwaar.adres
-                ? `Per post: ${d.rechten.bezwaar.adres}`
-                : d.rechten.bezwaar.adresInBesluit
-                  ? undefined
-                  : postadres && `Per post: Gemeente ${d.naam}, ${postadres}`,
+              naam: d.rechten.klacht.naam,
+              email: d.rechten.klacht.email,
+              telefoon: d.rechten.klacht.telefoon,
+              url: d.rechten.klacht.url,
+              adres: d.rechten.klacht.adres && `Per post: ${d.rechten.klacht.adres}`,
             }}
           />
-        )}
+          {d.rechten.klacht.extern && (
+            <Contact contact={{ ...d.rechten.klacht.extern, adres: d.rechten.klacht.extern.adres && `Per post: ${d.rechten.klacht.extern.adres}` }} />
+          )}
+        </div>
+
+        <div {...tabpaneel('recht-bezwaar', true)}>
+          <h3>Bezwaar: tegen een besluit, binnen 6 weken</h3>
+          {/* Vaste uitleg, uit landelijk onderdeel 7 en de voorbeeldbrief bezwaar (met hun bronnen); daaronder hoe het in deze gemeente gaat. */}
+          <p>
+            Bezwaar maakt u tegen een besluit (beschikking) van de gemeente: bijvoorbeeld een afwijzing, minder hulp dan u nodig vindt, of geen pgb. Heeft u
+            alleen mondeling "nee" gehoord? Vraag dan om het besluit op papier.
+          </p>
+          <ol class="uitleg-stappen">
+            <li>
+              Stuur binnen zes weken na de datum op het besluit een bezwaarschrift. Noem de datum en het kenmerk van het besluit, en schrijf waarom u het er
+              niet mee eens bent.
+            </li>
+            <li>Weet u nog niet precies wat u wilt schrijven? Stuur dan alvast een kort bezwaar en vraag om tijd om uw redenen later aan te vullen.</li>
+            <li>Vraag om een hoorzitting. Dan legt u uw situatie in een gesprek uit.</li>
+          </ol>
+          <p>
+            Een cliëntondersteuner of Jeugdstem helpt gratis met schrijven. <a href={`${base}/brieven/bezwaar-beschikking/`}>Voorbeeldbrief bezwaar →</a>
+          </p>
+          <p>
+            <strong>In {d.naam}:</strong> {d.rechten.bezwaar.toelichting}
+          </p>
+          {/* Bezwaar gaat naar het postadres van de gemeente (register), tenzij de gemeente een ander adres noemt (bezwaar.adres). */}
+          {(d.rechten.bezwaar.url || d.rechten.bezwaar.adres || postadres) && (
+            <Contact
+              contact={{
+                naam: `Bezwaar bij gemeente ${d.naam}`,
+                url: d.rechten.bezwaar.url,
+                adres: d.rechten.bezwaar.adres
+                  ? `Per post: ${d.rechten.bezwaar.adres}`
+                  : d.rechten.bezwaar.adresInBesluit
+                    ? undefined
+                    : postadres && `Per post: Gemeente ${d.naam}, ${postadres}`,
+              }}
+            />
+          )}
+        </div>
 
         {d.rechten.vertrouwenspersoon && (
-          <>
-            <h3>Vertrouwenspersoon: iemand aan uw kant</h3>
+          <div {...tabpaneel('recht-vertrouwenspersoon', true)}>
+            <h3>Vertrouwenspersoon: gratis en onafhankelijk</h3>
             <p>
               Heeft u vragen over uw rechten, of komt u er met het wijkteam of een hulpverlener niet uit? Een vertrouwenspersoon luistert, legt uit en helpt u
-              bij een klacht. Gratis en onafhankelijk van de gemeente.
+              bij een klacht. Gratis en onafhankelijk van de gemeente; dit recht staat in de wet.
             </p>
+            <ul class="uitleg-stappen">
+              <li>De vertrouwenspersoon kent de klachtenregelingen en kan erbij zijn in een gesprek. Alleen al daardoor verandert vaak de toon.</li>
+              <li>U kunt er ook terecht voor een klacht over een aanbieder, niet alleen over het wijkteam.</li>
+              <li>De vertrouwenspersonen voor jeugdhulp werken bij Jeugdstem; dat heette vroeger AKJ.</li>
+            </ul>
             <Contact contact={d.rechten.vertrouwenspersoon} />
-          </>
+          </div>
         )}
         <p class="meta" style="margin-top:1.25rem">
           Deze rechten gelden in heel Nederland. Meer uitleg: <a href={`${base}/landelijk/#03-rechten`}>cliëntondersteuning en pgb</a>,{' '}
@@ -387,9 +496,10 @@ const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
           </div>
         ) : (
           <>
+            <Tabbladen tabs={lokaalTabs} naam="Lokale steun" />
             {lokaalIedereen.length > 0 && (
-              <div data-lokaal-iedereen>
-                <h3>Voor elk gezin</h3>
+              <div data-lokaal-iedereen {...tabpaneel('lokaal-iedereen', metTabs(lokaalTabs))}>
+                <h3 class="tab-kop">Voor elk gezin</h3>
                 <div class="grid">
                   {lokaalIedereen.map((i) => (
                     <LokaalInitiatief i={i} vorm="kaart" kop="h4" />
@@ -397,20 +507,31 @@ const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
                 </div>
               </div>
             )}
-            <h3 class="lokaal-situaties-kop">Bij een bepaalde situatie</h3>
-            <p class="meta">Groepen, trainingen en lotgenoten.</p>
-            {lokaalGroepen.map((g) => (
-              <details class="inklapper lokaal-groep" data-op-papier-open>
-                <summary>
-                  {g.titel} ({g.lijst.length})
-                </summary>
-                <ul class="lokale-steun">
-                  {g.lijst.map((i) => (
-                    <LokaalInitiatief i={i} vorm="regel" />
-                  ))}
-                </ul>
-              </details>
-            ))}
+            {lokaalGroepen.length > 0 && (
+              <div data-lokaal-situaties {...tabpaneel('lokaal-situaties', metTabs(lokaalTabs))}>
+                {/* Zonder script blijft de keuzelijst weg en staan alle groepen onder elkaar, net als op papier. */}
+                <div class="field lokaal-keuze" data-lokaal-keuze hidden>
+                  <label for="lokaal-keuze">Situatie</label>
+                  <select id="lokaal-keuze" class="gemeente-keuze">
+                    {lokaalGroepen.map((g) => (
+                      <option value={g.situatie}>
+                        {g.titel} ({g.lijst.length})
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                {lokaalGroepen.map((g) => (
+                  <div data-lokaal-groep data-situatie={g.situatie}>
+                    <h3>{g.titel}</h3>
+                    <div class="grid">
+                      {g.lijst.map((i) => (
+                        <LokaalInitiatief i={i} vorm="kaart" kop="h4" />
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
           </>
         )}
         <p class="meta" style="margin-top:1.25rem">
@@ -431,24 +552,41 @@ const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
           Regelingen van {d.naam} voor gezinnen met een kind dat extra zorg nodig heeft. De meeste gaan niet vanzelf: u vraagt ze zelf aan.{' '}
           <a href={`${base}/overzicht/?k=geld&gemeente=${g.id}`}>Welke regelingen passen bij u?</a>
         </p>
-        {geldZorg.map((s) => (
-          <div class="geld-soort" data-geld-soort={s.id}>
+        <Tabbladen tabs={geldTabs} naam="Soorten regelingen" />
+        {geldZorgBlokken.map((s) => (
+          <div class="geld-soort" data-geld-soort={s.id} {...tabpaneel(`geld-${s.id}`, metTabs(geldTabs))}>
             <h3>{s.label}</h3>
-            <ul class="geld-lijst">
-              {s.lijst.map((r) => (
-                <GeldRegeling r={r} gemeente={d.naam} />
-              ))}
-            </ul>
+            {/* Vaste uitleg bij extra kosten, uit landelijk onderdeel 5 (Financiële regelingen, met bronnen). */}
+            {s.id === 'meerkosten' && (
+              <p>
+                Heeft uw kind een chronische ziekte of beperking? Dan zijn er vaak kosten die de zorgverzekering niet vergoedt, zoals vervoer naar arts of
+                behandelaar, een dieet, of extra kleding en beddengoed.
+                {s.lijst.length > 0 && ` Wat ${d.naam} daarvoor heeft, staat hieronder. U vraagt het zelf aan.`}
+              </p>
+            )}
+            {s.lijst.length > 0 && (
+              <ul class="geld-lijst">
+                {s.lijst.map((r) => (
+                  <GeldRegeling r={r} gemeente={d.naam} />
+                ))}
+              </ul>
+            )}
+            {s.geen && (
+              <p class="meta">
+                {d.naam} {GEEN_REGELING[s.id]}
+              </p>
+            )}
+            {s.id === 'meerkosten' && (
+              <p>
+                Kosten die niemand vergoedt, kunt u soms aftrekken in de belastingaangifte. Dat kan ook voor kosten van uw kind; alleen het deel boven een
+                drempelbedrag telt. Meer uitleg: <a href={`${base}/landelijk/#05-financieel`}>Financiële regelingen</a>.
+              </p>
+            )}
           </div>
         ))}
-        {geenRegeling(false).map((x) => (
-          <p class="meta">
-            {d.naam} {GEEN_REGELING[x]}
-          </p>
-        ))}
-        {(geldKrap.length > 0 || geenRegeling(true).length > 0) && (
-          <div class="geld-krap" data-geld-krap>
-            <h3>Regelingen bij een laag inkomen</h3>
+        {geldKrapTonen && (
+          <div class="geld-krap" data-geld-krap {...tabpaneel('geld-laag-inkomen', metTabs(geldTabs))}>
+            <h3 class="tab-kop">Regelingen bij een laag inkomen</h3>
             <p>
               Zorg voor een kind kost vaak tijd en geld, en leidt soms tot minder inkomen. Deze regelingen zijn er voor iedereen met een laag inkomen; ze kunnen
               extra kosten helpen dragen.
@@ -514,7 +652,8 @@ const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
           </ul>
         )}
         <p class="meta" style="margin-top:1rem">
-          Landelijke aanvragen, zoals dubbele kinderbijslag en Wlz, staan bij <a href={`${base}/landelijk/#06-aanvragen`}>Direct regelen (landelijk)</a>.
+          Dubbele kinderbijslag vraagt u aan bij de SVB, zie <a href={`${base}/landelijk/#05-financieel`}>Financiële regelingen</a>. Een indicatie voor de Wlz
+          vraagt u aan bij het CIZ, zie <a href={`${base}/landelijk/#06-aanvragen`}>Wlz aanvragen bij het CIZ</a>.
         </p>
       </section>
 
@@ -655,6 +794,10 @@ const isWijkteamContact = (c: { naam?: string; telefoon?: string }) =>
     </div>
   </div>
 </Base>
+<script>
+  import '../../scripts/tabbladen';
+  import '../../scripts/lokale-steun';
+</script>
 <script>
   // Een link naar #ervaringen (zijnavigatie) klapt de inhoud meteen open.
   const open = () => {

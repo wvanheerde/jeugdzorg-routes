@@ -119,12 +119,12 @@ export type LokaalInitiatief = { naam: string; situaties?: string[]; voorIederee
 export const lokaleInitiatieven = (slug: string): LokaalInitiatief[] =>
   JSON.parse(fs.readFileSync(path.join(CONTENT, 'gemeenten', `${slug}.json`), 'utf8')).lokaleInitiatieven ?? [];
 /** Eerste gemeente (op alfabet) waarvan het aantal lokale initiatieven past; in een scenario dus geen vaste naam die bij een onderzoeksronde verandert. */
-export const gemeenteMetInitiatieven = (past: (n: number) => boolean) => {
+export const gemeenteMetInitiatieven = (past: (n: number, lijst: LokaalInitiatief[]) => boolean) => {
   const slug = fs
     .readdirSync(path.join(CONTENT, 'gemeenten'))
     .map((f) => f.replace(/\.json$/, ''))
     .sort()
-    .find((s) => past(lokaleInitiatieven(s).length) && lokaleInitiatieven(s).length > 0);
+    .find((s) => past(lokaleInitiatieven(s).length, lokaleInitiatieven(s)) && lokaleInitiatieven(s).length > 0);
   if (!slug) throw new Error('Geen gemeente met zoveel lokale initiatieven in src/content/gemeenten');
   return slug;
 };

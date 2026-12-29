@@ -2,6 +2,16 @@
 titel: Uw rechten als ouder
 samenvatting: Cliëntondersteuning, pgb, uw dossier inzien, bezwaar, een vertrouwenspersoon, samen beslissen, een tolk en wie toestemming geeft voor hulp. Dit is in heel Nederland hetzelfde geregeld, in elke gemeente.
 volgorde: 3
+tabbladen:
+  "Onafhankelijke cliëntondersteuning": "Cliëntondersteuning"
+  "Persoonsgebonden budget (pgb)": "Pgb"
+  "Beschikking, bezwaar en beroep": "Bezwaar"
+  "Klachten": "Klacht"
+  "Vertrouwenspersoon": "Vertrouwenspersoon"
+  "Samen beslissen over de hulp": "Meer rechten"
+  "Een tolk": "Meer rechten"
+  "Wie geeft toestemming voor hulp? (gezag)": "Meer rechten"
+  "Inzage en privacy": "Meer rechten"
 laatstGecontroleerd: "2026-10-25"
 bronnen:
   - titel: NJi – Hoe wordt besloten welke hulp mijn kind krijgt? (richtlijn Samen beslissen over hulp)
@@ -29,7 +39,7 @@ bronnen:
 
 ## Onafhankelijke cliëntondersteuning
 
-Elke gemeente moet **cliëntondersteuning** aanbieden. Die is gratis en onafhankelijk (Wmo 2015, art. 2.2.4). De cliëntondersteuner staat aan uw kant, niet aan de kant van de gemeente. Hij of zij helpt u gesprekken voor te bereiden en gaat mee naar het gesprek. Ook helpt de ondersteuner u om op papier te zetten welke hulp u zoekt.
+Elke gemeente moet **cliëntondersteuning** aanbieden. Die is gratis en onafhankelijk (Wmo 2015, art. 2.2.4). De cliëntondersteuner werkt onafhankelijk van de gemeente. Hij of zij helpt u gesprekken voor te bereiden en gaat mee naar het gesprek. Ook helpt de ondersteuner u om op papier te zetten welke hulp u zoekt.
 
 Goed om te weten:
 
@@ -60,6 +70,13 @@ Het wordt meer werk als u iemand voor langere tijd inhuurt of meerdere zorgverle
 
 Per Saldo is de vereniging van budgethouders. Per Saldo heeft een advieslijn en geeft cursussen. In veel gemeenten kan ook de cliëntondersteuner meekijken bij de aanvraag. Kies een pgb als u een bepaalde zorgverlener of hulpvorm wilt waar de gemeente geen contract mee heeft. Kies een pgb niet als snelle weg om een wachtlijst te ontlopen. <sup><a class="bron" href="https://www.rijksoverheid.nl/onderwerpen/persoonsgebonden-budget-pgb/vraag-en-antwoord/pgb-vaardigheid" target="_blank" rel="noopener">bron</a></sup>
 
+<div class="tab-regelen">
+  <h3>Direct regelen</h3>
+  <ul class="linklist">
+    <li><a href="https://www.pgb.nl/pgb-aanvragen/" target="_blank" rel="noopener">Pgb aanvragen: stappenplan (Per Saldo)</a><p>Hoe u een pgb aanvraagt bij de gemeente, met budgetplan en zorgovereenkomsten.</p></li>
+  </ul>
+</div>
+
 ## Beschikking, bezwaar en beroep
 
 Een besluit over jeugdhulp heet een **beschikking**. Bent u het niet eens met het besluit?
@@ -75,6 +92,13 @@ Bent u niet tevreden over hoe het wijkteam of een zorgaanbieder werkt of met u o
 ## Vertrouwenspersoon
 
 Heeft u met jeugdhulp te maken? Dan kunt u gratis terecht bij een onafhankelijke **vertrouwenspersoon van Jeugdstem**. Jeugdstem heette vroeger AKJ. Dit recht staat in de wet.
+
+<div class="tab-regelen">
+  <h3>Direct regelen</h3>
+  <ul class="linklist">
+    <li><a href="https://jeugdstem.nl/contact" target="_blank" rel="noopener">Vertrouwenspersoon inschakelen (Jeugdstem)</a><p>Gratis en onafhankelijk, voor iedereen die met jeugdhulp te maken heeft. Telefoon, chat of e-mail.</p></li>
+  </ul>
+</div>
 
 ## Samen beslissen over de hulp
 

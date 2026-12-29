@@ -64,6 +64,7 @@ Functionaliteit: Klachtbrief samenstellen
   # Geen dubbele link: de brief staat bij deze vraag al onder de stappen of bij "Voorbeeldbrieven".
   Scenario: Het klachtblok van de gemeente heet "Klacht over het wijkteam", zonder dubbele link naar de brief
     Gegeven ik open het overzicht voor "Wij wachten te lang" in "Emmen"
+    Als ik het tabblad "Klacht" kies
     Dan zie ik "Klacht over het wijkteam"
     En zie ik de link "Voorbeeldbrief klacht over het wijkteam →" niet
 

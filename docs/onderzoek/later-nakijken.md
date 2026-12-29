@@ -4,33 +4,10 @@ Punten op gemeentepagina's die nu kloppen, maar na een bepaalde datum of gebeurt
 
 Werkwijze: is de datum voorbij, kijk het punt na, werk de pagina bij en haal de regel hier weg. Nieuwe punten komen hier, niet alleen in `meta.opmerkingen`. Vorm: `- slug: wat er verandert. Wat dan nakijken. (bron)`.
 
-## Na 26 oktober 2026
-
-- brunssum: proef met een wijkteam in Brunssum Noord start op 26 oktober 2026. Nakijken of het wijkteam een eigen route of contactblok nodig heeft.
-
-## Na 20 november 2026
-
-Lokale steun bij slaapproblemen (`lokaleInitiatieven` met situatie `slaapproblemen`) met alleen data tot dan. Is er geen nieuwe datum, het item weghalen.
-- midden-drenthe: themabijeenkomst "Slapen, de brandstof voor peuters" op 11-11-2026. (https://www.ggddrenthe.nl/kind/themabijeenkomsten-ouders/)
-- overbetuwe: label slaapproblemen op "Ouder- en kinderbijeenkomsten" rust op de ouderavond van 18-11-2026. (https://www.sociaalteamoverbetuwe.nl/slaap-en-ritme-voor-mijn-peuter)
-- krimpenerwaard, zuidplas: babybijeenkomst "Slapen, huilen, troosten" tot 19-11-2026. Komen er data in andere Hollands-Middengemeenten, dan daar weer opnemen.
-
-## Na 1 december 2026
-
-- veenendaal: nieuwe poortwachter ernstige dyslexie per 1-12-2026 (bron: vacature). Dyslexiecategorie nakijken.
-
 ## Na november 2026: begroting 2027
 
 De programmabegroting 2027 was op 16 oktober 2026 nog niet verschenen. Daarna het jeugdhoofdstuk lezen op wachttijden, cliëntervaring en veranderingen in de toegang (zie `meta.opmerkingen`):
 albrandswaard, alkmaar, asten, barneveld, bergen-l, bergen-op-zoom, berkelland, blaricum, borsele, coevorden, de-bilt, doesburg, drechterland, drimmelen, dronten, eemnes, enkhuizen, geldrop-mierlo, goeree-overflakkee, gorinchem, gulpen-wittem, haaksbergen, halderberge, harderwijk, hardinxveld-giessendam, heerde, heeze-leende, hendrik-ido-ambacht, heumen, hillegom, hilversum, kampen, kapelle, kerkrade, koggenland, krimpen-aan-den-ijssel, landsmeer, leeuwarden, lisse, maasdriel, meerssen, middelburg, montfoort, nijkerk, nissewaard, noord-beveland, oldenzaal, putten, renkum, renswoude, rhenen, rozendaal, rucphen, schiedam, smallingerland, son-en-breugel, stede-broec, steenbergen, stein, sudwest-fryslan, terneuzen, terschelling, uithoorn, vaals, valkenburg-aan-de-geul, veendam, veenendaal, velsen, venray, vlieland, waadhoeke, west-betuwe, west-maas-en-waal, westerwolde, woudenberg, zeist, zoeterwoude, zwartewaterland.
-
-## Na 17 december 2026
-
-Lokale steun bij slaapproblemen, zelfde werkwijze:
-- haarlemmermeer: workshop "Lekker slapen" op 24-11-2026. (https://www.ggdkennemerland.nl/mijn-kind/opvoeden-en-gezondheid/aanbod-cursussen-gemeente-haarlemmermeer/workshops-positief-opvoeden)
-- ridderkerk: "Positief omgaan met huilen" op 14-12-2026. (https://cjgrijnmond.nl/cursus/positief-omgaan-met-huilen)
-- CJG Rijnmond-gemeenten (12): webinars "Slaap lekker" op 27-10 en 17-12-2026. (https://cjgrijnmond.nl/cursus/webinar-slaap-lekker-baby)
-- Drenthe (12), West-Brabant (10), Achterhoek (10): opname "Slapen baby in het eerste jaar" van Yunio uit 2024. Nakijken of terugkijken nog kan; de versie voor GGD regio Utrecht is al gesloten.
 
 ## Na 1 januari 2027
 
@@ -40,7 +17,11 @@ Lokale steun bij slaapproblemen, zelfde werkwijze:
 
 - wijdemeren: gaat op in de gemeente Hilversum. Hele pagina herzien of samenvoegen met hilversum.
 - lokale initiatieven (CJG-cursuslijsten, `showcourses.asp`): de opnames van webinars lopen volgens het CJG tot 31 december 2026. Kijk in Nieuwkoop, Kaag en Braassem en Alphen aan den Rijn of de cursuspagina's nog bestaan (`npm run validate` controleert geen links; `scripts/check-links.mjs` wel).
-- stichtse-vecht: toegang gaat van TIM SV naar de gemeente. Naam, contact en routes van het nieuwe team invullen; TIM SV-route weghalen.
+- stichtse-vecht: toegang gaat van TIM SV naar de gemeente. Naam, contact en routes van het nieuwe team invullen; TIM SV-route, TIM-contactblokken, klachten, vertrouwenspersoon en directRegelen van TIM weghalen. Op 29-12-2026 nog niets gepubliceerd (gemeentesite, timstichtsevecht.nl, Gemeenteblad).
+- veenendaal: nieuwe poortwachter ernstige dyslexie per 1-12-2026 (bron: vacature). Op 29-12-2026 nog niets openbaar (CJG-site, gemeente); dyslexiecategorie nakijken.
+- brunssum: proef met een wijkteam in Brunssum Noord sinds 26-10-2026 (een jaar). Op 29-12-2026 geen eigen contactgegevens of pagina (gemeente, CMWW); de proef staat al in de wijkteamroute. Opnieuw kijken als er een pagina komt, uiterlijk na afloop (oktober 2027).
+- Hollands Midden (CJG-cursussen, `showcourses.asp?cur_id=2441`): babybijeenkomst "Slapen, huilen, troosten" op 29-12-2026 weggehaald in bodegraven-reeuwijk, gouda, hillegom, krimpenerwaard, lisse, noordwijk, teylingen, voorschoten, zoeterwoude en zuidplas: de cursuspagina bestaat nog, maar zonder data. Staan er weer data, dan opnieuw opnemen (situaties veel-huilen, slaapproblemen).
+- slaapcursussen met data in 2027 (nagekeken 29-12-2026): CJG Rijnmond "Slaap lekker" (laatste 8-6-2027), Ridderkerk "Positief omgaan met huilen" (laatste 13-12-2027), Haarlemmermeer "Lekker slapen" (23-3-2027). Na de laatste datum opnieuw kijken. Opnames Yunio, GGD West-Brabant en GGD Drenthe waren nog terug te kijken.
 - oosterhout: het Stevig Lokaal Team wordt het startpunt voor hulpvragen. Aanmelding en contactgegevens nakijken. (https://regiowbo.nl/veranderopgaven/stevige-lokale-teams/)
 - drimmelen: idem, Stevig Lokaal Team. (https://regiowbo.nl/veranderopgaven/stevige-lokale-teams/)
 - altena: idem, Stevig Lokaal Team (Surplus, MEE en Sterk Huis, gegund juli 2026). Toegang en aanbod nakijken.

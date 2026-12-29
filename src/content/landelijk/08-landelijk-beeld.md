@@ -2,6 +2,12 @@
 titel: "Hoe gaat het met de jeugdhulp in Nederland?"
 samenvatting: "Een beeld uit ons onderzoek bij alle 342 gemeenten, met landelijke cijfers ernaast."
 volgorde: 8
+tabbladen:
+  "Wachten": "Wachten"
+  "Hoe de toegang werkt": "Toegang"
+  "Ervaringen van ouders": "Ervaringen"
+  "Steun en geld": "Steun en geld"
+  "Zo hebben we geteld": "Zo geteld"
 laatstGecontroleerd: "2026-11-07"
 bronnen:
   - titel: "CBS – Minder jongeren met jeugdzorg in 2025 (30-4-2026)"
