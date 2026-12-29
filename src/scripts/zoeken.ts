@@ -14,6 +14,8 @@ type PagefindData = {
   url: string;
   meta: { title?: string; plaatsen?: string; zoekwoorden?: string; herkenning?: string };
   excerpt: string;
+  /** De tekst van de pagina; de `locations` hieronder zijn woordnummers in deze tekst (gesplitst op witruimte, zoals Pagefind doet). */
+  content?: string;
   filters: Record<string, string[]>;
   sub_results?: { url: string; title: string; excerpt: string; locations?: number[] }[];
 };
@@ -95,7 +97,9 @@ const zonderHaakjes = (t: string) => t.replace(/\s*\(.*?\)/g, '');
  * 3. een pagina over één onderwerp (therapievorm, hulpsoort, brief, hulpmiddel) opent bij de uitleg (#wat of het begin), tenzij de
  *    zoekopdracht over een ander onderdeel gaat ("emdr aanvragen", "emdr vergoeding"); "PMTK" opende bij de vergoeding;
  * 4. een pagina over veel onderwerpen (Landelijk, gemeenten, overzichten): het onderdeel met de meeste treffers; bij gelijke stand een
- *    blok met anker; bij een gemeente "Hoe gaat het hier?" (#ervaringen, veel tekst) alleen als geen ander onderdeel past.
+ *    blok met anker; bij een gemeente "Hoe gaat het hier?" (#ervaringen, veel tekst) alleen als geen ander onderdeel past. Een
+ *    zoekwoord uit de titel of de woonplaatsen ("utrecht" in "bezwaar utrecht") telt daarbij niet mee: dat staat overal op de pagina
+ *    (in lokale steun tientallen keren in namen en adressen) en zegt niet welk onderdeel iemand zoekt.
  */
 const naarTreffer = (d: PagefindData, score: number, term = ''): Treffer => {
   const titel = zonderStreepjes(d.meta.title ?? d.url);
@@ -120,12 +124,15 @@ const naarTreffer = (d: PagefindData, score: number, term = ''): Treffer => {
       const anker = ONDERDEEL_WOORDEN.find(([, re]) => woorden.some((w) => re.test(w)))?.[0];
       sub = metAnker.find((x) => anker && x.url.endsWith(`#${anker}`)) ?? metAnker.find((x) => x.url.endsWith('#wat'));
     } else if (!sub) {
-      // 4. Pagina over veel onderwerpen: het onderdeel met de meeste treffers.
-      const anderDeel = metAnker.some((x) => !x.url.endsWith('#ervaringen') && (x.locations?.length ?? 0) > 0);
+      // 4. Pagina over veel onderwerpen: het onderdeel met de meeste treffers, zonder de zoekwoorden uit titel en woonplaatsen.
+      const naamWoorden = woorden.filter((w) => norm(`${titel} ${(d.meta.plaatsen ?? '').replace(/\|/g, ' ')}`).includes(` ${w} `));
+      const negeer = naamWoorden.length < woorden.length ? naamWoorden : [];
+      const tekst = d.content?.split(/[\r\n\s]+/g) ?? [];
+      const isNaam = (i: number) => negeer.some((w) => norm(tekst[i] ?? '').startsWith(` ${w}`));
+      const treffers = (x: { locations?: number[] }) => (x.locations ?? []).filter((i) => !isNaam(i)).length;
+      const anderDeel = metAnker.some((x) => !x.url.endsWith('#ervaringen') && treffers(x) > 0);
       const subs = (d.sub_results ?? []).filter((x) => !(soort === 'Gemeente' && anderDeel && x.url.endsWith('#ervaringen')));
-      const beste = [...subs].sort(
-        (a, b) => (b.locations?.length ?? 0) - (a.locations?.length ?? 0) || Number(b.url.includes('#')) - Number(a.url.includes('#')),
-      )[0];
+      const beste = [...subs].sort((a, b) => treffers(b) - treffers(a) || Number(b.url.includes('#')) - Number(a.url.includes('#')))[0];
       sub = beste && metAnker.find((x) => x.url === beste.url);
     }
   }
